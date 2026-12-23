@@ -1,0 +1,6 @@
+# Two exploratory checks
+
+The initial study lost money in each period. These checks were specified after viewing the first six results. **Neither provides independent confirmation.** Both use the same four pairs, splits, costs and execution rules. All results will be reported.
+
+1. The 22 UTC cutoff from the primary model can create a one-hour Sunday candle during US daylight saving. Rebuild all candles using 17:00 New York, which keeps the opening hour with Monday. Retest M15 unchanged otherwise.
+2. The 2023 swing lesson shows an H4 rejection and M30 engulf. Use the New York close. Replace the lower-timeframe shift requirement with a completed H4 candle rejecting a daily or weekly zone known at its open. Require two aligned directions at its open and close, an approach from the intended side, a directional close beyond the band and a rejecting wick at least as long as the body. All eight half-hours must pass coverage. Wait up to four hours for an M30 engulf in that direction above or below the center. Cancel on a lost majority, bar gap or a violation of the H4 wick. Protect the rejection extreme with the same buffer. Fixed 2R. The shift timestamp in these records denotes the H4 rejection close. This tests a different entry path and wider stop as a package.

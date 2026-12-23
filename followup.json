@@ -1,0 +1,14 @@
+{
+  "name": "failed_reaction_v2",
+  "sessions": [["London","Europe/London","07:00","10:30"],["New York","America/New_York","09:30","11:00"]],
+  "context": 30, "first_shift_limit": 8, "second_run_limit": 35,
+  "paired_lag": 3, "paired_wait": 2,
+  "max_risk_ticks": 160, "min_risk_ticks": 20,
+  "flat_london": "12:00",
+  "experiments": {
+    "second_run": {},
+    "held_pair": {"use_held_pair": true},
+    "london_3_5": {"london_only": true, "min_risk_ticks": 30, "max_risk_ticks": 50},
+    "second_run_cost": {"slippage_ticks": 3, "round_trip_commission_ticks": 10}
+  }
+}

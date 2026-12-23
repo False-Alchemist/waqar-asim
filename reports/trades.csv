@@ -1,0 +1,1010 @@
+date,pair,side,reference,sweep,session,reclaim,signal,trigger,entry,divergence,spread,risk,status,exit,reason,protected_from,partial,ambiguous,pre_commission_r,net_r,cumulative_r
+2023-11-01,EURUSD,long,previous_weekday,503,London,503,512,m1,513,yes,2,29,filled,523,stop,,,0,-1.0344828,-1.2758621,-1.2758621
+2023-11-01,GBPUSD,long,Asia,681,London,681,685,m1,686,no,2,47,filled,691,stop,,,0,-1.0212766,-1.1702128,-2.4460748
+2023-11-01,GBPUSD,short,morning,885,New York,887,890,m1,891,yes,2,134,filled,1164,protected,924,1052,0,1.4962687,1.4440299,-1.002045
+2023-11-02,GBPUSD,short,Asia,655,London,655,656,m1,657,no,3,58,filled,676,stop,,,0,-1.0172414,-1.137931,-2.139976
+2023-11-02,GBPUSD,short,morning,675,London,675,680,m1,681,no,4,38,filled,688,stop,,,0,-1.0263158,-1.2105263,-3.3505023
+2023-11-06,EURUSD,short,previous_weekday,496,London,496,504,m1,505,no,2,30,filled,513,stop,,,0,-1.0333333,-1.2666667,-4.617169
+2023-11-06,GBPUSD,short,morning,696,London,696,702,m1,703,yes,1,37,filled,704,stop,,,0,-1.027027,-1.2162162,-5.8333852
+2023-11-06,GBPUSD,long,morning,912,New York,912,917,m1,918,no,6,74,filled,1053,protected,963,,0,-0.013513514,-0.10810811,-5.9414933
+2023-11-07,GBPUSD,long,morning,666,London,666,667,m1,668,no,4,58,filled,677,stop,,,0,-1.0172414,-1.137931,-7.0794244
+2023-11-08,GBPUSD,long,previous_weekday,501,London,501,506,m1,507,yes,4,80,filled,538,stop,,,0,-1.0125,-1.1,-8.1794244
+2023-11-08,EURUSD,long,previous_weekday,553,London,557,557,m1,558,no,3,45,filled,559,stop,,,0,-1.0222222,-1.1777778,-9.3572021
+2023-11-09,GBPUSD,long,Asia,497,London,500,501,m1,502,no,3,95,filled,653,protected,527,567,0,1.4947368,1.4210526,-7.9361495
+2023-11-09,EURUSD,short,morning,855,New York,856,858,m1,859,yes,4,60,filled,887,stop,,,0,-1.0166667,-1.1333333,-9.0694828
+2023-11-10,GBPUSD,long,Asia,570,London,575,575,m1,576,no,5,76,filled,595,protected,589,,0,-0.013157895,-0.10526316,-9.174746
+2023-11-10,EURUSD,short,morning,666,London,666,673,m1,674,yes,3,37,filled,753,protected,693,704,0,1.4864865,1.2972973,-7.8774487
+2023-11-13,GBPUSD,short,morning,947,New York,947,956,m1,957,yes,6,46,filled,977,stop,,,0,-1.0217391,-1.173913,-9.0513617
+2023-11-15,EURUSD,long,morning,822,New York,826,826,m1,827,no,3,60,filled,893,stop,,,0,-1.0166667,-1.1333333,-10.184695
+2023-11-16,GBPUSD,long,Asia,458,London,458,462,m1,463,yes,6,41,filled,466,stop,,,0,-1.0243902,-1.195122,-11.379817
+2023-11-16,EURUSD,short,Asia,540,London,542,549,m5,550,yes,3,39,filled,555,stop,,,0,-1.025641,-1.2051282,-12.584945
+2023-11-16,EURUSD,short,previous_weekday,906,New York,907,910,m1,911,yes,1,56,filled,912,stop,,,0,-1.0178571,-1.1428571,-13.727802
+2023-11-17,GBPUSD,long,previous_weekday,466,London,466,470,m1,471,yes,5,63,filled,488,protected,486,,0,-0.015873016,-0.12698413,-13.854787
+2023-11-17,EURUSD,short,Asia,555,London,555,556,m1,557,yes,3,59,filled,582,stop,,,0,-1.0169492,-1.1355932,-14.99038
+2023-11-17,EURUSD,short,morning,660,London,665,665,m1,666,yes,2,47,filled,788,protected,698,,0,-0.021276596,-0.17021277,-15.160592
+2023-11-20,EURUSD,short,morning,886,New York,887,893,m1,894,yes,1,67,filled,1024,stop,,,0,-1.0149254,-1.119403,-16.279995
+2023-11-21,GBPUSD,short,Asia,558,London,558,565,m1,566,yes,3,64,filled,578,protected,571,,0,-0.015625,-0.125,-16.404995
+2023-11-22,GBPUSD,short,morning,706,London,706,709,m1,710,yes,3,47,filled,722,stop,,,0,-1.0212766,-1.1702128,-17.575208
+2023-11-23,EURUSD,short,previous_weekday,510,London,510,517,m1,518,yes,2,111,filled,1086,gap_assumption,849,865,0,1.4954955,1.4324324,-16.142776
+2023-11-24,EURUSD,short,Asia,482,London,482,488,m1,489,yes,2,40,filled,502,protected,500,,0,-0.025,-0.2,-16.342776
+2023-11-24,GBPUSD,short,previous_weekday,709,London,709,718,m1,719,yes,4,47,filled,729,stop,,,0,-1.0212766,-1.1702128,-17.512989
+2023-11-24,EURUSD,short,previous_weekday,880,New York,881,885,m1,886,no,3,54,filled,893,stop,,,0,-1.0185185,-1.1481481,-18.661137
+2023-11-27,EURUSD,long,morning,843,New York,843,845,m1,846,yes,2,46,filled,854,stop,,,0,-1.0217391,-1.173913,-19.83505
+2023-11-27,EURUSD,long,Asia,877,New York,877,880,m1,881,yes,2,48,filled,898,stop,,,0,-1.0208333,-1.1666667,-21.001716
+2023-11-28,EURUSD,short,morning,670,London,670,675,m1,676,yes,3,27,filled,690,stop,,,0,-1.037037,-1.2962963,-22.298013
+2023-11-28,GBPUSD,short,Asia,823,New York,827,827,m1,828,no,5,88,filled,864,stop,,,0,-1.0113636,-1.0909091,-23.388922
+2023-11-29,EURUSD,long,morning,841,New York,843,844,m1,845,yes,1,94,filled,857,stop,,,0,-1.0106383,-1.0851064,-24.474028
+2023-11-30,GBPUSD,long,previous_weekday,530,London,531,540,m1,541,no,2,82,filled,544,stop,,,0,-1.0121951,-1.097561,-25.571589
+2023-11-30,EURUSD,long,morning,684,London,684,689,m5,690,no,2,36,filled,733,protected,702,,0,-0.027777778,-0.22222222,-25.793811
+2023-12-01,GBPUSD,long,Asia,474,London,476,478,m1,479,yes,5,56,filled,770,protected,490,498,0,1.4910714,1.3660714,-24.42774
+2023-12-04,GBPUSD,long,Asia,462,London,462,465,m1,466,no,6,44,filled,474,stop,,,0,-1.0227273,-1.1818182,-25.609558
+2023-12-04,GBPUSD,short,morning,702,London,705,710,m1,711,yes,6,64,filled,859,target,731,817,0,6.5,6.390625,-19.218933
+2023-12-06,GBPUSD,long,Asia,536,London,539,540,m1,541,no,3,76,filled,580,protected,549,,0,-0.013157895,-0.10526316,-19.324196
+2023-12-06,EURUSD,short,morning,844,New York,844,844,m1,845,yes,2,57,filled,866,protected,854,,0,-0.01754386,-0.14035088,-19.464547
+2023-12-06,EURUSD,short,Asia,867,New York,870,871,m1,872,yes,2,77,filled,915,protected,902,,0,-0.012987013,-0.1038961,-19.568443
+2023-12-07,GBPUSD,long,morning,900,New York,900,904,m1,905,yes,5,151,filled,1200,time,932,1066,0,2.5364238,2.4900662,-17.078377
+2023-12-11,GBPUSD,short,Asia,511,London,511,515,m1,516,yes,5,49,filled,573,stop,,,0,-1.0204082,-1.1632653,-18.241642
+2023-12-11,EURUSD,short,Asia,615,London,616,623,m1,624,no,2,66,filled,1200,time,698,791,0,2.3409091,2.2348485,-16.006794
+2023-12-12,GBPUSD,long,morning,839,New York,839,848,m1,849,yes,4,138,filled,871,stop,,,0,-1.0072464,-1.057971,-17.064765
+2023-12-12,EURUSD,long,morning,874,New York,874,880,m1,881,no,3,68,filled,1200,time,1043,1042,0,2.7205882,2.6176471,-14.447118
+2023-12-13,GBPUSD,long,previous_weekday,619,London,622,624,m1,625,yes,2,52,filled,634,stop,,,0,-1.0192308,-1.1538462,-15.600964
+2023-12-13,GBPUSD,long,morning,880,New York,880,887,m1,888,yes,5,97,filled,907,stop,,,0,-1.0103093,-1.0824742,-16.683438
+2023-12-14,GBPUSD,short,Asia,549,London,553,553,m1,554,yes,5,59,filled,563,stop,,,0,-1.0169492,-1.1355932,-17.819031
+2023-12-14,EURUSD,short,Asia,661,London,665,665,m1,666,no,1,27,filled,670,stop,,,0,-1.037037,-1.2962963,-19.115328
+2023-12-15,GBPUSD,short,Asia,493,London,494,495,m1,496,yes,8,81,filled,570,protected,506,526,0,1.4938272,1.4074074,-17.70792
+2023-12-18,GBPUSD,short,Asia,456,London,456,463,m1,464,no,4,59,filled,949,target,486,576,0,6.5,6.3813559,-11.326564
+2023-12-19,GBPUSD,short,previous_weekday,620,London,620,628,m1,629,no,2,63,filled,652,stop,,,0,-1.015873,-1.1269841,-12.453549
+2023-12-19,EURUSD,short,morning,760,New York,764,764,m1,765,no,2,48,filled,770,stop,,,0,-1.0208333,-1.1666667,-13.620215
+2023-12-20,GBPUSD,long,previous_weekday,455,London,455,460,m1,461,yes,6,66,filled,639,protected,584,589,0,1.4924242,1.3863636,-12.233852
+2023-12-20,EURUSD,short,morning,899,New York,899,900,m1,901,yes,2,92,filled,932,protected,929,,0,-0.010869565,-0.086956522,-12.320808
+2023-12-22,EURUSD,short,Asia,498,London,499,503,m1,504,no,1,91,filled,542,stop,,,0,-1.010989,-1.0879121,-13.40872
+2023-12-26,EURUSD,long,morning,762,New York,766,766,m1,767,no,3,31,filled,1178,target,800,804,0,6.5,6.2741935,-7.1345266
+2023-12-27,GBPUSD,long,Asia,483,London,488,488,m1,489,yes,5,97,filled,509,stop,,,0,-1.0103093,-1.0824742,-8.2170008
+2023-12-28,EURUSD,short,Asia,453,London,455,456,m1,457,no,2,61,filled,537,protected,481,,0,-0.016393443,-0.13114754,-8.3481484
+2023-12-28,GBPUSD,long,morning,696,London,697,699,m1,700,yes,3,46,filled,727,stop,,,0,-1.0217391,-1.173913,-9.5220614
+2024-01-03,EURUSD,short,Asia,480,London,481,481,m1,482,no,3,53,filled,488,stop,,,0,-1.0188679,-1.1509434,-10.673005
+2024-01-03,GBPUSD,long,morning,685,London,686,686,m1,687,no,1,32,filled,693,stop,,,0,-1.03125,-1.25,-11.923005
+2024-01-03,GBPUSD,long,Asia,693,London,693,695,m1,696,no,6,69,filled,748,protected,733,,0,-0.014492754,-0.11594203,-12.038947
+2024-01-04,EURUSD,short,previous_weekday,584,London,586,594,m1,595,no,4,53,filled,601,stop,,,0,-1.0188679,-1.1509434,-13.18989
+2024-01-04,GBPUSD,long,morning,864,New York,864,872,m1,873,yes,5,81,filled,1200,time,892,912,0,2.1481481,2.0617284,-11.128162
+2024-01-05,GBPUSD,long,previous_weekday,586,London,586,589,m1,590,no,3,79,filled,609,stop,,,0,-1.0126582,-1.1012658,-12.229428
+2024-01-05,GBPUSD,long,morning,677,London,678,680,m1,681,yes,6,68,filled,810,protected,733,,0,-0.014705882,-0.11764706,-12.347075
+2024-01-05,EURUSD,short,morning,845,New York,846,848,m1,849,yes,3,88,filled,857,stop,,,0,-1.0113636,-1.0909091,-13.437984
+2024-01-08,GBPUSD,long,Asia,493,London,495,503,m1,504,no,7,85,filled,519,stop,,,0,-1.0117647,-1.0941176,-14.532101
+2024-01-10,EURUSD,short,morning,673,London,673,676,m1,677,yes,4,43,filled,794,protected,687,,0,-0.023255814,-0.18604651,-14.718148
+2024-01-10,GBPUSD,short,morning,794,New York,794,797,m1,798,no,3,59,filled,932,protected,859,,0,-0.016949153,-0.13559322,-14.853741
+2024-01-11,EURUSD,long,Asia,484,London,484,488,m1,489,yes,2,36,filled,524,protected,505,,0,-0.027777778,-0.22222222,-15.075963
+2024-01-11,EURUSD,short,morning,767,New York,767,776,m1,777,yes,3,31,filled,808,stop,,,0,-1.0322581,-1.2580645,-16.334028
+2024-01-12,GBPUSD,short,morning,878,New York,878,881,m1,882,yes,3,68,filled,887,stop,,,0,-1.0147059,-1.1176471,-17.451675
+2024-01-12,EURUSD,short,morning,884,New York,884,890,m1,891,no,4,56,filled,908,stop,,,0,-1.0178571,-1.1428571,-18.594532
+2024-01-12,EURUSD,short,Asia,908,New York,908,911,m1,912,no,4,55,filled,1200,time,944,949,0,3.8272727,3.7,-14.894532
+2024-01-15,GBPUSD,long,previous_weekday,588,London,588,594,m1,595,yes,4,63,filled,612,stop,,,0,-1.015873,-1.1269841,-16.021516
+2024-01-16,GBPUSD,long,morning,665,London,666,675,m1,676,no,5,70,filled,1077,protected,687,738,0,1.4928571,1.3928571,-14.628659
+2024-01-17,EURUSD,long,morning,810,New York,811,819,m1,820,yes,2,143,filled,895,stop,,,0,-1.006993,-1.0559441,-15.684603
+2024-01-18,EURUSD,long,Asia,492,London,492,497,m1,498,yes,2,60,filled,517,stop,,,0,-1.0166667,-1.1333333,-16.817937
+2024-01-18,EURUSD,long,morning,767,New York,770,774,m5,775,yes,3,46,filled,778,stop,,,0,-1.0217391,-1.173913,-17.99185
+2024-01-19,EURUSD,short,morning,671,London,672,676,m1,677,yes,2,33,filled,682,stop,,,0,-1.030303,-1.2424242,-19.234274
+2024-01-19,EURUSD,long,morning,879,New York,879,885,m1,886,no,2,68,filled,912,protected,900,,0,-0.014705882,-0.11764706,-19.351921
+2024-01-22,EURUSD,long,Asia,489,London,489,492,m1,493,no,2,52,filled,524,stop,,,0,-1.0192308,-1.1538462,-20.505767
+2024-01-22,EURUSD,long,morning,661,London,661,664,m1,665,yes,3,28,filled,680,protected,678,,0,-0.035714286,-0.28571429,-20.791481
+2024-01-23,EURUSD,long,morning,664,London,664,667,m1,668,no,1,29,filled,678,stop,,,0,-1.0344828,-1.2758621,-22.067343
+2024-01-24,EURUSD,short,morning,800,New York,800,801,m1,802,yes,3,30,filled,804,stop,,,0,-1.0333333,-1.2666667,-23.33401
+2024-01-24,EURUSD,short,previous_weekday,812,New York,812,816,m1,817,no,3,79,filled,830,stop,,,0,-1.0126582,-1.1012658,-24.435276
+2024-01-24,GBPUSD,short,morning,869,New York,869,872,m1,873,no,2,61,filled,1200,time,886,885,0,5.0409836,4.9262295,-19.509046
+2024-01-25,EURUSD,short,morning,795,New York,795,796,m1,797,yes,2,138,filled,811,protected,811,,0,-0.0072463768,-0.057971014,-19.567017
+2024-01-25,EURUSD,long,Asia,834,New York,835,839,m1,840,no,3,133,filled,841,stop,,,0,-1.0075188,-1.0601504,-20.627168
+2024-01-26,EURUSD,short,Asia,589,London,589,593,m1,594,no,3,47,filled,603,stop,,,0,-1.0212766,-1.1702128,-21.797381
+2024-01-26,GBPUSD,short,previous_weekday,670,London,674,674,m1,675,yes,5,59,filled,794,protected,774,,0,-0.016949153,-0.13559322,-21.932974
+2024-01-29,EURUSD,short,Asia,453,London,454,460,m1,461,no,2,29,filled,620,target,471,474,0,6.5,6.2586207,-15.674353
+2024-01-29,EURUSD,long,morning,801,New York,801,804,m1,805,no,2,55,filled,854,stop,,,0,-1.0181818,-1.1454545,-16.819808
+2024-01-31,EURUSD,short,previous_weekday,822,New York,823,831,m1,832,yes,3,74,filled,835,stop,,,0,-1.0135135,-1.1081081,-17.927916
+2024-01-31,GBPUSD,short,previous_weekday,854,New York,854,856,m1,857,no,4,58,filled,873,stop,,,0,-1.0172414,-1.137931,-19.065847
+2024-02-01,GBPUSD,long,morning,660,London,664,664,m1,665,yes,4,45,filled,683,stop,,,0,-1.0222222,-1.1777778,-20.243625
+2024-02-01,EURUSD,short,morning,686,London,686,690,m1,691,yes,1,32,filled,695,stop,,,0,-1.03125,-1.25,-21.493625
+2024-02-02,GBPUSD,short,previous_weekday,466,London,467,468,m1,469,no,6,50,filled,485,stop,,,0,-1.02,-1.16,-22.653625
+2024-02-02,GBPUSD,long,Asia,539,London,540,546,m1,547,yes,3,61,filled,810,protected,562,604,0,1.4918033,1.3770492,-21.276575
+2024-02-05,GBPUSD,short,Asia,486,London,487,495,m1,496,no,5,60,filled,541,protected,501,,0,-0.016666667,-0.13333333,-21.409909
+2024-02-05,EURUSD,long,morning,663,London,664,667,m1,668,yes,4,29,filled,696,protected,672,,0,-0.034482759,-0.27586207,-21.685771
+2024-02-06,EURUSD,long,morning,674,London,674,679,m1,680,yes,2,48,filled,746,protected,684,,0,-0.020833333,-0.16666667,-21.852437
+2024-02-06,EURUSD,long,previous_weekday,753,New York,753,758,m1,759,yes,3,53,filled,1200,time,770,788,0,3.5471698,3.4150943,-18.437343
+2024-02-07,EURUSD,short,morning,716,London,718,718,m1,719,yes,2,29,filled,772,protected,736,,0,-0.034482759,-0.27586207,-18.713205
+2024-02-07,GBPUSD,short,morning,810,New York,813,814,m1,815,no,2,56,filled,845,protected,826,,0,-0.017857143,-0.14285714,-18.856062
+2024-02-08,GBPUSD,long,Asia,473,London,475,476,m1,477,yes,3,42,filled,504,protected,494,,0,-0.023809524,-0.19047619,-19.046538
+2024-02-09,GBPUSD,long,Asia,549,London,549,553,m1,554,yes,5,52,filled,578,stop,,,0,-1.0192308,-1.1538462,-20.200385
+2024-02-09,EURUSD,long,Asia,579,London,582,583,m1,584,no,2,49,filled,589,stop,,,0,-1.0204082,-1.1632653,-21.36365
+2024-02-09,GBPUSD,long,morning,665,London,665,672,m1,673,yes,5,53,filled,751,protected,731,,0,-0.018867925,-0.1509434,-21.514593
+2024-02-09,EURUSD,short,morning,811,New York,811,821,m1,822,no,2,155,filled,854,stop,,,0,-1.0064516,-1.0516129,-22.566206
+2024-02-12,GBPUSD,long,Asia,505,London,505,508,m1,509,no,6,60,filled,523,stop,,,0,-1.0166667,-1.1333333,-23.69954
+2024-02-12,EURUSD,long,previous_weekday,830,New York,830,837,m1,838,yes,2,56,filled,910,protected,876,,0,-0.017857143,-0.14285714,-23.842397
+2024-02-13,GBPUSD,short,previous_weekday,455,London,456,462,m1,463,yes,6,94,filled,565,protected,527,,0,-0.010638298,-0.085106383,-23.927503
+2024-02-13,EURUSD,short,morning,667,London,667,670,m1,671,no,2,44,filled,681,stop,,,0,-1.0227273,-1.1818182,-25.109321
+2024-02-14,EURUSD,long,Asia,484,London,489,489,m1,490,no,3,53,filled,496,stop,,,0,-1.0188679,-1.1509434,-26.260265
+2024-02-14,EURUSD,short,morning,870,New York,871,874,m1,875,yes,2,44,filled,884,stop,,,0,-1.0227273,-1.1818182,-27.442083
+2024-02-16,GBPUSD,long,Asia,509,London,510,511,m1,512,yes,4,57,filled,541,stop,,,0,-1.0175439,-1.1403509,-28.582434
+2024-02-19,GBPUSD,short,Asia,451,London,456,456,m1,457,no,7,44,filled,481,protected,469,,0,-0.022727273,-0.18181818,-28.764252
+2024-02-19,EURUSD,long,Asia,569,London,569,574,m1,575,yes,2,34,filled,600,stop,,,0,-1.0294118,-1.2352941,-29.999546
+2024-02-19,EURUSD,long,morning,778,New York,782,782,m1,783,no,2,33,filled,803,protected,788,,0,-0.03030303,-0.24242424,-30.24197
+2024-02-20,EURUSD,short,Asia,533,London,533,540,m1,541,no,2,38,filled,548,stop,,,0,-1.0263158,-1.2105263,-31.452497
+2024-02-20,GBPUSD,short,morning,793,New York,798,798,m1,799,yes,5,68,filled,810,stop,,,0,-1.0147059,-1.1176471,-32.570144
+2024-02-21,EURUSD,long,Asia,520,London,520,527,m1,528,no,2,30,filled,529,stop,,,0,-1.0333333,-1.2666667,-33.83681
+2024-02-21,EURUSD,short,morning,852,New York,852,857,m1,858,yes,2,35,filled,889,protected,866,,0,-0.028571429,-0.22857143,-34.065382
+2024-02-22,EURUSD,long,morning,810,New York,810,815,m1,816,no,2,92,filled,835,stop,,,0,-1.0108696,-1.0869565,-35.152338
+2024-02-23,EURUSD,short,Asia,484,London,484,489,m1,490,no,2,36,filled,682,protected,517,575,0,1.4861111,1.2916667,-33.860672
+2024-02-23,EURUSD,long,morning,946,New York,948,950,m1,951,yes,2,54,filled,967,protected,961,,0,-0.018518519,-0.14814815,-34.00882
+2024-02-26,EURUSD,short,previous_weekday,586,London,587,591,m1,592,yes,2,26,filled,597,stop,,,0,-1.0384615,-1.3076923,-35.316512
+2024-02-27,GBPUSD,long,Asia,615,London,617,619,m1,620,no,4,42,filled,627,stop,,,0,-1.0238095,-1.1904762,-36.506988
+2024-02-27,GBPUSD,long,morning,822,New York,822,826,m1,827,yes,2,86,filled,892,stop,,,0,-1.0116279,-1.0930233,-37.600011
+2024-02-28,EURUSD,short,morning,830,New York,831,833,m1,834,yes,3,66,filled,838,stop,,,0,-1.0151515,-1.1212121,-38.721224
+2024-02-29,GBPUSD,long,Asia,455,London,456,458,m1,459,yes,5,55,filled,467,protected,466,,0,-0.018181818,-0.14545455,-38.866678
+2024-02-29,EURUSD,long,Asia,470,London,470,480,m1,481,no,3,97,filled,537,protected,498,,0,-0.010309278,-0.082474227,-38.949152
+2024-02-29,GBPUSD,short,Asia,547,London,552,553,m1,554,no,4,75,filled,596,protected,566,,0,-0.013333333,-0.10666667,-39.055819
+2024-02-29,EURUSD,short,morning,901,New York,903,904,m1,905,no,2,49,filled,1031,target,929,934,0,6.5,6.3571429,-32.698676
+2024-03-01,EURUSD,short,Asia,600,London,600,604,m1,605,no,1,78,filled,667,protected,613,,0,-0.012820513,-0.1025641,-32.80124
+2024-03-01,EURUSD,long,morning,896,New York,896,900,m1,901,no,3,143,filled,1200,time,916,,0,2.027972,1.979021,-30.822219
+2024-03-04,EURUSD,long,Asia,513,London,514,519,m1,520,yes,1,49,filled,776,protected,580,720,0,1.4897959,1.3469388,-29.475281
+2024-03-05,EURUSD,short,Asia,563,London,563,570,m1,571,yes,3,23,filled,620,protected,594,,0,-0.043478261,-0.34782609,-29.823107
+2024-03-05,EURUSD,short,previous_weekday,900,New York,904,904,m1,905,no,2,118,filled,1200,time,,,0,0.99152542,0.93220339,-28.890903
+2024-03-06,EURUSD,short,morning,820,New York,820,825,m1,826,yes,1,60,filled,828,stop,,,0,-1.0166667,-1.1333333,-30.024237
+2024-03-07,GBPUSD,short,morning,660,London,660,665,m1,666,yes,3,47,filled,727,protected,710,,0,-0.021276596,-0.17021277,-30.194449
+2024-03-07,EURUSD,short,Asia,876,New York,876,878,m1,879,no,3,79,filled,892,stop,,,0,-1.0126582,-1.1012658,-31.295715
+2024-03-07,EURUSD,short,previous_weekday,895,New York,897,905,m1,906,no,1,58,filled,936,stop,,,0,-1.0172414,-1.137931,-32.433646
+2024-03-08,GBPUSD,short,Asia,531,London,531,533,m1,534,yes,3,29,filled,543,stop,,,0,-1.0344828,-1.2758621,-33.709508
+2024-03-08,GBPUSD,short,morning,782,New York,783,789,m1,790,yes,4,62,filled,794,stop,,,0,-1.016129,-1.1290323,-34.838541
+2024-03-11,EURUSD,long,previous_weekday,839,New York,839,840,m1,841,yes,1,34,filled,844,stop,,,0,-1.0294118,-1.2352941,-36.073835
+2024-03-12,EURUSD,short,Asia,454,London,454,457,m1,458,yes,2,31,filled,738,protected,465,497,0,1.483871,1.2580645,-34.81577
+2024-03-13,GBPUSD,short,morning,692,London,696,696,m1,697,no,3,44,filled,706,stop,,,0,-1.0227273,-1.1818182,-35.997588
+2024-03-13,EURUSD,short,previous_weekday,711,London,712,718,m1,719,yes,3,39,filled,741,stop,,,0,-1.025641,-1.2051282,-37.202717
+2024-03-14,EURUSD,long,morning,744,New York,745,748,m1,749,yes,1,40,filled,750,stop,,,0,-1.025,-1.2,-38.402717
+2024-03-15,EURUSD,short,Asia,466,London,467,474,m1,475,yes,1,26,filled,502,protected,477,,0,-0.038461538,-0.30769231,-38.710409
+2024-03-15,GBPUSD,short,Asia,574,London,574,580,m1,581,no,6,54,filled,586,stop,,,0,-1.0185185,-1.1481481,-39.858557
+2024-03-15,GBPUSD,short,morning,702,London,705,710,m1,711,yes,5,36,filled,740,protected,727,,0,-0.027777778,-0.22222222,-40.080779
+2024-03-18,EURUSD,short,previous_weekday,577,London,580,581,m1,582,yes,1,22,filled,654,stop,,,0,-1.0454545,-1.3636364,-41.444416
+2024-03-18,GBPUSD,long,Asia,881,New York,883,885,m1,886,yes,4,73,filled,901,stop,,,0,-1.0136986,-1.109589,-42.554005
+2024-03-19,GBPUSD,short,morning,866,New York,868,868,m1,869,yes,5,48,filled,895,stop,,,0,-1.0208333,-1.1666667,-43.720671
+2024-03-20,EURUSD,long,Asia,484,London,484,490,m1,491,no,1,42,filled,495,stop,,,0,-1.0238095,-1.1904762,-44.911147
+2024-03-21,GBPUSD,long,Asia,452,London,453,461,m1,462,yes,2,44,filled,466,stop,,,0,-1.0227273,-1.1818182,-46.092966
+2024-03-21,GBPUSD,long,morning,670,London,670,672,m1,673,yes,1,37,filled,677,stop,,,0,-1.027027,-1.2162162,-47.309182
+2024-03-25,GBPUSD,short,Asia,588,London,589,595,m1,596,no,5,38,filled,603,stop,,,0,-1.0263158,-1.2105263,-48.519708
+2024-03-25,GBPUSD,short,morning,670,London,670,676,m1,677,yes,1,29,filled,681,stop,,,0,-1.0344828,-1.2758621,-49.79557
+2024-03-26,GBPUSD,long,morning,750,New York,750,757,m1,758,yes,3,79,filled,770,stop,,,0,-1.0126582,-1.1012658,-50.896836
+2024-03-26,EURUSD,long,morning,873,New York,873,877,m1,878,no,1,52,filled,904,stop,,,0,-1.0192308,-1.1538462,-52.050682
+2024-03-27,GBPUSD,short,morning,691,London,692,693,m1,694,yes,2,36,filled,1176,protected,702,707,0,1.4861111,1.2916667,-50.759016
+2024-03-28,GBPUSD,long,Asia,483,London,483,484,m1,485,no,3,36,filled,489,stop,,,0,-1.0277778,-1.2222222,-51.981238
+2024-03-28,GBPUSD,long,previous_weekday,515,London,515,519,m1,520,no,4,57,filled,546,stop,,,0,-1.0175439,-1.1403509,-53.121589
+2024-04-01,GBPUSD,long,Asia,402,London,402,410,m1,411,yes,4,28,filled,457,protected,428,,0,-0.035714286,-0.28571429,-53.407303
+2024-04-01,GBPUSD,long,previous_weekday,625,London,628,629,m1,630,yes,4,29,filled,729,protected,696,,0,-0.034482759,-0.27586207,-53.683165
+2024-04-01,EURUSD,long,morning,734,New York,737,737,m1,738,no,1,32,filled,742,stop,,,0,-1.03125,-1.25,-54.933165
+2024-04-02,GBPUSD,short,morning,717,New York,719,723,m1,724,no,4,60,filled,843,protected,740,788,0,1.4916667,1.375,-53.558165
+2024-04-03,EURUSD,long,Asia,425,London,425,434,m5,435,yes,1,31,filled,548,protected,463,516,0,1.483871,1.2580645,-52.3001
+2024-04-03,GBPUSD,short,Asia,557,London,558,560,m1,561,yes,2,46,filled,586,stop,,,0,-1.0217391,-1.173913,-53.474014
+2024-04-04,GBPUSD,short,Asia,404,London,406,408,m1,409,yes,2,34,filled,425,protected,419,,0,-0.029411765,-0.23529412,-53.709308
+2024-04-04,GBPUSD,short,morning,783,New York,783,784,m5,785,no,3,27,filled,795,protected,789,,0,-0.037037037,-0.2962963,-54.005604
+2024-04-05,EURUSD,short,Asia,510,London,511,515,m1,516,yes,2,29,filled,524,stop,,,0,-1.0344828,-1.2758621,-55.281466
+2024-04-05,GBPUSD,short,morning,732,New York,737,737,m1,738,yes,4,33,filled,740,stop,,,0,-1.030303,-1.2424242,-56.52389
+2024-04-08,EURUSD,long,Asia,537,London,539,542,m1,543,yes,3,26,filled,547,stop,,,0,-1.0384615,-1.3076923,-57.831583
+2024-04-08,GBPUSD,long,Asia,728,New York,729,732,m1,733,no,1,39,filled,949,target,761,780,0,6.5,6.3205128,-51.51107
+2024-04-09,EURUSD,short,Asia,569,London,572,577,m1,578,no,2,43,filled,582,stop,,,0,-1.0232558,-1.1860465,-52.697116
+2024-04-09,GBPUSD,short,morning,752,New York,752,757,m1,758,no,2,32,filled,760,stop,,,0,-1.03125,-1.25,-53.947116
+2024-04-10,EURUSD,short,Asia,508,London,508,514,m1,515,no,1,28,filled,536,stop,,,0,-1.0357143,-1.2857143,-55.232831
+2024-04-11,EURUSD,long,previous_weekday,417,London,420,420,m1,421,yes,2,43,filled,587,protected,432,435,0,1.4883721,1.3255814,-53.907249
+2024-04-11,GBPUSD,long,Asia,615,London,617,618,m1,619,no,2,57,filled,705,protected,656,,0,-0.01754386,-0.14035088,-54.0476
+2024-04-11,EURUSD,long,morning,717,New York,717,724,m5,725,yes,2,44,filled,735,stop,,,0,-1.0227273,-1.1818182,-55.229418
+2024-04-11,GBPUSD,short,morning,770,New York,771,775,m1,776,yes,3,87,filled,789,stop,,,0,-1.0114943,-1.091954,-56.321372
+2024-04-15,EURUSD,long,previous_weekday,887,New York,887,889,m1,890,yes,2,47,filled,1067,protected,929,947,0,1.4893617,1.3404255,-54.980947
+2024-04-16,GBPUSD,short,Asia,516,London,517,521,m1,522,yes,4,63,filled,545,protected,531,,0,-0.015873016,-0.12698413,-55.107931
+2024-04-17,EURUSD,short,Asia,413,London,416,420,m1,421,no,2,73,filled,500,stop,,,0,-1.0136986,-1.109589,-56.21752
+2024-04-18,EURUSD,long,morning,742,New York,746,746,m1,747,no,2,39,filled,750,stop,,,0,-1.025641,-1.2051282,-57.422648
+2024-04-18,GBPUSD,long,Asia,754,New York,754,757,m1,758,no,2,106,filled,820,stop,,,0,-1.009434,-1.0754717,-58.49812
+2024-04-19,EURUSD,short,morning,742,New York,742,745,m1,746,no,2,49,filled,750,stop,,,0,-1.0204082,-1.1632653,-59.661385
+2024-04-22,EURUSD,long,Asia,459,London,459,463,m1,464,no,2,29,filled,490,protected,470,,0,-0.034482759,-0.27586207,-59.937247
+2024-04-24,EURUSD,long,morning,732,New York,733,734,m1,735,yes,2,74,filled,761,protected,761,,0,-0.013513514,-0.10810811,-60.045355
+2024-04-26,EURUSD,short,previous_weekday,482,London,482,485,m1,486,yes,2,106,filled,505,stop,,,0,-1.009434,-1.0754717,-61.120827
+2024-04-26,GBPUSD,long,morning,769,New York,769,775,m1,776,no,4,109,filled,850,stop,,,0,-1.0091743,-1.0733945,-62.194221
+2024-04-29,GBPUSD,long,Asia,554,London,554,560,m1,561,no,1,65,filled,1200,time,574,586,0,5.1692308,5.0615385,-57.132683
+2024-04-30,EURUSD,short,previous_weekday,576,London,576,582,m1,583,yes,1,27,filled,626,protected,605,604,0,1.4814815,1.2222222,-55.910461
+2024-05-01,EURUSD,short,Asia,509,London,509,517,m1,518,no,2,41,filled,566,stop,,,0,-1.0243902,-1.195122,-57.105583
+2024-05-03,GBPUSD,short,Asia,488,London,492,492,m1,493,no,1,46,filled,503,stop,,,0,-1.0217391,-1.173913,-58.279496
+2024-05-03,GBPUSD,long,Asia,865,New York,866,870,m1,871,yes,3,123,filled,978,protected,931,,0,-0.0081300813,-0.06504065,-58.344536
+2024-05-06,GBPUSD,short,Asia,398,London,399,408,m1,409,yes,4,41,filled,423,stop,,,0,-1.0243902,-1.195122,-59.539658
+2024-05-07,EURUSD,long,previous_weekday,392,London,393,399,m1,400,no,2,47,filled,485,protected,411,,0,-0.021276596,-0.17021277,-59.709871
+2024-05-07,GBPUSD,short,morning,697,New York,697,699,m1,700,no,3,45,filled,726,stop,,,0,-1.0222222,-1.1777778,-60.887649
+2024-05-08,GBPUSD,long,Asia,426,London,431,431,m1,432,yes,3,47,filled,445,stop,,,0,-1.0212766,-1.1702128,-62.057862
+2024-05-08,EURUSD,long,Asia,447,London,447,451,m1,452,no,2,65,filled,472,stop,,,0,-1.0153846,-1.1230769,-63.180939
+2024-05-09,EURUSD,long,morning,694,New York,695,698,m1,699,no,1,51,filled,705,stop,,,0,-1.0196078,-1.1568627,-64.337801
+2024-05-10,EURUSD,long,Asia,408,London,409,411,m1,412,yes,1,44,filled,603,protected,422,,0,-0.022727273,-0.18181818,-64.51962
+2024-05-14,EURUSD,short,Asia,557,London,557,561,m1,562,no,1,24,filled,600,stop,,,0,-1.0416667,-1.3333333,-65.852953
+2024-05-14,EURUSD,short,previous_weekday,764,New York,764,767,m1,768,yes,3,85,filled,776,stop,,,0,-1.0117647,-1.0941176,-66.94707
+2024-05-14,GBPUSD,short,morning,777,New York,778,778,m1,779,no,4,86,filled,787,stop,,,0,-1.0116279,-1.0930233,-68.040094
+2024-05-15,EURUSD,long,morning,700,New York,700,702,m1,703,yes,2,26,filled,750,target,720,723,0,6.5,6.2307692,-61.809325
+2024-05-20,EURUSD,long,Asia,565,London,565,572,m1,573,no,1,30,filled,576,stop,,,0,-1.0333333,-1.2666667,-63.075991
+2024-05-20,GBPUSD,short,morning,853,New York,853,855,m1,856,yes,4,30,filled,869,protected,861,,0,-0.033333333,-0.26666667,-63.342658
+2024-05-20,GBPUSD,short,Asia,872,New York,874,876,m1,877,no,3,31,filled,984,stop,,,0,-1.0322581,-1.2580645,-64.600722
+2024-05-21,EURUSD,long,morning,751,New York,752,752,m1,753,yes,2,45,filled,761,stop,,,0,-1.0222222,-1.1777778,-65.7785
+2024-05-21,GBPUSD,long,Asia,780,New York,780,786,m1,787,no,2,139,filled,1200,time,822,,0,0.95683453,0.90647482,-64.872025
+2024-05-22,EURUSD,long,Asia,439,London,440,446,m1,447,yes,4,33,filled,505,stop,,,0,-1.030303,-1.2424242,-66.11445
+2024-05-22,EURUSD,long,previous_weekday,560,London,560,568,m1,569,yes,1,27,filled,629,stop,,,0,-1.037037,-1.2962963,-67.410746
+2024-05-23,GBPUSD,long,Asia,435,London,435,438,m1,439,no,5,121,filled,518,protected,498,,0,-0.0082644628,-0.066115702,-67.476862
+2024-05-24,EURUSD,short,morning,746,New York,746,747,m1,748,yes,2,31,filled,751,protected,751,,0,-0.12903226,-0.35483871,-67.8317
+2024-05-27,GBPUSD,short,Asia,411,London,412,419,m1,420,yes,7,24,filled,424,stop,,,0,-1.0416667,-1.3333333,-69.165034
+2024-05-27,EURUSD,short,Asia,441,London,441,444,m1,445,no,1,26,filled,490,protected,482,,0,-0.038461538,-0.30769231,-69.472726
+2024-05-27,EURUSD,long,morning,724,New York,724,733,m1,734,yes,1,41,filled,1047,gap_assumption,826,825,0,1.4878049,1.3170732,-68.155653
+2024-05-28,GBPUSD,long,Asia,418,London,420,422,m1,423,yes,4,57,filled,505,stop,,,0,-1.0175439,-1.1403509,-69.296004
+2024-05-28,EURUSD,long,Asia,840,New York,840,849,m1,850,no,2,68,filled,1080,protected,889,,0,-0.014705882,-0.11764706,-69.413651
+2024-05-29,EURUSD,short,Asia,437,London,439,443,m1,444,no,2,27,filled,488,target,463,480,0,6.5,6.2407407,-63.17291
+2024-05-29,GBPUSD,long,Asia,633,London,633,640,m1,641,no,2,41,filled,663,stop,,,0,-1.0243902,-1.195122,-64.368032
+2024-05-30,GBPUSD,long,Asia,406,London,407,415,m1,416,yes,4,41,filled,756,target,424,430,0,6.5,6.3292683,-58.038764
+2024-05-30,GBPUSD,short,morning,754,New York,759,759,m1,760,no,3,53,filled,776,stop,,,0,-1.0188679,-1.1509434,-59.189707
+2024-05-31,EURUSD,short,previous_weekday,587,London,592,592,m1,593,yes,1,38,filled,601,stop,,,0,-1.0263158,-1.2105263,-60.400233
+2024-05-31,GBPUSD,short,morning,750,New York,750,757,m1,758,no,4,96,filled,759,stop,,,0,-1.0104167,-1.0833333,-61.483567
+2024-05-31,GBPUSD,short,previous_weekday,777,New York,779,787,m1,788,no,2,80,filled,794,stop,,,0,-1.0125,-1.1,-62.583567
+2024-06-03,EURUSD,short,Asia,420,London,420,421,m1,422,yes,2,47,filled,840,protected,436,478,0,1.4893617,1.3404255,-61.243141
+2024-06-03,EURUSD,short,previous_weekday,855,New York,855,860,m1,861,no,3,68,filled,917,stop,,,0,-1.0147059,-1.1176471,-62.360788
+2024-06-05,GBPUSD,short,Asia,452,London,452,459,m1,460,yes,6,41,filled,716,protected,472,671,0,1.4878049,1.3170732,-61.043715
+2024-06-05,GBPUSD,short,morning,729,New York,733,733,m1,734,yes,8,37,filled,735,stop,,,0,-1.027027,-1.2162162,-62.259931
+2024-06-05,EURUSD,short,Asia,781,New York,781,785,m1,786,no,2,47,filled,803,stop,,,0,-1.0212766,-1.1702128,-63.430144
+2024-06-06,EURUSD,short,Asia,750,New York,753,754,m1,755,yes,3,112,filled,1200,time,,,0,0.16071429,0.098214286,-63.33193
+2024-06-07,EURUSD,short,Asia,433,London,435,438,m1,439,no,2,24,filled,699,protected,451,482,0,1.4791667,1.1875,-62.14443
+2024-06-10,EURUSD,long,Asia,422,London,422,426,m1,427,no,2,68,filled,567,protected,449,,0,-0.014705882,-0.11764706,-62.262077
+2024-06-11,EURUSD,long,Asia,440,London,441,442,m1,443,no,2,28,filled,476,protected,464,,0,-0.035714286,-0.28571429,-62.547791
+2024-06-13,EURUSD,short,Asia,467,London,467,474,m5,475,yes,1,22,filled,665,target,490,500,0,6.5,6.1818182,-56.365973
+2024-06-13,GBPUSD,long,morning,690,New York,694,694,m1,695,no,2,31,filled,710,stop,,,0,-1.0322581,-1.2580645,-57.624037
+2024-06-13,GBPUSD,short,morning,750,New York,750,756,m1,757,yes,3,122,filled,1200,time,876,888,0,2.7540984,2.6967213,-54.927316
+2024-06-14,EURUSD,long,morning,811,New York,813,817,m1,818,no,2,72,filled,830,stop,,,0,-1.0138889,-1.1111111,-56.038427
+2024-06-17,EURUSD,short,Asia,447,London,449,455,m1,456,yes,2,45,filled,485,protected,467,,0,-0.022222222,-0.17777778,-56.216205
+2024-06-17,GBPUSD,short,morning,880,New York,881,888,m1,889,no,4,31,filled,898,stop,,,0,-1.0322581,-1.2580645,-57.474269
+2024-06-18,EURUSD,short,morning,801,New York,801,808,m1,809,yes,1,43,filled,822,stop,,,0,-1.0232558,-1.1860465,-58.660316
+2024-06-18,GBPUSD,short,Asia,844,New York,845,848,m1,849,no,5,58,filled,859,stop,,,0,-1.0172414,-1.137931,-59.798247
+2024-06-21,EURUSD,long,Asia,428,London,429,433,m1,434,no,1,58,filled,435,stop,,,0,-1.0172414,-1.137931,-60.936178
+2024-06-21,GBPUSD,long,morning,825,New York,828,829,m1,830,yes,5,127,filled,1200,time,1005,,0,1.1653543,1.1102362,-59.825942
+2024-06-25,EURUSD,long,Asia,419,London,423,423,m1,424,yes,1,40,filled,429,stop,,,0,-1.025,-1.2,-61.025942
+2024-06-25,GBPUSD,short,Asia,513,London,518,518,m1,519,yes,2,36,filled,533,stop,,,0,-1.0277778,-1.2222222,-62.248164
+2024-06-26,GBPUSD,long,previous_weekday,434,London,439,439,m1,440,no,4,50,filled,453,stop,,,0,-1.02,-1.16,-63.408164
+2024-06-27,EURUSD,short,Asia,390,London,395,395,m1,396,no,2,34,filled,435,protected,405,,0,-0.029411765,-0.23529412,-63.643458
+2024-06-27,EURUSD,short,previous_weekday,759,New York,760,765,m1,766,yes,1,58,filled,774,stop,,,0,-1.0172414,-1.137931,-64.781389
+2024-06-28,GBPUSD,long,morning,843,New York,843,849,m1,850,yes,4,45,filled,874,stop,,,0,-1.0222222,-1.1777778,-65.959167
+2024-06-28,GBPUSD,long,Asia,877,New York,878,881,m1,882,yes,1,56,filled,1200,time,891,891,0,2.9285714,2.8035714,-63.155596
+2024-07-01,GBPUSD,long,morning,760,New York,765,765,m1,766,no,2,44,filled,840,target,794,800,0,6.5,6.3409091,-56.814686
+2024-07-02,EURUSD,long,Asia,402,London,402,404,m1,405,yes,2,38,filled,415,stop,,,0,-1.0263158,-1.2105263,-58.025213
+2024-07-02,EURUSD,short,morning,786,New York,786,790,m1,791,no,1,44,filled,815,stop,,,0,-1.0227273,-1.1818182,-59.207031
+2024-07-03,EURUSD,short,Asia,426,London,428,429,m1,430,yes,3,44,filled,445,stop,,,0,-1.0227273,-1.1818182,-60.388849
+2024-07-04,EURUSD,short,Asia,423,London,423,427,m1,428,yes,1,46,filled,466,stop,,,0,-1.0217391,-1.173913,-61.562762
+2024-07-05,GBPUSD,short,morning,728,New York,728,735,m1,736,yes,3,54,filled,749,stop,,,0,-1.0185185,-1.1481481,-62.71091
+2024-07-08,GBPUSD,long,Asia,415,London,415,416,m1,417,no,2,39,filled,420,stop,,,0,-1.025641,-1.2051282,-63.916039
+2024-07-08,EURUSD,short,Asia,467,London,469,470,m1,471,yes,2,43,filled,482,stop,,,0,-1.0232558,-1.1860465,-65.102085
+2024-07-08,GBPUSD,short,Asia,484,London,485,493,m1,494,no,3,31,filled,513,stop,,,0,-1.0322581,-1.2580645,-66.36015
+2024-07-08,EURUSD,short,previous_weekday,524,London,524,529,m1,530,no,2,24,filled,568,protected,548,,0,-0.041666667,-0.33333333,-66.693483
+2024-07-09,GBPUSD,long,Asia,468,London,469,471,m1,472,no,2,55,filled,694,protected,545,630,0,1.4909091,1.3636364,-65.329847
+2024-07-09,GBPUSD,long,morning,701,New York,703,705,m1,706,no,5,49,filled,760,protected,747,,0,-0.020408163,-0.16326531,-65.493112
+2024-07-10,GBPUSD,short,morning,696,New York,697,701,m1,702,no,3,40,filled,811,stop,,,0,-1.025,-1.2,-66.693112
+2024-07-11,EURUSD,long,Asia,407,London,407,413,m1,414,yes,3,36,filled,750,target,453,527,0,6.5,6.3055556,-60.387556
+2024-07-12,EURUSD,long,Asia,403,London,403,405,m1,406,yes,2,26,filled,414,stop,,,0,-1.0384615,-1.3076923,-61.695249
+2024-07-12,GBPUSD,short,previous_weekday,581,London,582,585,m1,586,yes,1,29,filled,600,stop,,,0,-1.0344828,-1.2758621,-62.971111
+2024-07-12,EURUSD,short,previous_weekday,851,New York,851,855,m1,856,no,2,69,filled,873,stop,,,0,-1.0144928,-1.115942,-64.087053
+2024-07-15,GBPUSD,short,previous_weekday,540,London,542,544,m1,545,yes,3,58,filled,799,protected,609,740,0,1.4913793,1.3706897,-62.716363
+2024-07-16,GBPUSD,short,Asia,470,London,475,478,m1,479,no,3,56,filled,536,protected,526,,0,-0.017857143,-0.14285714,-62.85922
+2024-07-16,EURUSD,short,morning,721,New York,721,729,m5,730,yes,2,30,filled,741,stop,,,0,-1.0333333,-1.2666667,-64.125887
+2024-07-17,EURUSD,long,Asia,426,London,426,427,m1,428,yes,1,53,filled,1200,time,435,510,0,4.8962264,4.7641509,-59.361736
+2024-07-18,EURUSD,long,morning,735,New York,735,735,m1,736,no,2,65,filled,771,stop,,,0,-1.0153846,-1.1230769,-60.484813
+2024-07-22,GBPUSD,short,Asia,563,London,564,565,m1,566,yes,3,38,filled,588,protected,573,,0,-0.026315789,-0.21052632,-60.695339
+2024-07-22,EURUSD,long,previous_weekday,765,New York,765,771,m1,772,yes,2,41,filled,848,protected,822,,0,-0.024390244,-0.19512195,-60.890461
+2024-07-22,GBPUSD,long,morning,856,New York,859,860,m1,861,no,2,26,filled,863,stop,,,0,-1.0384615,-1.3076923,-62.198153
+2024-07-23,EURUSD,long,morning,716,New York,716,725,m1,726,yes,2,50,filled,773,stop,,,0,-1.02,-1.16,-63.358153
+2024-07-24,GBPUSD,short,previous_weekday,821,New York,825,825,m1,826,yes,6,76,filled,1200,time,883,1097,0,3.3552632,3.2631579,-60.094996
+2024-07-25,EURUSD,long,Asia,396,London,396,400,m1,401,no,2,24,filled,416,stop,,,0,-1.0416667,-1.3333333,-61.428329
+2024-07-25,GBPUSD,long,previous_weekday,433,London,436,436,m1,437,yes,5,54,filled,645,protected,460,476,0,1.4907407,1.3611111,-60.067218
+2024-07-26,EURUSD,short,Asia,712,New York,714,715,m1,716,no,1,29,filled,720,stop,,,0,-1.0344828,-1.2758621,-61.34308
+2024-07-26,GBPUSD,long,Asia,750,New York,750,750,m1,751,no,10,138,filled,865,stop,,,0,-1.0072464,-1.057971,-62.401051
+2024-07-26,GBPUSD,long,previous_weekday,865,New York,866,868,m1,869,yes,2,62,filled,874,stop,,,0,-1.016129,-1.1290323,-63.530083
+2024-07-30,EURUSD,short,Asia,430,London,430,439,m1,440,no,2,35,filled,482,protected,478,,0,-0.028571429,-0.22857143,-63.758654
+2024-07-30,GBPUSD,long,morning,720,New York,720,722,m1,723,yes,2,36,filled,731,stop,,,0,-1.0277778,-1.2222222,-64.980877
+2024-07-30,EURUSD,long,previous_weekday,779,New York,780,782,m1,783,yes,2,37,filled,840,protected,797,,0,-0.027027027,-0.21621622,-65.197093
+2024-07-31,GBPUSD,long,Asia,425,London,426,429,m1,430,yes,5,43,filled,435,stop,,,0,-1.0232558,-1.1860465,-66.383139
+2024-07-31,EURUSD,long,Asia,436,London,437,444,m1,445,no,2,66,filled,488,stop,,,0,-1.0151515,-1.1212121,-67.504352
+2024-07-31,GBPUSD,short,Asia,750,New York,750,755,m1,756,no,2,110,filled,870,protected,845,,0,-0.0090909091,-0.072727273,-67.577079
+2024-08-05,GBPUSD,short,Asia,453,London,454,456,m1,457,no,8,84,filled,468,stop,,,0,-1.0119048,-1.0952381,-68.672317
+2024-08-06,GBPUSD,long,morning,739,New York,741,741,m1,742,no,3,94,filled,750,stop,,,0,-1.0106383,-1.0851064,-69.757423
+2024-08-08,EURUSD,long,previous_weekday,759,New York,759,764,m1,765,no,4,81,filled,767,stop,,,0,-1.0123457,-1.0987654,-70.856189
+2024-08-09,EURUSD,long,Asia,709,New York,709,712,m1,713,no,2,32,filled,737,protected,727,,0,-0.03125,-0.25,-71.106189
+2024-08-09,EURUSD,short,morning,863,New York,867,871,m1,872,yes,2,47,filled,949,protected,899,,0,-0.021276596,-0.17021277,-71.276402
+2024-08-12,EURUSD,short,Asia,414,London,415,419,m1,420,no,3,30,filled,432,stop,,,0,-1.0333333,-1.2666667,-72.543068
+2024-08-12,EURUSD,short,previous_weekday,825,New York,826,827,m1,828,no,1,51,filled,877,protected,841,,0,-0.019607843,-0.15686275,-72.699931
+2024-08-12,GBPUSD,short,morning,881,New York,881,887,m1,888,no,4,88,filled,897,stop,,,0,-1.0113636,-1.0909091,-73.79084
+2024-08-13,EURUSD,long,Asia,434,London,434,439,m1,440,yes,3,39,filled,458,protected,452,,0,-0.025641026,-0.20512821,-73.995968
+2024-08-13,GBPUSD,short,morning,805,New York,807,814,m1,815,no,6,44,filled,818,stop,,,0,-1.0227273,-1.1818182,-75.177786
+2024-08-14,EURUSD,short,previous_weekday,418,London,420,423,m1,424,yes,1,57,filled,434,stop,,,0,-1.0175439,-1.1403509,-76.318137
+2024-08-14,GBPUSD,short,morning,880,New York,882,884,m1,885,no,2,59,filled,1200,time,903,927,0,4.1186441,4,-72.318137
+2024-08-15,GBPUSD,short,previous_weekday,740,New York,740,744,m1,745,yes,5,59,filled,788,target,751,750,0,6.5,6.3813559,-65.936781
+2024-08-16,EURUSD,short,Asia,392,London,393,394,m1,395,no,3,26,filled,423,protected,405,,0,-0.038461538,-0.30769231,-66.244474
+2024-08-16,GBPUSD,short,morning,729,New York,731,731,m1,732,yes,4,59,filled,750,stop,,,0,-1.0169492,-1.1355932,-67.380067
+2024-08-19,EURUSD,long,morning,789,New York,789,792,m1,793,no,2,34,filled,874,target,834,838,0,6.5,6.2941176,-61.085949
+2024-08-20,EURUSD,long,Asia,454,London,457,457,m1,458,yes,2,45,filled,564,protected,476,,0,-0.022222222,-0.17777778,-61.263727
+2024-08-21,EURUSD,long,morning,701,New York,701,708,m1,709,yes,2,28,filled,820,protected,719,749,0,1.4821429,1.2321429,-60.031584
+2024-08-22,EURUSD,long,morning,750,New York,750,756,m1,757,yes,2,61,filled,817,protected,765,,0,-0.016393443,-0.13114754,-60.162732
+2024-08-22,EURUSD,long,previous_weekday,863,New York,863,865,m1,866,yes,2,80,filled,916,protected,897,,0,-0.0125,-0.1,-60.262732
+2024-08-23,EURUSD,short,Asia,411,London,413,419,m1,420,no,3,27,filled,425,stop,,,0,-1.037037,-1.2962963,-61.559028
+2024-08-23,EURUSD,long,Asia,470,London,470,472,m1,473,yes,2,49,filled,595,protected,508,,0,-0.020408163,-0.16326531,-61.722293
+2024-09-02,GBPUSD,long,morning,691,New York,693,697,m1,698,yes,4,46,filled,1107,gap_assumption,761,768,0,1.4891304,1.3369565,-60.385337
+2024-09-03,EURUSD,short,morning,840,New York,840,840,m1,841,no,2,146,filled,1200,time,860,,0,1.0136986,0.96575342,-59.419583
+2024-09-04,GBPUSD,long,Asia,423,London,424,429,m1,430,yes,5,91,filled,618,protected,453,,0,-0.010989011,-0.087912088,-59.507495
+2024-09-04,GBPUSD,short,morning,786,New York,790,791,m1,792,yes,4,56,filled,804,stop,,,0,-1.0178571,-1.1428571,-60.650353
+2024-09-05,EURUSD,long,morning,883,New York,888,888,m1,889,yes,1,40,filled,1200,time,949,950,0,4.4625,4.2875,-56.362853
+2024-09-09,GBPUSD,long,previous_weekday,395,London,395,396,m1,397,no,2,43,filled,407,stop,,,0,-1.0232558,-1.1860465,-57.548899
+2024-09-09,EURUSD,long,morning,691,New York,691,692,m1,693,yes,2,42,filled,778,protected,720,,0,-0.023809524,-0.19047619,-57.739375
+2024-09-09,GBPUSD,long,morning,878,New York,879,885,m1,886,no,5,65,filled,1193,protected,976,979,0,1.4923077,1.3846154,-56.35476
+2024-09-10,EURUSD,short,Asia,401,London,403,404,m1,405,no,3,37,filled,411,stop,,,0,-1.027027,-1.2162162,-57.570976
+2024-09-10,EURUSD,long,Asia,711,New York,714,714,m1,715,yes,2,40,filled,747,protected,741,,0,-0.025,-0.2,-57.770976
+2024-09-11,EURUSD,short,Asia,451,London,451,453,m1,454,yes,1,59,filled,493,protected,479,,0,-0.016949153,-0.13559322,-57.906569
+2024-09-11,GBPUSD,long,previous_weekday,765,New York,766,774,m1,775,no,3,96,filled,819,stop,,,0,-1.0104167,-1.0833333,-58.989903
+2024-09-12,EURUSD,long,Asia,481,London,481,485,m1,486,yes,3,43,filled,734,protected,505,646,0,1.4883721,1.3255814,-57.664321
+2024-09-12,GBPUSD,short,morning,766,New York,766,770,m1,771,no,4,87,filled,787,stop,,,0,-1.0114943,-1.091954,-58.756275
+2024-09-13,GBPUSD,long,Asia,400,London,402,404,m1,405,no,3,52,filled,410,stop,,,0,-1.0192308,-1.1538462,-59.910121
+2024-09-13,GBPUSD,short,Asia,567,London,570,570,m1,571,no,4,49,filled,789,protected,593,611,0,1.4897959,1.3469388,-58.563183
+2024-09-13,EURUSD,short,morning,790,New York,790,795,m1,796,no,2,51,filled,1200,time,828,961,0,3.3823529,3.245098,-55.318085
+2024-09-16,EURUSD,short,morning,749,New York,753,754,m1,755,no,2,79,filled,778,protected,762,,0,-0.012658228,-0.10126582,-55.41935
+2024-09-17,GBPUSD,long,Asia,434,London,434,436,m1,437,no,7,69,filled,750,protected,461,532,0,1.4927536,1.3913043,-54.028046
+2024-09-17,EURUSD,long,morning,785,New York,785,786,m1,787,yes,4,57,filled,806,protected,790,,0,-0.01754386,-0.14035088,-54.168397
+2024-09-18,EURUSD,long,Asia,412,London,414,418,m1,419,yes,2,42,filled,761,protected,437,480,0,1.4880952,1.3214286,-52.846968
+2024-09-18,EURUSD,long,previous_weekday,872,New York,872,878,m1,879,yes,2,38,filled,1080,target,974,973,0,6.5,6.3157895,-46.531179
+2024-09-19,EURUSD,long,morning,767,New York,768,771,m1,772,yes,2,54,filled,779,stop,,,0,-1.0185185,-1.1481481,-47.679327
+2024-09-19,GBPUSD,long,morning,825,New York,827,829,m1,830,no,4,78,filled,1200,time,878,878,0,5.025641,4.9358974,-42.74343
+2024-09-23,GBPUSD,long,previous_weekday,439,London,439,441,m1,442,no,3,104,filled,469,stop,,,0,-1.0096154,-1.0769231,-43.820353
+2024-09-24,GBPUSD,short,morning,742,New York,742,744,m1,745,yes,2,55,filled,754,stop,,,0,-1.0181818,-1.1454545,-44.965807
+2024-09-24,EURUSD,short,morning,761,New York,763,767,m1,768,no,2,66,filled,840,protected,827,,0,-0.015151515,-0.12121212,-45.087019
+2024-09-25,EURUSD,long,Asia,507,London,507,511,m1,512,no,2,33,filled,518,protected,516,,0,-0.03030303,-0.24242424,-45.329444
+2024-09-25,EURUSD,short,Asia,750,New York,754,754,m1,755,yes,2,98,filled,784,stop,,,0,-1.0102041,-1.0816327,-46.411076
+2024-09-26,EURUSD,long,Asia,480,London,480,489,m1,490,yes,2,78,filled,844,protected,574,662,0,1.4935897,1.4038462,-45.00723
+2024-09-27,EURUSD,long,previous_weekday,445,London,445,449,m1,450,yes,2,68,filled,475,protected,472,,0,-0.014705882,-0.11764706,-45.124877
+2024-09-30,GBPUSD,short,Asia,423,London,425,427,m1,428,yes,4,80,filled,465,protected,441,,0,-0.0125,-0.1,-45.224877
+2024-09-30,EURUSD,short,Asia,472,London,473,476,m1,477,no,2,47,filled,480,stop,,,0,-1.0212766,-1.1702128,-46.39509
+2024-09-30,EURUSD,short,previous_weekday,536,London,536,541,m1,542,yes,3,86,filled,695,protected,553,,0,-0.011627907,-0.093023256,-46.488113
+2024-10-01,EURUSD,long,previous_weekday,429,London,433,435,m1,436,no,1,57,filled,482,stop,,,0,-1.0175439,-1.1403509,-47.628464
+2024-10-01,EURUSD,long,morning,692,New York,695,702,m1,703,yes,1,43,filled,710,stop,,,0,-1.0232558,-1.1860465,-48.814511
+2024-10-02,GBPUSD,short,Asia,431,London,431,438,m1,439,yes,4,71,filled,511,stop,,,0,-1.0140845,-1.1126761,-49.927187
+2024-10-02,EURUSD,long,Asia,761,New York,761,769,m1,770,yes,2,53,filled,812,stop,,,0,-1.0188679,-1.1509434,-51.07813
+2024-10-02,GBPUSD,long,Asia,819,New York,819,826,m1,827,no,1,106,filled,876,stop,,,0,-1.009434,-1.0754717,-52.153602
+2024-10-03,GBPUSD,long,Asia,392,London,394,396,m1,397,yes,4,130,filled,422,stop,,,0,-1.0076923,-1.0615385,-53.21514
+2024-10-03,EURUSD,short,Asia,750,New York,750,753,m1,754,yes,2,155,filled,1001,protected,882,,0,-0.0064516129,-0.051612903,-53.266753
+2024-10-04,EURUSD,long,Asia,496,London,499,504,m1,505,yes,2,39,filled,510,stop,,,0,-1.025641,-1.2051282,-54.471881
+2024-10-04,EURUSD,short,morning,694,New York,694,699,m1,700,yes,2,33,filled,749,protected,716,,0,-0.03030303,-0.24242424,-54.714306
+2024-10-07,GBPUSD,long,Asia,441,London,444,449,m5,450,no,6,94,filled,523,stop,,,0,-1.0106383,-1.0851064,-55.799412
+2024-10-07,GBPUSD,long,previous_weekday,563,London,563,566,m1,567,yes,4,96,filled,602,stop,,,0,-1.0104167,-1.0833333,-56.882745
+2024-10-08,GBPUSD,long,Asia,394,London,395,397,m1,398,yes,4,58,filled,410,stop,,,0,-1.0172414,-1.137931,-58.020676
+2024-10-08,GBPUSD,short,Asia,485,London,485,486,m1,487,no,6,70,filled,536,protected,493,,0,-0.014285714,-0.11428571,-58.134962
+2024-10-08,EURUSD,long,morning,694,New York,694,696,m1,697,yes,1,29,filled,730,protected,705,717,0,1.4827586,1.2413793,-56.893583
+2024-10-08,EURUSD,long,Asia,776,New York,778,779,m1,780,no,2,52,filled,820,protected,788,,0,-0.019230769,-0.15384615,-57.047429
+2024-10-09,EURUSD,long,morning,797,New York,801,801,m1,802,yes,3,58,filled,834,protected,822,,0,-0.017241379,-0.13793103,-57.18536
+2024-10-10,GBPUSD,short,Asia,392,London,393,402,m1,403,yes,7,66,filled,454,stop,,,0,-1.0151515,-1.1212121,-58.306572
+2024-10-10,GBPUSD,long,previous_weekday,740,New York,741,742,m1,743,no,2,100,filled,750,stop,,,0,-1.01,-1.08,-59.386572
+2024-10-11,EURUSD,short,Asia,420,London,422,428,m1,429,yes,2,55,filled,471,stop,,,0,-1.0181818,-1.1454545,-60.532027
+2024-10-15,GBPUSD,short,previous_weekday,479,London,482,482,m1,483,yes,3,53,filled,488,stop,,,0,-1.0188679,-1.1509434,-61.68297
+2024-10-15,GBPUSD,short,morning,796,New York,796,804,m1,805,yes,2,74,filled,896,protected,868,,0,-0.013513514,-0.10810811,-61.791078
+2024-10-16,EURUSD,short,Asia,557,London,557,564,m1,565,yes,2,46,filled,567,stop,,,0,-1.0217391,-1.173913,-62.964991
+2024-10-16,EURUSD,short,morning,724,New York,726,727,m1,728,yes,2,29,filled,736,stop,,,0,-1.0344828,-1.2758621,-64.240853
+2024-10-17,GBPUSD,short,Asia,613,London,613,618,m1,619,yes,3,47,filled,626,stop,,,0,-1.0212766,-1.1702128,-65.411066
+2024-10-21,EURUSD,long,morning,836,New York,837,839,m1,840,yes,3,42,filled,861,stop,,,0,-1.0238095,-1.1904762,-66.601542
+2024-10-22,EURUSD,long,Asia,755,New York,755,758,m1,759,no,1,40,filled,773,stop,,,0,-1.025,-1.2,-67.801542
+2024-10-23,GBPUSD,long,previous_weekday,854,New York,855,856,m1,857,no,3,60,filled,876,protected,864,,0,-0.016666667,-0.13333333,-67.934875
+2024-10-24,EURUSD,short,Asia,450,London,455,455,m1,456,no,2,97,filled,466,stop,,,0,-1.0103093,-1.0824742,-69.01735
+2024-10-24,EURUSD,short,previous_weekday,532,London,532,535,m1,536,yes,2,66,filled,610,protected,593,,0,-0.015151515,-0.12121212,-69.138562
+2024-10-25,GBPUSD,long,Asia,416,London,418,424,m1,425,no,3,68,filled,1090,protected,441,554,0,1.4926471,1.3897059,-67.748856
+2024-10-28,GBPUSD,short,morning,662,London,664,666,m1,667,yes,3,60,filled,707,protected,698,,0,-0.016666667,-0.13333333,-67.882189
+2024-10-28,GBPUSD,short,previous_weekday,890,New York,894,894,m1,895,yes,4,47,filled,1200,time,951,956,0,4.0106383,3.8617021,-64.020487
+2024-10-29,EURUSD,long,morning,660,London,661,665,m1,666,yes,1,37,filled,673,stop,,,0,-1.027027,-1.2162162,-65.236703
+2024-10-29,GBPUSD,short,previous_weekday,864,New York,864,868,m1,869,yes,2,71,filled,882,stop,,,0,-1.0140845,-1.1126761,-66.349379
+2024-10-30,GBPUSD,short,Asia,490,London,492,499,m1,500,no,4,63,filled,505,stop,,,0,-1.015873,-1.1269841,-67.476364
+2024-10-30,GBPUSD,long,Asia,585,London,587,589,m1,590,yes,2,73,filled,623,stop,,,0,-1.0136986,-1.109589,-68.585953
+2024-10-31,EURUSD,short,Asia,460,London,460,469,m1,470,no,3,52,filled,545,protected,527,,0,-0.019230769,-0.15384615,-68.739799
+2024-11-01,GBPUSD,short,Asia,470,London,470,473,m1,474,yes,5,37,filled,491,protected,477,481,0,1.4864865,1.2972973,-67.442501
+2024-11-01,EURUSD,long,morning,877,New York,877,887,m1,888,yes,1,47,filled,948,stop,,,0,-1.0212766,-1.1702128,-68.612714
+2024-11-04,GBPUSD,long,Asia,561,London,565,565,m1,566,yes,4,76,filled,666,protected,580,606,0,1.4934211,1.4013158,-67.211398
+2024-11-05,EURUSD,short,morning,664,London,665,673,m1,674,yes,2,32,filled,686,stop,,,0,-1.03125,-1.25,-68.461398
+2024-11-06,EURUSD,long,morning,714,London,714,717,m1,718,yes,2,79,filled,739,protected,723,,0,-0.012658228,-0.10126582,-68.562664
+2024-11-06,GBPUSD,long,morning,752,New York,753,755,m1,756,no,6,132,filled,805,protected,797,,0,-0.0075757576,-0.060606061,-68.62327
+2024-11-07,GBPUSD,short,morning,751,New York,751,752,m1,753,yes,5,91,filled,773,stop,,,0,-1.010989,-1.0879121,-69.711182
+2024-11-08,EURUSD,short,Asia,697,London,697,700,m1,701,yes,2,44,filled,816,target,708,729,0,6.5,6.3409091,-63.370273
+2024-11-11,GBPUSD,long,previous_weekday,580,London,581,583,m1,584,no,3,38,filled,657,protected,594,594,0,1.4868421,1.3026316,-62.067642
+2024-11-11,GBPUSD,long,morning,660,London,664,664,m1,665,no,2,70,filled,666,stop,,,0,-1.0142857,-1.1142857,-63.181927
+2024-11-13,EURUSD,long,previous_weekday,489,London,490,492,m1,493,yes,2,96,filled,877,protected,538,718,0,1.4947917,1.421875,-61.760052
+2024-11-14,EURUSD,long,Asia,535,London,536,541,m1,542,no,1,69,filled,555,stop,,,0,-1.0144928,-1.115942,-62.875994
+2024-11-14,EURUSD,long,morning,673,London,675,677,m1,678,yes,3,124,filled,1200,time,706,855,0,3.0927419,3.0362903,-59.839704
+2024-11-15,GBPUSD,long,morning,812,New York,814,817,m1,818,yes,3,153,filled,849,stop,,,0,-1.0065359,-1.0522876,-60.891992
+2024-11-15,EURUSD,long,morning,876,New York,881,881,m1,882,no,1,106,filled,894,stop,,,0,-1.009434,-1.0754717,-61.967463
+2024-11-15,EURUSD,long,Asia,895,New York,895,897,m1,898,no,2,73,filled,918,protected,910,,0,-0.01369863,-0.10958904,-62.077052
+2024-11-18,EURUSD,long,morning,672,London,672,673,m1,674,yes,2,47,filled,692,stop,,,0,-1.0212766,-1.1702128,-63.247265
+2024-11-18,EURUSD,short,morning,877,New York,877,882,m1,883,yes,2,52,filled,934,protected,925,,0,-0.019230769,-0.15384615,-63.401111
+2024-11-19,EURUSD,short,morning,822,New York,822,826,m1,827,yes,3,118,filled,850,protected,835,,0,-0.0084745763,-0.06779661,-63.468908
+2024-11-19,EURUSD,short,Asia,943,New York,943,947,m1,948,yes,2,101,filled,1140,protected,996,,0,-0.0099009901,-0.079207921,-63.548116
+2024-11-20,EURUSD,long,morning,665,London,665,668,m1,669,no,2,49,filled,676,stop,,,0,-1.0204082,-1.1632653,-64.711381
+2024-11-20,EURUSD,long,previous_weekday,896,New York,896,904,m5,905,yes,2,68,filled,946,stop,,,0,-1.0147059,-1.1176471,-65.829028
+2024-11-21,GBPUSD,long,previous_weekday,548,London,550,552,m1,553,yes,3,81,filled,560,stop,,,0,-1.0123457,-1.0987654,-66.927794
+2024-11-21,EURUSD,long,morning,810,New York,810,813,m1,814,yes,2,135,filled,947,protected,909,,0,-0.0074074074,-0.059259259,-66.987053
+2024-11-25,EURUSD,short,Asia,593,London,598,598,m1,599,yes,3,92,filled,782,stop,,,0,-1.0108696,-1.0869565,-68.07401
+2024-11-25,EURUSD,short,morning,782,New York,782,785,m1,786,yes,3,60,filled,788,stop,,,0,-1.0166667,-1.1333333,-69.207343
+2024-11-26,GBPUSD,short,previous_weekday,757,New York,760,761,m1,762,no,3,49,filled,909,target,792,791,0,6.5,6.3571429,-62.8502
+2024-11-27,GBPUSD,short,morning,663,London,663,665,m1,666,yes,3,60,filled,732,protected,677,,0,-0.016666667,-0.13333333,-62.983533
+2024-11-29,EURUSD,long,Asia,581,London,583,586,m1,587,no,2,83,filled,642,protected,636,,0,-0.012048193,-0.096385542,-63.079919
+2024-11-29,GBPUSD,long,morning,769,New York,769,773,m1,774,no,3,80,filled,795,protected,780,,0,-0.0125,-0.1,-63.179919
+2024-12-02,GBPUSD,long,Asia,476,London,476,485,m1,486,no,4,69,filled,496,protected,492,,0,-0.014492754,-0.11594203,-63.295861
+2024-12-02,EURUSD,long,morning,777,New York,777,778,m1,779,no,2,78,filled,865,stop,,,0,-1.0128205,-1.1025641,-64.398425
+2024-12-03,GBPUSD,long,Asia,929,New York,930,931,m1,932,yes,4,67,filled,1200,time,945,949,0,3.3432836,3.238806,-61.159619
+2024-12-04,EURUSD,long,Asia,540,London,540,541,m1,542,yes,2,71,filled,544,stop,,,0,-1.0140845,-1.1126761,-62.272295
+2024-12-04,GBPUSD,long,previous_weekday,544,London,545,553,m1,554,yes,4,143,filled,1200,time,585,900,0,3.4825175,3.4335664,-58.838729
+2024-12-05,EURUSD,short,previous_weekday,482,London,483,486,m1,487,no,3,61,filled,506,stop,,,0,-1.0163934,-1.1311475,-59.969876
+2024-12-06,EURUSD,short,previous_weekday,488,London,493,495,m1,496,no,2,83,filled,662,protected,529,,0,-0.012048193,-0.096385542,-60.066262
+2024-12-09,GBPUSD,short,Asia,452,London,452,462,m1,463,yes,6,85,filled,468,stop,,,0,-1.0117647,-1.0941176,-61.160379
+2024-12-09,EURUSD,short,Asia,476,London,476,483,m1,484,no,2,49,filled,531,stop,,,0,-1.0204082,-1.1632653,-62.323645
+2024-12-09,GBPUSD,short,morning,831,New York,832,836,m1,837,yes,2,44,filled,892,protected,847,875,0,1.4886364,1.3295455,-60.994099
+2024-12-09,EURUSD,short,morning,941,New York,943,944,m1,945,no,2,45,filled,955,stop,,,0,-1.0222222,-1.1777778,-62.171877
+2024-12-10,EURUSD,long,Asia,483,London,483,488,m1,489,yes,3,57,filled,493,stop,,,0,-1.0175439,-1.1403509,-63.312228
+2024-12-11,GBPUSD,short,morning,823,New York,823,832,m1,833,no,5,140,filled,1200,time,948,,0,1.6285714,1.5785714,-61.733656
+2024-12-12,GBPUSD,long,Asia,482,London,482,488,m1,489,yes,4,89,filled,511,stop,,,0,-1.011236,-1.0898876,-62.823544
+2024-12-12,EURUSD,long,morning,660,London,660,662,m1,663,no,4,44,filled,729,protected,691,,0,-0.022727273,-0.18181818,-63.005362
+2024-12-12,GBPUSD,long,previous_weekday,852,New York,852,858,m1,859,no,6,96,filled,860,stop,,,0,-1.0104167,-1.0833333,-64.088696
+2024-12-13,GBPUSD,short,morning,761,New York,761,768,m1,769,no,6,56,filled,1200,time,875,874,0,5.6071429,5.4821429,-58.606553
+2025-01-14,GBPUSD,long,morning,715,London,716,718,m1,719,yes,4,82,filled,727,stop,,,0,-1.0121951,-1.097561,-59.704114
+2025-01-14,EURUSD,short,morning,904,New York,904,905,m1,906,yes,3,90,filled,935,stop,,,0,-1.0111111,-1.0888889,-60.793003
+2025-01-15,EURUSD,short,Asia,466,London,466,473,m1,474,no,2,59,filled,482,stop,,,0,-1.0169492,-1.1355932,-61.928596
+2025-01-16,EURUSD,short,Asia,457,London,459,461,m1,462,yes,3,56,filled,501,protected,498,,0,-0.017857143,-0.14285714,-62.071453
+2025-01-16,GBPUSD,long,morning,787,New York,787,793,m1,794,no,8,124,filled,799,stop,,,0,-1.0080645,-1.0645161,-63.135969
+2025-01-16,EURUSD,short,morning,910,New York,910,912,m1,913,yes,1,108,filled,934,stop,,,0,-1.0092593,-1.0740741,-64.210043
+2025-01-17,EURUSD,short,Asia,677,London,677,680,m1,681,yes,2,41,filled,721,protected,709,,0,-0.024390244,-0.19512195,-64.405165
+2025-01-20,GBPUSD,long,Asia,557,London,557,565,m1,566,yes,4,50,filled,571,stop,,,0,-1.02,-1.16,-65.565165
+2025-01-20,EURUSD,short,morning,673,London,673,676,m1,677,yes,3,35,filled,678,stop,,,0,-1.0285714,-1.2285714,-66.793737
+2025-01-21,EURUSD,long,Asia,520,London,521,527,m1,528,no,2,95,filled,574,stop,,,0,-1.0105263,-1.0842105,-67.877947
+2025-01-22,EURUSD,short,Asia,541,London,541,542,m1,543,yes,2,51,filled,545,stop,,,0,-1.0196078,-1.1568627,-69.03481
+2025-01-22,GBPUSD,short,Asia,552,London,552,554,m1,555,no,3,75,filled,567,stop,,,0,-1.0133333,-1.1066667,-70.141476
+2025-01-22,EURUSD,short,previous_weekday,584,London,586,588,m1,589,no,4,72,filled,593,stop,,,0,-1.0138889,-1.1111111,-71.252588
+2025-01-23,EURUSD,short,Asia,615,London,617,620,m1,621,no,1,45,filled,630,stop,,,0,-1.0222222,-1.1777778,-72.430365
+2025-01-23,GBPUSD,short,morning,891,New York,891,899,m1,900,yes,2,78,filled,974,protected,907,971,0,1.4935897,1.4038462,-71.026519
+2025-01-27,GBPUSD,long,Asia,457,London,458,462,m1,463,no,3,61,filled,471,stop,,,0,-1.0163934,-1.1311475,-72.157667
+2025-01-27,GBPUSD,short,Asia,552,London,553,558,m1,559,no,4,125,filled,583,stop,,,0,-1.008,-1.064,-73.221667
+2025-01-27,EURUSD,short,previous_weekday,774,New York,779,779,m1,780,no,3,76,filled,787,stop,,,0,-1.0131579,-1.1052632,-74.32693
+2025-01-28,EURUSD,long,Asia,535,London,535,540,m1,541,no,2,92,filled,652,protected,560,,0,-0.010869565,-0.086956522,-74.413886
+2025-01-29,EURUSD,long,previous_weekday,475,London,475,480,m1,481,yes,3,71,filled,543,protected,497,,0,-0.014084507,-0.11267606,-74.526563
+2025-01-29,GBPUSD,long,previous_weekday,612,London,613,616,m1,617,no,3,60,filled,651,stop,,,0,-1.0166667,-1.1333333,-75.659896
+2025-01-30,GBPUSD,short,Asia,488,London,490,493,m1,494,yes,5,71,filled,835,protected,545,582,0,1.4929577,1.3943662,-74.26553
+2025-01-31,GBPUSD,long,Asia,540,London,540,545,m1,546,no,7,100,filled,684,protected,600,,0,-0.01,-0.08,-74.34553
+2025-02-04,EURUSD,short,previous_weekday,540,London,542,542,m1,543,no,3,53,filled,547,stop,,,0,-1.0188679,-1.1509434,-75.496473
+2025-02-06,EURUSD,long,previous_weekday,500,London,502,503,m1,504,no,3,59,filled,507,stop,,,0,-1.0169492,-1.1355932,-76.632066
+2025-02-10,EURUSD,short,morning,665,London,668,668,m1,669,no,3,36,filled,686,protected,681,,0,-0.027777778,-0.22222222,-76.854288
+2025-02-10,EURUSD,long,morning,864,New York,864,870,m1,871,no,4,50,filled,994,protected,913,,0,-0.02,-0.16,-77.014288
+2025-02-11,GBPUSD,short,morning,776,New York,776,782,m1,783,no,3,53,filled,784,stop,,,0,-1.0188679,-1.1509434,-78.165232
+2025-02-11,EURUSD,short,previous_weekday,894,New York,894,897,m1,898,yes,3,54,filled,918,stop,,,0,-1.0185185,-1.1481481,-79.31338
+2025-02-12,GBPUSD,long,Asia,551,London,555,555,m1,556,yes,5,53,filled,610,protected,575,,0,-0.018867925,-0.1509434,-79.464323
+2025-02-13,GBPUSD,short,morning,928,New York,928,929,m5,930,yes,8,80,filled,947,stop,,,0,-1.0125,-1.1,-80.564323
+2025-02-14,GBPUSD,short,morning,796,New York,801,801,m1,802,yes,4,44,filled,810,stop,,,0,-1.0227273,-1.1818182,-81.746142
+2025-02-17,EURUSD,long,Asia,460,London,460,470,m1,471,yes,2,49,filled,475,stop,,,0,-1.0204082,-1.1632653,-82.909407
+2025-02-17,GBPUSD,short,Asia,554,London,554,561,m1,562,yes,4,55,filled,650,protected,586,,0,-0.018181818,-0.14545455,-83.054861
+2025-02-17,GBPUSD,short,morning,662,London,663,665,m1,666,yes,4,65,filled,717,protected,702,,0,-0.015384615,-0.12307692,-83.177938
+2025-02-17,EURUSD,long,morning,761,New York,766,771,m1,772,yes,4,41,filled,807,stop,,,0,-1.0243902,-1.195122,-84.37306
+2025-02-18,GBPUSD,short,Asia,509,London,509,512,m1,513,yes,3,71,filled,925,protected,577,625,0,1.4929577,1.3943662,-82.978694
+2025-02-19,EURUSD,long,previous_weekday,542,London,542,545,m1,546,yes,2,51,filled,581,stop,,,0,-1.0196078,-1.1568627,-84.135557
+2025-02-19,GBPUSD,long,morning,691,London,696,696,m1,697,yes,3,43,filled,700,stop,,,0,-1.0232558,-1.1860465,-85.321603
+2025-02-20,GBPUSD,short,morning,810,New York,810,810,m1,811,no,6,63,filled,812,stop,,,0,-1.015873,-1.1269841,-86.448588
+2025-02-20,GBPUSD,short,previous_weekday,925,New York,925,932,m1,933,no,2,67,filled,941,stop,,,0,-1.0149254,-1.119403,-87.56799
+2025-02-21,GBPUSD,long,Asia,496,London,499,500,m1,501,no,1,60,filled,551,protected,522,,0,-0.016666667,-0.13333333,-87.701324
+2025-02-24,EURUSD,long,Asia,499,London,499,503,m1,504,no,2,76,filled,587,stop,,,0,-1.0131579,-1.1052632,-88.806587
+2025-02-24,EURUSD,long,morning,691,London,694,694,m1,695,yes,2,44,filled,750,stop,,,0,-1.0227273,-1.1818182,-89.988405
+2025-02-25,GBPUSD,long,previous_weekday,479,London,479,483,m1,484,yes,4,93,filled,513,protected,491,,0,-0.010752688,-0.086021505,-90.074427
+2025-02-26,EURUSD,long,morning,710,London,710,715,m1,716,yes,1,34,filled,736,stop,,,0,-1.0294118,-1.2352941,-91.309721
+2025-02-26,GBPUSD,short,morning,814,New York,814,818,m1,819,yes,5,62,filled,855,protected,838,,0,-0.016129032,-0.12903226,-91.438753
+2025-02-27,EURUSD,short,morning,663,London,667,667,m1,668,no,3,33,filled,810,protected,720,721,0,1.4848485,1.2727273,-90.166026
+2025-02-27,EURUSD,short,Asia,810,New York,810,810,m1,811,no,5,132,filled,1200,time,821,833,0,4.2575758,4.2045455,-85.96148
+2025-02-28,GBPUSD,short,Asia,800,New York,800,803,m1,804,no,2,65,filled,816,protected,813,,0,-0.015384615,-0.12307692,-86.084557
+2025-03-03,GBPUSD,short,Asia,554,London,556,559,m1,560,yes,4,64,filled,574,stop,,,0,-1.015625,-1.125,-87.209557
+2025-03-03,GBPUSD,short,morning,661,London,662,669,m1,670,no,4,50,filled,671,stop,,,0,-1.02,-1.16,-88.369557
+2025-03-04,GBPUSD,short,Asia,471,London,471,477,m1,478,no,6,86,filled,503,stop,,,0,-1.0116279,-1.0930233,-89.462581
+2025-03-06,EURUSD,short,Asia,463,London,463,473,m1,474,no,5,154,filled,758,protected,541,,0,-0.0064935065,-0.051948052,-89.514529
+2025-03-07,EURUSD,short,previous_weekday,511,London,511,514,m1,515,no,2,40,filled,553,stop,,,0,-1.025,-1.2,-90.714529
+2025-03-10,GBPUSD,long,previous_weekday,498,London,498,501,m1,502,yes,5,93,filled,525,protected,515,,0,-0.010752688,-0.086021505,-90.80055
+2025-03-10,EURUSD,short,Asia,627,London,629,633,m1,634,yes,3,102,filled,1200,time,665,664,0,3.1078431,3.0392157,-87.761334
+2025-03-11,GBPUSD,short,previous_weekday,753,New York,758,758,m1,759,no,4,88,filled,823,protected,798,,0,-0.011363636,-0.090909091,-87.852243
+2025-03-12,EURUSD,short,Asia,520,London,520,525,m1,526,yes,4,44,filled,530,protected,530,,0,-0.022727273,-0.18181818,-88.034062
+2025-03-14,GBPUSD,long,previous_weekday,465,London,465,467,m1,468,yes,3,50,filled,470,stop,,,0,-1.02,-1.16,-89.194062
+2025-03-14,EURUSD,short,Asia,576,London,580,580,m1,581,yes,2,64,filled,606,stop,,,0,-1.015625,-1.125,-90.319062
+2025-03-17,GBPUSD,short,Asia,494,London,494,499,m1,500,yes,4,51,filled,545,stop,,,0,-1.0196078,-1.1568627,-91.475924
+2025-03-17,EURUSD,short,morning,663,London,667,669,m1,670,no,2,41,filled,750,protected,681,,1,-0.024390244,-0.19512195,-91.671046
+2025-03-17,EURUSD,short,previous_weekday,878,New York,880,885,m1,886,no,3,43,filled,890,stop,,,0,-1.0232558,-1.1860465,-92.857093
+2025-03-18,GBPUSD,short,Asia,454,London,454,462,m1,463,no,4,24,filled,480,stop,,,0,-1.0416667,-1.3333333,-94.190426
+2025-03-18,GBPUSD,short,previous_weekday,495,London,498,498,m1,499,no,4,54,filled,502,stop,,,0,-1.0185185,-1.1481481,-95.338574
+2025-03-19,GBPUSD,long,morning,801,New York,803,805,m1,806,yes,2,54,filled,1038,protected,839,,0,-0.018518519,-0.14814815,-95.486722
+2025-03-20,EURUSD,long,morning,756,New York,756,759,m1,760,yes,2,75,filled,775,stop,,,0,-1.0133333,-1.1066667,-96.593389
+2025-03-21,EURUSD,short,Asia,724,New York,724,733,m1,734,yes,3,69,filled,1200,time,751,772,0,4.1666667,4.0652174,-92.528172
+2025-03-24,GBPUSD,short,previous_weekday,619,London,621,622,m1,623,yes,4,46,filled,633,stop,,,0,-1.0217391,-1.173913,-93.702085
+2025-03-24,GBPUSD,long,morning,833,New York,835,836,m1,837,no,5,82,filled,840,stop,,,0,-1.0121951,-1.097561,-94.799646
+2025-03-26,GBPUSD,long,morning,726,New York,727,735,m1,736,yes,3,89,filled,773,protected,765,,0,-0.011235955,-0.08988764,-94.889533
+2025-03-28,EURUSD,long,morning,662,London,665,667,m1,668,no,1,51,filled,750,stop,,,0,-1.0196078,-1.1568627,-96.046396
+2025-03-28,EURUSD,short,Asia,788,New York,789,793,m1,794,no,2,154,filled,800,stop,,,0,-1.0064935,-1.0519481,-97.098344
+2025-03-31,EURUSD,short,Asia,426,London,426,429,m1,430,no,3,81,filled,1200,time,435,496,0,3.191358,3.1049383,-93.993406
+2025-04-01,EURUSD,long,previous_weekday,702,New York,705,706,m1,707,yes,2,86,filled,762,protected,760,,0,-0.011627907,-0.093023256,-94.086429
+2025-04-01,GBPUSD,long,previous_weekday,775,New York,775,779,m5,780,no,3,53,filled,819,protected,806,,0,-0.018867925,-0.1509434,-94.237373
+2025-04-02,EURUSD,short,Asia,544,London,546,552,m1,553,yes,3,42,filled,582,stop,,,0,-1.0238095,-1.1904762,-95.427849
+2025-04-02,GBPUSD,short,morning,717,New York,718,724,m1,725,yes,3,36,filled,817,protected,770,770,0,1.4861111,1.2916667,-94.136182
+2025-04-04,GBPUSD,long,previous_weekday,459,London,462,463,m1,464,yes,3,72,filled,466,stop,,,0,-1.0138889,-1.1111111,-95.247293
+2025-04-08,EURUSD,long,previous_weekday,870,New York,870,871,m1,872,yes,2,121,filled,875,stop,,,0,-1.0082645,-1.0661157,-96.313409
+2025-04-09,GBPUSD,short,Asia,413,London,417,417,m1,418,no,5,124,filled,1200,time,433,432,0,3.4435484,3.3870968,-92.926312
+2025-04-10,GBPUSD,short,Asia,391,London,393,394,m1,395,yes,4,120,filled,413,stop,,,0,-1.0083333,-1.0666667,-93.992979
+2025-04-10,EURUSD,short,Asia,439,London,439,442,m1,443,no,3,121,filled,451,stop,,,0,-1.0082645,-1.0661157,-95.059095
+2025-04-11,EURUSD,long,Asia,398,London,398,401,m1,402,no,5,112,filled,476,target,409,421,0,6.5,6.4375,-88.621595
+2025-04-14,EURUSD,long,morning,732,New York,734,736,m1,737,yes,2,118,filled,741,stop,,,0,-1.0084746,-1.0677966,-89.689391
+2025-04-15,EURUSD,short,Asia,481,London,481,488,m1,489,no,2,138,filled,1200,time,552,683,0,4.5108696,4.4601449,-85.229246
+2025-04-16,GBPUSD,short,Asia,539,London,542,548,m1,549,no,4,113,filled,1200,time,579,847,0,3.4115044,3.3495575,-81.879689
+2025-04-17,GBPUSD,short,Asia,411,London,411,416,m1,417,yes,4,56,filled,420,stop,,,0,-1.0178571,-1.1428571,-83.022546
+2025-04-17,GBPUSD,short,morning,778,New York,782,784,m1,785,yes,2,83,filled,796,stop,,,0,-1.0120482,-1.0963855,-84.118931
+2025-04-18,EURUSD,long,Asia,420,London,421,427,m1,428,yes,15,132,filled,1200,time,725,,0,1.719697,1.6666667,-82.452265
+2025-04-21,EURUSD,long,morning,809,New York,809,817,m1,818,yes,4,76,filled,873,stop,,,0,-1.0131579,-1.1052632,-83.557528
+2025-04-22,EURUSD,long,Asia,721,New York,722,722,m1,723,yes,3,151,filled,737,stop,,,0,-1.0066225,-1.0529801,-84.610508
+2025-04-22,GBPUSD,long,Asia,736,New York,740,740,m1,741,no,3,82,filled,748,stop,,,0,-1.0121951,-1.097561,-85.708069
+2025-04-23,GBPUSD,long,Asia,876,New York,876,878,m1,879,no,6,101,filled,894,protected,886,,0,-0.0099009901,-0.079207921,-85.787277
+2025-04-24,EURUSD,short,Asia,420,London,421,427,m1,428,yes,2,78,filled,433,stop,,,0,-1.0128205,-1.1025641,-86.889841
+2025-04-24,GBPUSD,short,Asia,433,London,437,437,m1,438,no,7,45,filled,449,stop,,,0,-1.0222222,-1.1777778,-88.067619
+2025-04-25,GBPUSD,short,morning,733,New York,733,738,m1,739,yes,3,57,filled,740,stop,,,0,-1.0175439,-1.1403509,-89.20797
+2025-04-25,GBPUSD,short,Asia,790,New York,790,793,m1,794,yes,4,82,filled,852,protected,818,,0,-0.012195122,-0.097560976,-89.305531
+2025-04-25,EURUSD,short,morning,853,New York,853,856,m1,857,no,2,102,filled,874,stop,,,0,-1.0098039,-1.0784314,-90.383962
+2025-04-25,EURUSD,short,Asia,874,New York,874,883,m1,884,no,2,103,filled,950,stop,,,0,-1.0097087,-1.0776699,-91.461632
+2025-04-28,GBPUSD,short,Asia,519,London,519,525,m1,526,yes,1,62,filled,528,stop,,,0,-1.016129,-1.1290323,-92.590664
+2025-04-29,EURUSD,long,morning,718,New York,719,727,m1,728,yes,3,59,filled,737,stop,,,0,-1.0169492,-1.1355932,-93.726257
+2025-04-29,EURUSD,short,morning,777,New York,779,782,m1,783,yes,3,102,filled,801,stop,,,0,-1.0098039,-1.0784314,-94.804689
+2025-04-30,EURUSD,short,Asia,399,London,401,402,m1,403,yes,1,54,filled,406,stop,,,0,-1.0185185,-1.1481481,-95.952837
+2025-04-30,GBPUSD,long,previous_weekday,480,London,481,484,m1,485,no,6,91,filled,501,stop,,,0,-1.010989,-1.0879121,-97.040749
+2025-04-30,EURUSD,long,Asia,844,New York,845,850,m1,851,no,1,79,filled,919,protected,892,,0,-0.012658228,-0.10126582,-97.142015
+2025-05-01,GBPUSD,long,Asia,427,London,430,433,m1,434,yes,2,49,filled,438,stop,,,0,-1.0204082,-1.1632653,-98.30528
+2025-05-01,EURUSD,short,Asia,501,London,501,505,m1,506,no,2,45,filled,616,protected,553,602,0,1.4888889,1.3333333,-96.971947
+2025-05-01,EURUSD,long,Asia,859,New York,860,861,m1,862,no,2,80,filled,868,stop,,,0,-1.0125,-1.1,-98.071947
+2025-05-02,EURUSD,short,morning,807,New York,809,814,m5,815,yes,3,131,filled,817,stop,,,0,-1.0076336,-1.0610687,-99.133015
+2025-05-02,GBPUSD,short,Asia,817,New York,821,822,m1,823,no,5,137,filled,830,stop,,,0,-1.0072993,-1.0583942,-100.19141
+2025-05-05,EURUSD,long,Asia,478,London,478,486,m1,487,yes,2,83,filled,941,protected,525,600,0,1.4939759,1.4096386,-98.781771
+2025-05-07,GBPUSD,short,morning,774,New York,775,782,m1,783,yes,2,48,filled,804,stop,,,0,-1.0208333,-1.1666667,-99.948438
+2025-05-08,EURUSD,short,morning,734,New York,738,738,m1,739,no,4,54,filled,757,protected,754,,0,-0.018518519,-0.14814815,-100.09659
+2025-05-13,GBPUSD,short,Asia,415,London,415,417,m1,418,yes,2,75,filled,443,stop,,,0,-1.0133333,-1.1066667,-101.20325
+2025-05-14,GBPUSD,long,morning,877,New York,879,881,m1,882,yes,3,88,filled,892,protected,890,,0,-0.011363636,-0.090909091,-101.29416
+2025-05-15,GBPUSD,short,morning,759,New York,760,763,m1,764,yes,6,99,filled,779,stop,,,0,-1.010101,-1.0808081,-102.37497
+2025-05-15,EURUSD,long,Asia,883,New York,883,886,m1,887,yes,2,76,filled,904,protected,898,,0,-0.013157895,-0.10526316,-102.48023
+2025-05-16,GBPUSD,long,Asia,507,London,507,512,m1,513,yes,2,62,filled,541,stop,,,0,-1.016129,-1.1290323,-103.60927
+2025-05-16,EURUSD,long,Asia,607,London,608,616,m1,617,no,1,60,filled,711,protected,661,,0,-0.016666667,-0.13333333,-103.7426
+2025-05-16,GBPUSD,long,morning,716,New York,716,722,m1,723,yes,3,50,filled,740,stop,,,0,-1.02,-1.16,-104.9026
+2025-05-16,EURUSD,long,morning,842,New York,844,847,m1,848,no,3,116,filled,856,stop,,,0,-1.0086207,-1.0689655,-105.97156
+2025-05-20,GBPUSD,short,Asia,432,London,432,439,m1,440,no,1,83,filled,461,stop,,,0,-1.0120482,-1.0963855,-107.06795
+2025-05-21,GBPUSD,long,Asia,534,London,535,537,m1,538,yes,6,102,filled,565,stop,,,0,-1.0098039,-1.0784314,-108.14638
+2025-05-22,EURUSD,long,Asia,416,London,416,417,m1,418,no,1,47,filled,430,stop,,,0,-1.0212766,-1.1702128,-109.31659
+2025-05-22,EURUSD,long,previous_weekday,773,New York,774,778,m1,779,yes,1,94,filled,812,protected,784,,0,-0.010638298,-0.085106383,-109.4017
+2025-05-23,EURUSD,short,previous_weekday,543,London,545,546,m1,547,no,2,68,filled,577,stop,,,0,-1.0147059,-1.1176471,-110.51935
+2025-05-26,EURUSD,long,Asia,704,New York,704,710,m1,711,yes,3,62,filled,738,stop,,,0,-1.016129,-1.1290323,-111.64838
+2025-05-27,GBPUSD,long,morning,881,New York,884,885,m1,886,yes,4,79,filled,901,stop,,,0,-1.0126582,-1.1012658,-112.74965
+2025-05-28,GBPUSD,long,morning,731,New York,735,738,m1,739,yes,1,68,filled,756,stop,,,0,-1.0147059,-1.1176471,-113.86729
+2025-05-28,EURUSD,long,morning,789,New York,793,793,m1,794,no,2,73,filled,823,stop,,,0,-1.0136986,-1.109589,-114.97688
+2025-05-30,EURUSD,long,morning,710,New York,710,713,m1,714,yes,1,71,filled,803,protected,718,731,0,1.4929577,1.3943662,-113.58252
+2025-06-03,EURUSD,long,Asia,481,London,484,484,m1,485,yes,4,75,filled,496,stop,,,0,-1.0133333,-1.1066667,-114.68918
+2025-06-04,GBPUSD,short,Asia,521,London,521,523,m1,524,no,7,74,filled,573,protected,568,,0,-0.013513514,-0.10810811,-114.79729
+2025-06-04,GBPUSD,short,morning,780,New York,781,783,m1,784,no,3,85,filled,840,stop,,,0,-1.0117647,-1.0941176,-115.89141
+2025-06-05,GBPUSD,short,previous_weekday,615,London,617,621,m1,622,no,4,38,filled,631,stop,,,0,-1.0263158,-1.2105263,-117.10193
+2025-06-06,GBPUSD,long,previous_weekday,423,London,428,428,m1,429,yes,3,78,filled,543,stop,,,0,-1.0128205,-1.1025641,-118.2045
+2025-06-06,EURUSD,long,previous_weekday,733,New York,733,735,m1,736,no,4,59,filled,750,stop,,,0,-1.0169492,-1.1355932,-119.34009
+2025-06-09,EURUSD,long,Asia,789,New York,789,799,m1,800,yes,3,52,filled,802,stop,,,0,-1.0192308,-1.1538462,-120.49394
+2025-06-09,GBPUSD,long,Asia,802,New York,802,807,m1,808,no,3,53,filled,873,protected,815,,0,-0.018867925,-0.1509434,-120.64488
+2025-06-10,EURUSD,short,Asia,722,New York,725,727,m1,728,yes,2,77,filled,763,protected,732,,0,-0.012987013,-0.1038961,-120.74878
+2025-06-11,EURUSD,long,Asia,430,London,430,435,m1,436,no,2,28,filled,521,target,465,465,0,6.5,6.25,-114.49878
+2025-06-11,EURUSD,short,Asia,550,London,550,558,m1,559,yes,3,52,filled,569,stop,,,0,-1.0192308,-1.1538462,-115.65262
+2025-06-12,GBPUSD,short,Asia,651,London,651,655,m1,656,no,4,129,filled,664,stop,,,0,-1.0077519,-1.0620155,-116.71464
+2025-06-13,GBPUSD,long,Asia,392,London,392,394,m1,395,yes,8,92,filled,398,stop,,,0,-1.0108696,-1.0869565,-117.8016
+2025-06-13,GBPUSD,long,previous_weekday,402,London,402,412,m1,413,yes,7,92,filled,647,protected,419,449,0,1.4945652,1.4184783,-116.38312
+2025-06-17,GBPUSD,long,Asia,441,London,441,445,m1,446,yes,6,38,filled,454,stop,,,0,-1.0263158,-1.2105263,-117.59364
+2025-06-18,EURUSD,long,morning,816,New York,818,820,m1,821,no,2,54,filled,822,stop,,,0,-1.0185185,-1.1481481,-118.74179
+2025-06-19,GBPUSD,short,morning,690,New York,690,700,m1,701,no,3,149,filled,1072,stop,,,0,-1.0067114,-1.0536913,-119.79548
+2025-06-20,EURUSD,long,Asia,425,London,425,427,m1,428,no,3,53,filled,461,stop,,,0,-1.0188679,-1.1509434,-120.94643
+2025-06-20,EURUSD,short,Asia,611,London,615,615,m1,616,yes,2,41,filled,986,protected,631,663,0,1.4878049,1.3170732,-119.62935
+2025-06-30,EURUSD,short,Asia,403,London,405,406,m1,407,yes,3,70,filled,412,stop,,,0,-1.0142857,-1.1142857,-120.74364
+2025-06-30,GBPUSD,long,Asia,449,London,452,452,m1,453,yes,5,63,filled,473,stop,,,0,-1.015873,-1.1269841,-121.87062
+2025-06-30,EURUSD,long,Asia,739,New York,739,744,m1,745,no,2,69,filled,752,stop,,,0,-1.0144928,-1.115942,-122.98656
+2025-07-01,EURUSD,short,Asia,534,London,538,538,m1,539,no,3,118,filled,566,stop,,,0,-1.0084746,-1.0677966,-124.05436
+2025-07-01,GBPUSD,long,Asia,840,New York,840,845,m1,846,no,7,110,filled,849,stop,,,0,-1.0090909,-1.0727273,-125.12709
+2025-07-02,GBPUSD,long,previous_weekday,481,London,481,483,m1,484,yes,3,71,filled,502,stop,,,0,-1.0140845,-1.1126761,-126.23976
+2025-07-03,EURUSD,long,Asia,716,New York,721,721,m1,722,yes,1,50,filled,729,stop,,,0,-1.02,-1.16,-127.39976
+2025-07-04,GBPUSD,long,Asia,713,New York,715,719,m5,720,yes,4,67,filled,728,stop,,,0,-1.0149254,-1.119403,-128.51917
+2025-07-04,EURUSD,short,Asia,844,New York,847,849,m1,850,no,2,53,filled,1200,time,1010,,0,1.1886792,1.0566038,-127.46256
+2025-07-07,EURUSD,long,morning,746,New York,746,751,m1,752,yes,1,34,filled,755,stop,,,0,-1.0294118,-1.2352941,-128.69786
+2025-07-07,GBPUSD,short,morning,808,New York,809,814,m1,815,yes,5,75,filled,828,stop,,,0,-1.0133333,-1.1066667,-129.80452
+2025-07-08,GBPUSD,short,Asia,432,London,432,435,m1,436,no,6,56,filled,462,stop,,,0,-1.0178571,-1.1428571,-130.94738
+2025-07-08,GBPUSD,long,Asia,518,London,520,528,m1,529,yes,2,92,filled,545,stop,,,0,-1.0108696,-1.0869565,-132.03434
+2025-07-08,EURUSD,long,Asia,629,London,629,639,m1,640,no,4,48,filled,643,stop,,,0,-1.0208333,-1.1666667,-133.201
+2025-07-08,EURUSD,long,previous_weekday,862,New York,864,866,m1,867,no,2,111,filled,1200,time,917,1131,0,2.8783784,2.8153153,-130.38569
+2025-07-09,EURUSD,short,Asia,413,London,414,421,m1,422,no,4,43,filled,1200,time,457,459,0,2.1627907,2,-128.38569
+2025-07-10,EURUSD,long,Asia,400,London,400,408,m1,409,yes,2,38,filled,462,stop,,,0,-1.0263158,-1.2105263,-129.59622
+2025-07-11,GBPUSD,long,previous_weekday,418,London,418,423,m1,424,yes,2,81,filled,475,protected,438,,0,-0.012345679,-0.098765432,-129.69498
+2025-07-11,EURUSD,short,Asia,820,New York,820,824,m1,825,yes,3,120,filled,934,protected,836,,0,-0.0083333333,-0.066666667,-129.76165
+2025-07-28,GBPUSD,long,morning,693,New York,694,695,m1,696,no,2,139,filled,828,protected,717,,0,-0.0071942446,-0.057553957,-129.8192
+2025-07-29,GBPUSD,short,Asia,628,London,628,633,m1,634,yes,4,40,filled,777,target,660,664,0,6.5,6.325,-123.4942
+2025-07-29,EURUSD,long,morning,779,New York,784,784,m1,785,no,2,66,filled,791,stop,,,0,-1.0151515,-1.1212121,-124.61541
+2025-07-30,EURUSD,long,previous_weekday,735,New York,736,741,m1,742,yes,2,93,filled,746,stop,,,0,-1.0107527,-1.0860215,-125.70144
+2025-07-30,GBPUSD,long,previous_weekday,778,New York,778,782,m1,783,no,5,69,filled,790,stop,,,0,-1.0144928,-1.115942,-126.81738
+2025-07-31,GBPUSD,long,Asia,520,London,521,525,m1,526,yes,7,46,filled,546,protected,538,,0,-0.02173913,-0.17391304,-126.99129
+2025-07-31,GBPUSD,long,morning,768,New York,768,771,m1,772,yes,2,84,filled,789,stop,,,0,-1.0119048,-1.0952381,-128.08653
+2025-08-01,GBPUSD,long,Asia,473,London,477,477,m1,478,yes,7,82,filled,486,stop,,,0,-1.0121951,-1.097561,-129.18409
+2025-08-04,EURUSD,long,Asia,517,London,517,526,m1,527,yes,2,39,filled,1200,time,547,547,0,3.3974359,3.2179487,-125.96614
+2025-08-05,EURUSD,long,morning,698,New York,700,702,m1,703,yes,4,58,filled,738,protected,730,,0,-0.017241379,-0.13793103,-126.10407
+2025-08-05,GBPUSD,short,morning,810,New York,810,811,m1,812,yes,5,72,filled,840,protected,830,,0,-0.013888889,-0.11111111,-126.21518
+2025-08-06,EURUSD,short,Asia,393,London,393,397,m1,398,yes,2,41,filled,579,protected,407,435,0,1.4878049,1.3170732,-124.89811
+2025-08-06,GBPUSD,short,Asia,620,London,620,624,m5,625,no,3,69,filled,644,stop,,,0,-1.0144928,-1.115942,-126.01405
+2025-08-07,EURUSD,short,Asia,392,London,392,401,m1,402,no,4,43,filled,407,stop,,,0,-1.0232558,-1.1860465,-127.2001
+2025-08-08,GBPUSD,long,Asia,399,London,400,402,m1,403,yes,1,25,filled,591,target,423,424,0,6.5,6.22,-120.9801
+2025-08-08,GBPUSD,long,morning,739,New York,739,748,m1,749,yes,6,69,filled,770,protected,761,,0,-0.014492754,-0.11594203,-121.09604
+2025-08-11,EURUSD,long,Asia,556,London,556,559,m1,560,yes,2,53,filled,567,stop,,,0,-1.0188679,-1.1509434,-122.24698
+2025-08-12,EURUSD,long,morning,708,New York,708,714,m1,715,yes,3,54,filled,739,protected,723,,0,-0.018518519,-0.14814815,-122.39513
+2025-08-13,GBPUSD,short,morning,718,New York,718,723,m1,724,yes,4,72,filled,831,protected,752,,0,-0.013888889,-0.11111111,-122.50624
+2025-08-14,EURUSD,long,previous_weekday,533,London,533,540,m1,541,yes,5,39,filled,750,protected,552,552,0,1.4871795,1.3076923,-121.19855
+2025-08-15,EURUSD,short,previous_weekday,882,New York,882,888,m1,889,yes,3,41,filled,925,protected,915,,0,-0.024390244,-0.19512195,-121.39367
+2025-08-18,EURUSD,long,Asia,424,London,424,428,m1,429,no,3,36,filled,469,protected,434,,0,-0.027777778,-0.22222222,-121.6159
+2025-08-18,EURUSD,long,morning,756,New York,760,760,m1,761,yes,2,62,filled,872,protected,841,,0,-0.016129032,-0.12903226,-121.74493
+2025-08-19,EURUSD,short,Asia,406,London,406,413,m1,414,no,3,57,filled,419,stop,,,0,-1.0175439,-1.1403509,-122.88528
+2025-08-19,GBPUSD,long,morning,793,New York,794,795,m1,796,yes,5,78,filled,873,protected,827,,0,-0.012820513,-0.1025641,-122.98784
+2025-08-20,GBPUSD,long,morning,714,New York,715,724,m5,725,yes,4,59,filled,800,protected,752,755,0,1.4915254,1.3728814,-121.61496
+2025-08-20,GBPUSD,long,Asia,866,New York,867,871,m1,872,yes,2,42,filled,913,protected,888,,0,-0.023809524,-0.19047619,-121.80544
+2025-08-21,GBPUSD,short,Asia,510,London,510,520,m1,521,no,4,108,filled,550,stop,,,0,-1.0092593,-1.0740741,-122.87951
+2025-08-22,GBPUSD,short,morning,739,New York,741,749,m1,750,no,3,43,filled,783,protected,764,,0,-0.023255814,-0.18604651,-123.06556
+2025-08-22,EURUSD,short,Asia,785,New York,785,791,m1,792,no,2,38,filled,840,protected,817,817,0,1.4868421,1.3026316,-121.76293
+2025-08-26,EURUSD,long,previous_weekday,439,London,439,442,m1,443,no,4,69,filled,502,protected,455,,0,-0.014492754,-0.11594203,-121.87887
+2025-08-26,GBPUSD,short,Asia,697,New York,697,702,m1,703,yes,6,50,filled,714,stop,,,0,-1.02,-1.16,-123.03887
+2025-08-26,EURUSD,short,Asia,714,New York,714,715,m1,716,no,4,41,filled,861,protected,741,780,0,1.4878049,1.3170732,-121.72179
+2025-08-27,EURUSD,long,Asia,434,London,438,438,m1,439,yes,3,46,filled,449,stop,,,0,-1.0217391,-1.173913,-122.89571
+2025-08-27,GBPUSD,long,Asia,451,London,451,460,m1,461,no,4,68,filled,490,stop,,,0,-1.0147059,-1.1176471,-124.01336
+2025-08-27,GBPUSD,long,previous_weekday,496,London,497,499,m1,500,no,4,63,filled,511,stop,,,0,-1.015873,-1.1269841,-125.14034
+2025-08-28,EURUSD,long,Asia,391,London,394,396,m1,397,yes,2,48,filled,438,protected,424,,0,-0.020833333,-0.16666667,-125.30701
+2025-08-28,EURUSD,short,morning,728,New York,728,737,m1,738,yes,3,54,filled,752,protected,752,,0,-0.018518519,-0.14814815,-125.45515
+2025-08-28,GBPUSD,short,morning,862,New York,862,870,m1,871,no,2,60,filled,976,protected,890,,0,-0.016666667,-0.13333333,-125.58849
+2025-08-29,GBPUSD,long,Asia,403,London,405,405,m1,406,yes,3,37,filled,412,stop,,,0,-1.027027,-1.2162162,-126.8047
+2025-08-29,EURUSD,long,morning,706,New York,706,707,m1,708,no,2,30,filled,727,stop,,,0,-1.0333333,-1.2666667,-128.07137
+2025-08-29,EURUSD,long,Asia,731,New York,732,733,m1,734,no,3,66,filled,752,stop,,,0,-1.0151515,-1.1212121,-129.19258
+2025-09-02,EURUSD,long,Asia,434,London,438,438,m1,439,no,2,72,filled,440,stop,,,0,-1.0138889,-1.1111111,-130.30369
+2025-09-03,GBPUSD,long,previous_weekday,439,London,442,443,m1,444,no,2,112,filled,1033,target,487,486,0,6.5,6.4375,-123.86619
+2025-09-04,EURUSD,long,Asia,440,London,440,447,m1,448,no,2,58,filled,502,protected,490,,0,-0.017241379,-0.13793103,-124.00412
+2025-09-04,GBPUSD,short,previous_weekday,543,London,543,547,m1,548,yes,2,69,filled,632,protected,558,,0,-0.014492754,-0.11594203,-124.12007
+2025-09-04,EURUSD,long,morning,715,New York,715,718,m1,719,yes,1,44,filled,746,protected,725,735,0,1.4886364,1.3295455,-122.79052
+2025-09-05,EURUSD,short,Asia,475,London,477,480,m1,481,no,3,33,filled,497,stop,,,0,-1.030303,-1.2424242,-124.03295
+2025-09-05,EURUSD,short,morning,727,New York,732,732,m1,733,yes,3,77,filled,738,stop,,,0,-1.012987,-1.1038961,-125.13684
+2025-09-05,GBPUSD,short,morning,740,New York,740,744,m1,745,no,3,89,filled,750,stop,,,0,-1.011236,-1.0898876,-126.22673
+2025-09-08,GBPUSD,short,previous_weekday,815,New York,815,821,m1,822,yes,2,69,filled,1135,protected,841,1001,0,1.4927536,1.3913043,-124.83542
+2025-09-10,EURUSD,long,Asia,421,London,423,424,m1,425,no,3,159,filled,632,protected,590,,0,-0.0062893082,-0.050314465,-124.88574
+2025-09-11,EURUSD,long,previous_weekday,580,London,580,587,m1,588,no,1,83,filled,736,stop,,,0,-1.0120482,-1.0963855,-125.98212
+2025-09-11,EURUSD,short,previous_weekday,783,New York,784,792,m1,793,yes,3,108,filled,837,stop,,,0,-1.0092593,-1.0740741,-127.0562
+2025-09-12,EURUSD,short,previous_weekday,422,London,424,431,m1,432,yes,3,58,filled,1200,time,496,503,0,2.0258621,1.9051724,-125.15103
+2025-09-15,EURUSD,short,previous_weekday,570,London,572,578,m1,579,no,1,59,filled,604,stop,,,0,-1.0169492,-1.1355932,-126.28662
+2025-09-16,EURUSD,short,morning,714,New York,717,718,m1,719,no,1,66,filled,802,protected,731,750,0,1.4924242,1.3863636,-124.90026
+2025-09-19,GBPUSD,long,morning,705,New York,710,710,m1,711,no,1,30,filled,713,stop,,,0,-1.0333333,-1.2666667,-126.16692
+2025-09-22,EURUSD,short,morning,724,New York,724,727,m1,728,yes,2,63,filled,755,protected,748,,0,-0.015873016,-0.12698413,-126.29391
+2025-09-22,GBPUSD,short,morning,763,New York,764,768,m1,769,no,5,68,filled,775,stop,,,0,-1.0147059,-1.1176471,-127.41155
+2025-09-23,GBPUSD,short,Asia,505,London,505,509,m1,510,yes,7,64,filled,770,protected,511,510,0,1.4921875,1.3828125,-126.02874
+2025-09-23,GBPUSD,short,morning,772,New York,774,776,m1,777,yes,2,27,filled,780,stop,,,0,-1.037037,-1.2962963,-127.32504
+2025-09-24,GBPUSD,long,previous_weekday,433,London,433,441,m1,442,yes,4,53,filled,451,stop,,,0,-1.0188679,-1.1509434,-128.47598
+2025-09-25,GBPUSD,short,Asia,413,London,415,420,m1,421,yes,6,55,filled,750,target,465,470,0,6.5,6.3727273,-122.10325
+2025-09-26,GBPUSD,short,morning,750,New York,752,754,m5,755,yes,4,129,filled,778,stop,,,0,-1.0077519,-1.0620155,-123.16527
+2025-09-29,EURUSD,short,Asia,721,New York,721,725,m1,726,no,2,89,filled,757,stop,,,0,-1.011236,-1.0898876,-124.25516
+2025-09-30,EURUSD,short,previous_weekday,512,London,512,516,m1,517,yes,3,27,filled,522,stop,,,0,-1.037037,-1.2962963,-125.55145
+2025-10-01,EURUSD,long,Asia,603,London,603,612,m1,613,yes,3,59,filled,616,stop,,,0,-1.0169492,-1.1355932,-126.68705
+2025-10-02,EURUSD,short,morning,725,New York,725,728,m1,729,yes,2,55,filled,915,target,748,777,0,6.5,6.3727273,-120.31432
+2025-10-03,GBPUSD,short,morning,820,New York,821,825,m1,826,yes,3,54,filled,840,stop,,,0,-1.0185185,-1.1481481,-121.46247
+2025-10-03,EURUSD,short,previous_weekday,846,New York,846,849,m1,850,yes,3,122,filled,946,protected,882,,0,-0.0081967213,-0.06557377,-121.52804
+2025-10-06,GBPUSD,short,Asia,456,London,460,460,m1,461,yes,8,155,filled,820,protected,484,,0,-0.0064516129,-0.051612903,-121.57965
+2025-10-06,GBPUSD,short,morning,831,New York,831,840,m1,841,yes,1,57,filled,842,stop,,,0,-1.0175439,-1.1403509,-122.72
+2025-10-08,GBPUSD,short,morning,795,New York,795,800,m1,801,no,2,56,filled,843,stop,,,0,-1.0178571,-1.1428571,-123.86286
+2025-10-09,GBPUSD,long,previous_weekday,390,London,390,397,m1,398,yes,1,72,filled,401,stop,,,0,-1.0138889,-1.1111111,-124.97397
+2025-10-10,GBPUSD,long,previous_weekday,444,London,444,447,m1,448,yes,3,83,filled,597,protected,471,526,0,1.4939759,1.4096386,-123.56433
+2025-10-10,EURUSD,long,Asia,719,New York,719,722,m1,723,no,3,88,filled,782,protected,751,,0,-0.011363636,-0.090909091,-123.65524
+2025-10-13,EURUSD,long,Asia,477,London,478,480,m1,481,no,2,57,filled,490,stop,,,0,-1.0175439,-1.1403509,-124.79559
+2025-10-14,EURUSD,short,Asia,887,New York,888,889,m1,890,yes,2,113,filled,897,stop,,,0,-1.0088496,-1.0707965,-125.86639
+2025-10-15,GBPUSD,long,morning,803,New York,803,810,m1,811,no,2,49,filled,921,target,824,848,0,6.5,6.3571429,-119.50925
+2025-10-16,GBPUSD,short,Asia,503,London,503,508,m1,509,yes,2,57,filled,619,stop,,,0,-1.0175439,-1.1403509,-120.6496
+2025-10-16,GBPUSD,short,morning,778,New York,779,782,m1,783,yes,5,58,filled,797,stop,,,0,-1.0172414,-1.137931,-121.78753
+2025-10-17,EURUSD,long,Asia,445,London,445,446,m1,447,no,3,93,filled,495,protected,482,,0,-0.010752688,-0.086021505,-121.87355
+2025-10-17,GBPUSD,long,previous_weekday,843,New York,843,847,m1,848,yes,7,56,filled,859,stop,,,0,-1.0178571,-1.1428571,-123.01641
+2025-10-20,EURUSD,long,Asia,420,London,420,421,m1,422,no,3,53,filled,426,stop,,,0,-1.0188679,-1.1509434,-124.16735
+2025-10-21,GBPUSD,long,morning,826,New York,829,830,m1,831,no,2,72,filled,1023,protected,911,910,0,1.4930556,1.3958333,-122.77152
+2025-10-22,EURUSD,long,morning,701,New York,701,704,m1,705,yes,2,26,filled,739,protected,724,,0,-0.038461538,-0.30769231,-123.07921
+2025-10-23,GBPUSD,long,Asia,739,New York,741,745,m1,746,no,4,61,filled,826,protected,754,,0,-0.016393443,-0.13114754,-123.21036
+2025-10-24,GBPUSD,short,Asia,394,London,396,399,m5,400,yes,3,62,filled,750,protected,471,483,0,1.4919355,1.3790323,-121.83133
+2025-10-27,GBPUSD,short,Asia,560,London,562,563,m1,564,yes,4,50,filled,576,stop,,,0,-1.02,-1.16,-122.99133
+2025-10-27,EURUSD,short,morning,666,London,667,668,m1,669,yes,3,34,filled,709,protected,690,,0,-0.029411765,-0.23529412,-123.22662
+2025-10-27,EURUSD,short,previous_weekday,724,New York,724,731,m1,732,yes,2,48,filled,1129,protected,751,821,0,1.4895833,1.34375,-121.88287
+2025-10-28,GBPUSD,long,Asia,473,London,478,478,m1,479,yes,4,62,filled,489,stop,,,0,-1.016129,-1.1290323,-123.0119
+2025-10-28,EURUSD,long,Asia,548,London,548,553,m1,554,no,3,52,filled,736,protected,633,,0,-0.019230769,-0.15384615,-123.16575
+2025-10-28,GBPUSD,long,morning,730,New York,730,740,m1,741,yes,4,76,filled,759,stop,,,0,-1.0131579,-1.1052632,-124.27101
+2025-10-29,GBPUSD,long,morning,773,New York,774,777,m1,778,yes,2,75,filled,827,protected,789,,0,-0.013333333,-0.10666667,-124.37768
+2025-10-30,GBPUSD,long,Asia,491,London,492,494,m1,495,yes,3,84,filled,577,protected,524,,0,-0.011904762,-0.095238095,-124.47292
+2025-10-30,EURUSD,long,morning,660,London,662,667,m1,668,no,3,32,filled,702,stop,,,0,-1.03125,-1.25,-125.72292
+2025-10-30,EURUSD,long,previous_weekday,748,New York,749,752,m1,753,yes,3,64,filled,754,stop,,,0,-1.015625,-1.125,-126.84792
+2025-10-30,GBPUSD,long,previous_weekday,768,New York,768,775,m1,776,no,7,70,filled,779,stop,,,0,-1.0142857,-1.1142857,-127.9622
+2025-10-31,GBPUSD,long,previous_weekday,701,London,702,704,m1,705,yes,1,76,filled,729,stop,,,0,-1.0131579,-1.1052632,-129.06747
+2025-10-31,EURUSD,long,morning,736,New York,736,742,m1,743,no,2,61,filled,780,stop,,,0,-1.0163934,-1.1311475,-130.19861
+2025-11-03,GBPUSD,long,Asia,489,London,489,493,m1,494,yes,3,51,filled,514,stop,,,0,-1.0196078,-1.1568627,-131.35548
+2025-11-03,EURUSD,long,morning,805,New York,810,810,m1,811,yes,3,43,filled,872,stop,,,0,-1.0232558,-1.1860465,-132.54152
+2025-11-04,GBPUSD,long,previous_weekday,486,London,488,494,m1,495,no,5,87,filled,501,stop,,,0,-1.0114943,-1.091954,-133.63348
+2025-11-05,EURUSD,long,previous_weekday,839,New York,839,847,m1,848,no,1,62,filled,900,protected,866,894,0,1.4919355,1.3790323,-132.25444
+2025-11-07,EURUSD,short,morning,663,London,664,672,m1,673,yes,3,31,filled,679,stop,,,0,-1.0322581,-1.2580645,-133.51251
+2025-11-07,GBPUSD,short,Asia,854,New York,854,855,m1,856,no,7,56,filled,886,stop,,,0,-1.0178571,-1.1428571,-134.65537
+2025-11-10,GBPUSD,short,previous_weekday,509,London,510,512,m1,513,yes,3,41,filled,514,stop,,,0,-1.0243902,-1.195122,-135.85049
+2025-11-11,EURUSD,short,Asia,503,London,506,509,m1,510,yes,3,52,filled,565,protected,516,,0,-0.019230769,-0.15384615,-136.00433
+2025-11-11,GBPUSD,short,Asia,821,New York,822,829,m1,830,no,2,89,filled,864,protected,860,,0,-0.011235955,-0.08988764,-136.09422
+2025-11-12,GBPUSD,short,Asia,487,London,492,492,m1,493,no,3,36,filled,540,target,528,528,0,6.5,6.3055556,-129.78867
+2025-11-12,GBPUSD,long,previous_weekday,540,London,540,541,m1,542,yes,1,113,filled,611,stop,,,0,-1.0088496,-1.0707965,-130.85946
+2025-11-12,EURUSD,long,morning,853,New York,857,857,m1,858,no,1,28,filled,866,stop,,,0,-1.0357143,-1.2857143,-132.14518
+2025-11-14,EURUSD,long,Asia,485,London,485,490,m1,491,no,3,45,filled,494,stop,,,0,-1.0222222,-1.1777778,-133.32295
+2025-11-14,EURUSD,short,morning,774,New York,774,783,m1,784,yes,2,70,filled,1200,time,848,887,0,3.5857143,3.4857143,-129.83724
+2025-11-17,EURUSD,short,Asia,470,London,470,473,m1,474,no,2,31,filled,1200,time,497,505,0,6.016129,5.7903226,-124.04692
+2025-11-18,GBPUSD,long,Asia,620,London,620,627,m1,628,no,4,58,filled,670,stop,,,0,-1.0172414,-1.137931,-125.18485
+2025-11-18,GBPUSD,long,previous_weekday,790,New York,792,795,m1,796,no,4,92,filled,962,protected,832,929,0,1.4945652,1.4184783,-123.76637
+2025-11-19,EURUSD,long,Asia,520,London,520,524,m1,525,no,2,40,filled,532,stop,,,0,-1.025,-1.2,-124.96637
+2025-11-19,EURUSD,long,previous_weekday,532,London,532,535,m1,536,no,3,32,filled,541,stop,,,0,-1.03125,-1.25,-126.21637
+2025-11-20,EURUSD,short,Asia,820,New York,820,821,m1,822,no,2,61,filled,869,stop,,,0,-1.0163934,-1.1311475,-127.34752
+2025-11-21,EURUSD,long,morning,681,London,681,683,m1,684,yes,3,66,filled,709,stop,,,0,-1.0151515,-1.1212121,-128.46873
+2025-11-24,EURUSD,short,morning,690,London,694,695,m1,696,yes,3,44,filled,706,stop,,,0,-1.0227273,-1.1818182,-129.65055
+2025-11-25,EURUSD,short,Asia,456,London,456,457,m1,458,no,2,30,filled,511,protected,471,,0,-0.033333333,-0.26666667,-129.91721
+2025-11-26,GBPUSD,long,Asia,637,London,637,638,m1,639,yes,3,41,filled,668,stop,,,0,-1.0243902,-1.195122,-131.11234
+2025-11-26,EURUSD,long,Asia,815,New York,817,820,m1,821,no,3,116,filled,825,stop,,,0,-1.0086207,-1.0689655,-132.1813
+2025-11-28,EURUSD,long,previous_weekday,480,London,480,484,m1,485,yes,12,62,filled,511,stop,,,0,-1.016129,-1.1290323,-133.31033
+2025-11-28,EURUSD,long,morning,676,London,676,679,m1,680,yes,3,52,filled,1200,time,714,835,0,5.5288462,5.3942308,-127.9161
+2025-12-01,EURUSD,short,morning,667,London,667,672,m1,673,yes,3,41,filled,679,stop,,,0,-1.0243902,-1.195122,-129.11123
+2025-12-01,GBPUSD,short,morning,691,London,691,698,m1,699,no,2,38,filled,720,stop,,,0,-1.0263158,-1.2105263,-130.32175
+2025-12-02,EURUSD,long,Asia,586,London,586,590,m1,591,no,3,70,filled,620,stop,,,0,-1.0142857,-1.1142857,-131.43604
+2025-12-02,EURUSD,long,morning,922,New York,927,927,m1,928,yes,2,57,filled,1010,protected,934,937,0,1.4912281,1.3684211,-130.06762
+2025-12-03,EURUSD,short,morning,701,London,701,702,m1,703,no,2,20,filled,710,stop,,,0,-1.05,-1.4,-131.46762
+2025-12-04,EURUSD,short,previous_weekday,519,London,520,525,m1,526,no,3,37,filled,533,stop,,,0,-1.027027,-1.2162162,-132.68383
+2025-12-05,EURUSD,long,Asia,692,London,693,699,m1,700,yes,3,36,filled,741,protected,723,,0,-0.027777778,-0.22222222,-132.90606
+2025-12-08,GBPUSD,long,Asia,470,London,470,472,m1,473,yes,1,38,filled,494,protected,483,,0,-0.026315789,-0.21052632,-133.11658
+2025-12-08,GBPUSD,long,previous_weekday,566,London,569,569,m1,570,yes,2,56,filled,657,protected,615,,0,-0.017857143,-0.14285714,-133.25944
+2025-12-08,EURUSD,long,morning,665,London,666,668,m1,669,yes,3,40,filled,785,protected,781,,0,-0.025,-0.2,-133.45944
+2025-12-08,EURUSD,long,Asia,893,New York,894,897,m1,898,no,3,47,filled,900,stop,,,0,-1.0212766,-1.1702128,-134.62965
+2025-12-09,EURUSD,long,Asia,487,London,492,494,m1,495,yes,2,43,filled,727,protected,506,578,0,1.4883721,1.3255814,-133.30407
+2025-12-09,EURUSD,long,morning,795,New York,796,797,m1,798,no,3,43,filled,804,stop,,,0,-1.0232558,-1.1860465,-134.49012
+2025-12-09,GBPUSD,long,previous_weekday,864,New York,868,868,m1,869,yes,2,64,filled,900,stop,,,0,-1.015625,-1.125,-135.61512
+2025-12-10,EURUSD,short,previous_weekday,521,London,521,529,m1,530,yes,2,31,filled,1046,protected,553,553,0,1.483871,1.2580645,-134.35705
+2025-12-11,GBPUSD,short,morning,686,London,691,691,m1,692,no,3,34,filled,704,stop,,,0,-1.0294118,-1.2352941,-135.59235
+2025-12-12,EURUSD,short,morning,894,New York,894,900,m1,901,yes,2,26,filled,909,stop,,,0,-1.0384615,-1.3076923,-136.90004
+2025-12-15,EURUSD,short,Asia,624,London,626,629,m1,630,no,3,41,filled,679,stop,,,0,-1.0243902,-1.195122,-138.09516
+2025-12-15,GBPUSD,short,morning,680,London,680,682,m1,683,no,2,36,filled,738,stop,,,0,-1.0277778,-1.2222222,-139.31738
+2025-12-15,GBPUSD,short,previous_weekday,885,New York,885,892,m1,893,no,4,46,filled,1200,time,912,919,0,4.1304348,3.9782609,-135.33912
+2025-12-16,GBPUSD,short,Asia,483,London,484,487,m1,488,yes,3,51,filled,501,stop,,,0,-1.0196078,-1.1568627,-136.49598
+2025-12-16,GBPUSD,short,previous_weekday,554,London,555,556,m1,557,yes,2,70,filled,570,stop,,,0,-1.0142857,-1.1142857,-137.61027
+2025-12-17,EURUSD,short,morning,799,New York,799,805,m1,806,yes,2,73,filled,838,stop,,,0,-1.0136986,-1.109589,-138.71986
+2025-12-17,GBPUSD,short,morning,937,New York,940,941,m1,942,no,5,101,filled,957,stop,,,0,-1.009901,-1.0792079,-139.79907
+2025-12-18,EURUSD,long,Asia,477,London,477,484,m1,485,yes,1,56,filled,514,stop,,,0,-1.0178571,-1.1428571,-140.94192
+2025-12-18,EURUSD,short,previous_weekday,832,New York,833,835,m1,836,no,4,113,filled,1200,time,884,933,0,2.6858407,2.6238938,-138.31803
+2025-12-19,GBPUSD,short,Asia,594,London,594,597,m1,598,yes,3,50,filled,655,protected,638,,0,-0.02,-0.16,-138.47803
+2025-12-19,EURUSD,long,morning,801,New York,801,803,m1,804,no,3,56,filled,1200,time,810,842,0,2.9285714,2.8035714,-135.67446
+2025-12-23,EURUSD,short,Asia,477,London,478,480,m1,481,no,3,42,filled,485,stop,,,0,-1.0238095,-1.1904762,-136.86494
+2025-12-23,EURUSD,long,morning,899,New York,899,901,m1,902,yes,1,36,filled,934,protected,910,,0,-0.027777778,-0.22222222,-137.08716
+2025-12-24,EURUSD,long,Asia,486,London,486,487,m1,488,no,2,42,filled,491,stop,,,0,-1.0238095,-1.1904762,-138.27763
+2025-12-24,GBPUSD,long,morning,777,New York,779,780,m1,781,yes,1,49,filled,881,stop,,,0,-1.0204082,-1.1632653,-139.4409
+2025-12-24,EURUSD,long,morning,894,New York,897,898,m1,899,no,2,54,filled,915,stop,,,0,-1.0185185,-1.1481481,-140.58905
+2025-12-29,GBPUSD,long,Asia,458,London,458,464,m1,465,yes,1,63,filled,481,stop,,,0,-1.015873,-1.1269841,-141.71603
+2025-12-29,EURUSD,short,Asia,530,London,535,535,m1,536,yes,3,48,filled,573,protected,546,,0,-0.020833333,-0.16666667,-141.8827
+2025-12-29,GBPUSD,short,morning,702,London,702,707,m1,708,yes,2,72,filled,875,protected,719,728,0,1.4930556,1.3958333,-140.48686
+2025-12-30,EURUSD,long,previous_weekday,930,New York,930,933,m1,934,no,3,44,filled,941,stop,,,0,-1.0227273,-1.1818182,-141.66868
+2025-12-31,GBPUSD,short,Asia,771,New York,771,774,m1,775,no,3,53,filled,777,stop,,,0,-1.0188679,-1.1509434,-142.81963
+2026-01-05,GBPUSD,short,morning,662,London,662,665,m1,666,yes,2,46,filled,675,stop,,,0,-1.0217391,-1.173913,-143.99354
+2026-01-05,EURUSD,short,morning,904,New York,904,908,m1,909,no,2,52,filled,914,stop,,,0,-1.0192308,-1.1538462,-145.14739
+2026-01-07,GBPUSD,long,Asia,453,London,453,462,m1,463,no,2,53,filled,468,stop,,,0,-1.0188679,-1.1509434,-146.29833
+2026-01-07,GBPUSD,long,previous_weekday,472,London,472,474,m1,475,no,2,47,filled,480,stop,,,0,-1.0212766,-1.1702128,-147.46854
+2026-01-08,EURUSD,long,Asia,504,London,504,507,m1,508,no,2,31,filled,515,stop,,,0,-1.0322581,-1.2580645,-148.72661
+2026-01-08,EURUSD,long,morning,813,New York,815,816,m1,817,no,2,43,filled,825,stop,,,0,-1.0232558,-1.1860465,-149.91265
+2026-01-09,EURUSD,short,Asia,815,New York,815,819,m1,820,no,5,143,filled,1200,time,908,,0,0.83916084,0.79020979,-149.12244
+2026-01-13,EURUSD,short,Asia,490,London,494,494,m1,495,yes,3,27,filled,533,protected,512,,0,-0.037037037,-0.2962963,-149.41874
+2026-01-13,GBPUSD,short,Asia,543,London,546,547,m1,548,no,3,34,filled,572,stop,,,0,-1.0294118,-1.2352941,-150.65403
+2026-01-13,GBPUSD,long,Asia,761,New York,761,771,m1,772,no,4,58,filled,790,stop,,,0,-1.0172414,-1.137931,-151.79196
+2026-01-13,EURUSD,short,morning,810,New York,810,816,m1,817,no,2,150,filled,1200,time,929,,0,0.96,0.91333333,-150.87863
+2026-01-14,EURUSD,short,morning,778,New York,783,783,m1,784,yes,3,44,filled,851,protected,814,,0,-0.022727273,-0.18181818,-151.06045
+2026-01-15,GBPUSD,long,previous_weekday,651,London,654,655,m1,656,no,1,55,filled,731,stop,,,0,-1.0181818,-1.1454545,-152.2059
+2026-01-16,GBPUSD,long,Asia,940,New York,940,945,m1,946,no,1,104,filled,1077,protected,970,,0,-0.0096153846,-0.076923077,-152.28283
+2026-01-19,GBPUSD,short,previous_weekday,541,London,542,545,m1,546,no,2,74,filled,604,protected,561,,0,-0.013513514,-0.10810811,-152.39093
+2026-01-19,GBPUSD,short,morning,803,New York,804,806,m1,807,yes,2,38,filled,815,stop,,,0,-1.0263158,-1.2105263,-153.60146
+2026-01-19,EURUSD,short,morning,889,New York,890,894,m1,895,no,2,30,filled,903,stop,,,0,-1.0333333,-1.2666667,-154.86813
+2026-01-21,EURUSD,long,Asia,459,London,460,463,m1,464,no,1,36,filled,491,stop,,,0,-1.0277778,-1.2222222,-156.09035
+2026-01-21,GBPUSD,long,morning,666,London,666,668,m1,669,yes,3,40,filled,677,stop,,,0,-1.025,-1.2,-157.29035
+2026-01-21,EURUSD,short,Asia,772,New York,776,781,m1,782,yes,1,37,filled,787,stop,,,0,-1.027027,-1.2162162,-158.50657
+2026-01-21,GBPUSD,short,Asia,902,New York,904,909,m1,910,no,2,86,filled,1200,time,919,957,0,2.9709302,2.8895349,-155.61703
+2026-01-22,EURUSD,short,Asia,564,London,564,567,m1,568,no,1,41,filled,638,protected,614,,0,-0.024390244,-0.19512195,-155.81215
+2026-01-22,EURUSD,short,morning,670,London,670,673,m1,674,no,2,29,filled,677,protected,677,,0,-0.034482759,-0.27586207,-156.08802
+2026-01-22,GBPUSD,long,morning,676,London,676,685,m1,686,yes,2,149,filled,1200,time,906,913,0,4.0067114,3.9597315,-152.12828
+2026-01-23,GBPUSD,short,Asia,463,London,463,467,m1,468,yes,3,156,filled,570,stop,,,0,-1.0064103,-1.0512821,-153.17957
+2026-01-23,EURUSD,short,morning,920,New York,920,925,m1,926,no,2,34,filled,946,stop,,,0,-1.0294118,-1.2352941,-154.41486
+2026-01-26,EURUSD,long,Asia,466,London,466,469,m1,470,yes,2,38,filled,472,stop,,,0,-1.0263158,-1.2105263,-155.62539
+2026-01-26,GBPUSD,long,Asia,501,London,501,504,m1,505,no,1,40,filled,782,protected,512,513,0,1.4875,1.3125,-154.31289
+2026-01-26,EURUSD,long,morning,783,New York,783,790,m1,791,yes,3,48,filled,939,target,806,829,0,6.5,6.3541667,-147.95872
+2026-01-27,GBPUSD,long,Asia,478,London,478,487,m1,488,no,3,58,filled,490,stop,,,0,-1.0172414,-1.137931,-149.09665
+2026-01-27,GBPUSD,short,Asia,642,London,642,645,m1,646,yes,1,60,filled,658,stop,,,0,-1.0166667,-1.1333333,-150.22998
+2026-01-27,EURUSD,short,morning,660,London,660,670,m1,671,no,2,37,filled,713,stop,,,0,-1.027027,-1.2162162,-151.4462
+2026-01-28,EURUSD,long,Asia,526,London,526,534,m1,535,no,2,51,filled,627,protected,576,575,0,1.4901961,1.3529412,-150.09326
+2026-01-28,EURUSD,long,morning,676,London,676,684,m1,685,no,3,74,filled,695,stop,,,0,-1.0135135,-1.1081081,-151.20137
+2026-01-29,EURUSD,long,Asia,592,London,593,598,m1,599,yes,4,42,filled,613,stop,,,0,-1.0238095,-1.1904762,-152.39184
+2026-01-29,EURUSD,long,morning,662,London,662,664,m1,665,no,2,70,filled,722,protected,684,,0,-0.014285714,-0.11428571,-152.50613
+2026-01-29,GBPUSD,long,previous_weekday,927,New York,928,930,m1,931,yes,6,111,filled,944,stop,,,0,-1.009009,-1.0720721,-153.5782
+2026-01-30,EURUSD,long,Asia,902,New York,902,906,m1,907,no,3,147,filled,931,stop,,,0,-1.0068027,-1.0544218,-154.63262
+2026-02-02,EURUSD,short,morning,695,London,695,699,m1,700,yes,3,72,filled,944,target,733,782,0,6.5,6.4027778,-148.22985
+2026-02-03,EURUSD,long,morning,661,London,665,665,m1,666,no,3,95,filled,840,protected,786,,0,-0.010526316,-0.084210526,-148.31406
+2026-02-04,EURUSD,long,Asia,631,London,632,641,m1,642,yes,3,51,filled,848,protected,737,767,0,1.4901961,1.3529412,-146.96111
+2026-02-04,GBPUSD,long,Asia,848,New York,852,855,m1,856,no,7,129,filled,900,stop,,,0,-1.0077519,-1.0620155,-148.02313
+2026-02-05,EURUSD,short,Asia,499,London,499,501,m1,502,yes,3,42,filled,810,protected,526,561,0,1.4880952,1.3214286,-146.7017
+2026-02-05,EURUSD,short,morning,810,New York,810,813,m1,814,yes,3,96,filled,816,stop,,,0,-1.0104167,-1.0833333,-147.78503
+2026-02-09,EURUSD,short,morning,714,London,714,718,m1,719,no,4,41,filled,720,stop,,,0,-1.0243902,-1.195122,-148.98016
+2026-02-10,EURUSD,short,Asia,550,London,553,555,m1,556,yes,3,52,filled,567,stop,,,0,-1.0192308,-1.1538462,-150.134
+2026-02-10,EURUSD,short,previous_weekday,874,New York,874,875,m1,876,yes,2,88,filled,1200,time,889,1066,0,2.5113636,2.4318182,-147.70218
+2026-02-12,GBPUSD,short,Asia,495,London,497,498,m1,499,yes,7,110,filled,550,stop,,,0,-1.0090909,-1.0727273,-148.77491
+2026-02-12,GBPUSD,short,morning,849,New York,853,854,m1,855,yes,7,110,filled,866,stop,,,0,-1.0090909,-1.0727273,-149.84764
+2026-02-16,GBPUSD,short,previous_weekday,485,London,485,488,m1,489,yes,4,93,filled,548,stop,,,0,-1.0107527,-1.0860215,-150.93366
+2026-02-18,EURUSD,short,morning,757,New York,758,760,m1,761,yes,2,32,filled,787,stop,,,0,-1.03125,-1.25,-152.18366
+2026-02-18,GBPUSD,long,morning,838,New York,840,841,m1,842,no,3,66,filled,845,stop,,,0,-1.0151515,-1.1212121,-153.30487
+2026-02-19,EURUSD,long,morning,662,London,662,663,m1,664,yes,3,33,filled,675,stop,,,0,-1.030303,-1.2424242,-154.5473
+2026-02-20,GBPUSD,short,Asia,455,London,457,462,m1,463,yes,7,83,filled,550,protected,475,,0,-0.012048193,-0.096385542,-154.64368
+2026-02-20,GBPUSD,short,morning,772,New York,772,775,m1,776,no,2,62,filled,789,stop,,,0,-1.016129,-1.1290323,-155.77271
+2026-02-23,EURUSD,long,Asia,505,London,506,507,m1,508,yes,4,49,filled,514,stop,,,0,-1.0204082,-1.1632653,-156.93598
+2026-02-23,GBPUSD,long,Asia,526,London,527,535,m1,536,no,3,59,filled,556,stop,,,0,-1.0169492,-1.1355932,-158.07157
+2026-02-24,GBPUSD,short,Asia,574,London,576,580,m1,581,yes,1,44,filled,634,stop,,,0,-1.0227273,-1.1818182,-159.25339
+2026-02-24,EURUSD,long,Asia,852,New York,852,859,m1,860,no,3,39,filled,894,protected,878,,0,-0.025641026,-0.20512821,-159.45852
+2026-02-25,EURUSD,long,morning,660,London,660,665,m1,666,no,4,26,filled,668,stop,,,0,-1.0384615,-1.3076923,-160.76621
+2026-02-25,EURUSD,long,Asia,686,London,686,691,m1,692,no,2,31,filled,836,protected,731,745,0,1.483871,1.2580645,-159.50815
+2026-02-27,EURUSD,long,morning,817,New York,817,824,m1,825,no,2,46,filled,828,stop,,,0,-1.0217391,-1.173913,-160.68206
+2026-03-02,EURUSD,long,morning,789,New York,790,793,m1,794,yes,4,95,filled,817,protected,807,,0,-0.010526316,-0.084210526,-160.76627
+2026-03-03,GBPUSD,long,previous_weekday,493,London,493,499,m1,500,no,4,91,filled,509,stop,,,0,-1.010989,-1.0879121,-161.85418
+2026-03-03,EURUSD,long,morning,661,London,661,662,m1,663,yes,4,50,filled,669,stop,,,0,-1.02,-1.16,-163.01418
+2026-03-04,GBPUSD,short,morning,682,London,682,687,m1,688,no,6,71,filled,1200,time,713,712,0,3.0492958,2.9507042,-160.06348
+2026-03-05,EURUSD,long,previous_weekday,937,New York,941,941,m1,942,yes,2,82,filled,966,stop,,,0,-1.0121951,-1.097561,-161.16104
+2026-03-06,EURUSD,long,morning,668,London,671,672,m1,673,yes,4,134,filled,703,stop,,,0,-1.0074627,-1.0597015,-162.22074
+2026-03-09,EURUSD,short,Asia,575,London,575,577,m1,578,no,5,148,filled,805,stop,,,0,-1.0067568,-1.0540541,-163.2748
+2026-03-11,EURUSD,long,Asia,526,London,526,531,m1,532,no,2,42,filled,537,stop,,,0,-1.0238095,-1.1904762,-164.46527
+2026-03-11,EURUSD,long,morning,753,New York,753,759,m1,760,yes,2,109,filled,766,stop,,,0,-1.0091743,-1.0733945,-165.53867
+2026-03-11,GBPUSD,long,morning,770,New York,775,775,m1,776,no,4,101,filled,824,protected,806,,0,-0.0099009901,-0.079207921,-165.61787
+2026-03-12,GBPUSD,short,Asia,481,London,481,484,m1,485,yes,4,48,filled,582,protected,522,521,0,1.4895833,1.34375,-164.27412
+2026-03-12,GBPUSD,short,morning,684,London,685,687,m1,688,yes,1,39,filled,690,stop,,,0,-1.025641,-1.2051282,-165.47925
+2026-03-12,EURUSD,short,morning,697,London,700,702,m1,703,no,1,57,filled,1200,time,712,737,0,5.5087719,5.3859649,-160.09329
+2026-03-13,GBPUSD,long,morning,669,London,669,678,m1,679,yes,3,100,filled,698,protected,695,,0,-0.01,-0.08,-160.17329
+2026-03-16,EURUSD,short,morning,681,London,681,687,m1,688,no,2,77,filled,704,stop,,,0,-1.012987,-1.1038961,-161.27718
+2026-03-17,GBPUSD,short,Asia,510,London,510,513,m1,514,yes,4,48,filled,519,stop,,,0,-1.0208333,-1.1666667,-162.44385
+2026-03-17,GBPUSD,short,morning,685,London,686,688,m1,689,yes,2,63,filled,733,protected,710,721,0,1.4920635,1.3809524,-161.0629
+2026-03-18,GBPUSD,long,Asia,466,London,468,471,m1,472,no,3,58,filled,498,protected,492,,0,-0.017241379,-0.13793103,-161.20083
+2026-03-18,GBPUSD,long,morning,736,New York,737,743,m1,744,yes,3,53,filled,744,stop,,,0,-1.0188679,-1.1509434,-162.35177
+2026-03-18,EURUSD,long,morning,750,New York,750,755,m1,756,no,4,95,filled,763,stop,,,0,-1.0105263,-1.0842105,-163.43598
+2026-03-19,EURUSD,short,morning,762,New York,763,767,m1,768,no,5,72,filled,784,stop,,,0,-1.0138889,-1.1111111,-164.54709
+2026-03-19,EURUSD,short,Asia,784,New York,786,789,m1,790,no,3,87,filled,799,stop,,,0,-1.0114943,-1.091954,-165.63905
+2026-03-20,GBPUSD,short,Asia,466,London,467,469,m1,470,yes,2,59,filled,482,stop,,,0,-1.0169492,-1.1355932,-166.77464
+2026-03-20,EURUSD,short,Asia,505,London,505,508,m1,509,no,3,33,filled,600,target,528,539,0,6.5,6.2878788,-160.48676
+2026-03-20,GBPUSD,long,morning,791,New York,791,800,m1,801,yes,4,111,filled,818,stop,,,0,-1.009009,-1.0720721,-161.55883
+2026-03-25,GBPUSD,long,Asia,455,London,455,460,m1,461,no,6,123,filled,826,protected,478,496,0,1.495935,1.4390244,-160.11981
+2026-03-27,EURUSD,long,previous_weekday,450,London,450,453,m1,454,yes,2,38,filled,464,stop,,,0,-1.0263158,-1.2105263,-161.33034
+2026-03-27,GBPUSD,long,previous_weekday,462,London,463,467,m1,468,no,1,48,filled,478,stop,,,0,-1.0208333,-1.1666667,-162.497
+2026-03-27,EURUSD,long,morning,660,London,662,663,m1,664,no,2,30,filled,667,stop,,,0,-1.0333333,-1.2666667,-163.76367
+2026-03-30,EURUSD,long,morning,720,New York,720,725,m1,726,yes,2,52,filled,731,stop,,,0,-1.0192308,-1.1538462,-164.91752
+2026-03-30,GBPUSD,long,morning,735,New York,737,737,m1,738,no,1,80,filled,764,protected,757,,0,-0.0125,-0.1,-165.01752
+2026-04-03,EURUSD,short,Asia,445,London,446,450,m1,451,no,3,43,filled,653,stop,,,0,-1.0232558,-1.1860465,-166.20356
+2026-04-03,EURUSD,long,Asia,750,New York,750,759,m1,760,no,3,159,filled,1119,stop,,,0,-1.0062893,-1.0503145,-167.25388
+2026-04-06,GBPUSD,short,Asia,412,London,413,415,m1,416,no,5,114,filled,456,stop,,,0,-1.0087719,-1.0701754,-168.32405
+2026-04-06,GBPUSD,short,morning,834,New York,835,842,m1,843,yes,6,153,filled,872,stop,,,0,-1.0065359,-1.0522876,-169.37634
+2026-04-06,EURUSD,short,morning,872,New York,873,878,m1,879,no,6,146,filled,1200,time,900,,0,0.98630137,0.93835616,-168.43798
+2026-04-07,EURUSD,short,Asia,403,London,405,406,m1,407,no,3,44,filled,468,stop,,,0,-1.0227273,-1.1818182,-169.6198
+2026-04-07,GBPUSD,short,previous_weekday,516,London,516,520,m1,521,yes,3,70,filled,523,stop,,,0,-1.0142857,-1.1142857,-170.73409
+2026-04-08,EURUSD,short,Asia,400,London,400,409,m1,410,yes,3,79,filled,682,protected,414,522,0,1.4936709,1.4050633,-169.32902
+2026-04-09,GBPUSD,long,Asia,440,London,441,444,m1,445,yes,5,95,filled,1200,time,534,700,0,3.8947368,3.8210526,-165.50797
+2026-04-10,GBPUSD,long,Asia,390,London,393,393,m1,394,no,3,49,filled,404,protected,396,,0,-0.020408163,-0.16326531,-165.67124
+2026-04-10,GBPUSD,short,Asia,559,London,560,566,m1,567,no,4,86,filled,590,stop,,,0,-1.0116279,-1.0930233,-166.76426
+2026-04-10,EURUSD,short,previous_weekday,755,New York,755,760,m1,761,no,4,75,filled,801,stop,,,0,-1.0133333,-1.1066667,-167.87093
+2026-04-13,EURUSD,short,morning,800,New York,802,806,m1,807,no,1,50,filled,823,stop,,,0,-1.02,-1.16,-169.03093
+2026-04-15,GBPUSD,long,Asia,409,London,409,412,m1,413,yes,4,45,filled,438,protected,423,,0,-0.022222222,-0.17777778,-169.2087
+2026-04-15,EURUSD,long,Asia,551,London,552,554,m1,555,no,3,72,filled,628,stop,,,0,-1.0138889,-1.1111111,-170.31982
+2026-04-15,EURUSD,short,morning,869,New York,870,874,m1,875,no,1,65,filled,909,stop,,,0,-1.0153846,-1.1230769,-171.44289
+2026-04-17,EURUSD,long,Asia,396,London,396,405,m1,406,no,3,29,filled,745,target,421,480,0,6.5,6.2586207,-165.18427
+2026-04-17,GBPUSD,short,previous_weekday,788,New York,793,793,m1,794,no,4,93,filled,1200,time,808,827,0,5.327957,5.2526882,-159.93158
+2026-04-20,EURUSD,short,Asia,405,London,406,407,m1,408,yes,4,35,filled,416,stop,,,0,-1.0285714,-1.2285714,-161.16016
+2026-04-21,GBPUSD,long,Asia,424,London,424,430,m1,431,no,4,40,filled,473,stop,,,0,-1.025,-1.2,-162.36016
+2026-04-21,GBPUSD,short,Asia,879,New York,879,887,m1,888,yes,4,122,filled,1200,time,896,1025,0,3.3688525,3.3114754,-159.04868
+2026-04-22,GBPUSD,short,Asia,548,London,548,556,m1,557,yes,3,58,filled,1200,time,593,676,0,3.7672414,3.6465517,-155.40213
+2026-04-23,EURUSD,long,Asia,580,London,582,582,m1,583,yes,2,54,filled,608,stop,,,0,-1.0185185,-1.1481481,-156.55028
+2026-04-23,GBPUSD,short,Asia,712,New York,713,719,m1,720,yes,2,82,filled,859,protected,766,794,0,1.4939024,1.4085366,-155.14174
+2026-04-23,EURUSD,short,Asia,892,New York,892,895,m1,896,no,3,71,filled,1200,time,946,1029,0,3.1197183,3.0211268,-152.12061
+2026-04-24,EURUSD,short,Asia,470,London,471,474,m1,475,no,1,33,filled,477,stop,,,0,-1.030303,-1.2424242,-153.36304
+2026-04-29,EURUSD,long,morning,771,New York,771,779,m5,780,yes,1,63,filled,799,stop,,,0,-1.015873,-1.1269841,-154.49002
+2026-05-01,EURUSD,short,previous_weekday,411,London,411,417,m1,418,no,4,58,filled,507,stop,,,0,-1.0172414,-1.137931,-155.62795
+2026-08-10,EURUSD,long,Asia,746,New York,747,751,m1,752,yes,1,38,filled,760,stop,,,0,-1.0263158,-1.2105263,-156.83848
+2026-08-10,GBPUSD,long,morning,759,New York,759,762,m1,763,no,3,56,filled,1200,time,791,846,0,2.6160714,2.4910714,-154.34741
+2026-08-11,GBPUSD,long,Asia,393,London,394,397,m1,398,no,3,52,filled,442,stop,,,0,-1.0192308,-1.1538462,-155.50125
+2026-08-11,GBPUSD,long,morning,709,New York,710,712,m1,713,yes,4,29,filled,714,stop,,,0,-1.0344828,-1.2758621,-156.77712
+2026-08-12,EURUSD,short,Asia,563,London,565,567,m1,568,no,2,80,filled,711,protected,649,,0,-0.0125,-0.1,-156.87712
+2026-08-13,EURUSD,short,Asia,565,London,565,571,m1,572,yes,3,28,filled,573,stop,,,0,-1.0357143,-1.2857143,-158.16283
+2026-08-13,GBPUSD,short,Asia,638,London,639,642,m1,643,no,1,29,filled,750,protected,646,656,0,1.4827586,1.2413793,-156.92145
+2026-08-13,EURUSD,short,morning,768,New York,768,771,m1,772,no,3,47,filled,777,stop,,,0,-1.0212766,-1.1702128,-158.09166
+2026-08-14,EURUSD,short,previous_weekday,421,London,421,425,m1,426,yes,2,31,filled,431,stop,,,0,-1.0322581,-1.2580645,-159.34973
+2026-08-14,GBPUSD,short,previous_weekday,468,London,468,472,m1,473,no,1,41,filled,480,stop,,,0,-1.0243902,-1.195122,-160.54485
+2026-08-18,GBPUSD,short,morning,818,New York,820,823,m1,824,no,1,54,filled,840,stop,,,0,-1.0185185,-1.1481481,-161.693
+2026-08-18,EURUSD,short,Asia,850,New York,851,854,m1,855,yes,4,46,filled,858,stop,,,0,-1.0217391,-1.173913,-162.86691
+2026-08-20,EURUSD,short,Asia,405,London,410,410,m1,411,yes,4,45,filled,419,stop,,,0,-1.0222222,-1.1777778,-164.04469
+2026-08-20,GBPUSD,short,Asia,419,London,420,421,m1,422,no,1,68,filled,454,stop,,,0,-1.0147059,-1.1176471,-165.16234
+2026-08-20,GBPUSD,short,previous_weekday,462,London,463,466,m1,467,no,3,65,filled,497,stop,,,0,-1.0153846,-1.1230769,-166.28541
+2026-08-20,EURUSD,long,morning,850,New York,850,859,m5,860,yes,2,48,filled,943,protected,873,902,0,1.4895833,1.34375,-164.94166
+2026-08-21,GBPUSD,long,Asia,486,London,487,490,m1,491,yes,3,53,filled,758,protected,508,522,0,1.490566,1.3584906,-163.58317
+2026-08-21,EURUSD,long,morning,759,New York,761,762,m1,763,no,1,53,filled,789,stop,,,0,-1.0188679,-1.1509434,-164.73412
+2026-08-21,EURUSD,long,Asia,804,New York,808,808,m1,809,no,3,33,filled,813,stop,,,0,-1.030303,-1.2424242,-165.97654
+2026-08-24,GBPUSD,short,morning,799,New York,799,803,m1,804,yes,2,36,filled,820,protected,810,,0,-0.027777778,-0.22222222,-166.19876
+2026-08-25,EURUSD,long,Asia,406,London,406,409,m1,410,no,3,26,filled,416,stop,,,0,-1.0384615,-1.3076923,-167.50645
+2026-08-25,EURUSD,short,morning,792,New York,793,797,m1,798,no,2,49,filled,935,stop,,,0,-1.0204082,-1.1632653,-168.66972
+2026-08-26,EURUSD,long,Asia,398,London,399,400,m1,401,no,2,32,filled,626,protected,418,456,0,1.484375,1.265625,-167.40409
+2026-08-26,EURUSD,long,previous_weekday,840,New York,844,844,m1,845,no,2,41,filled,858,stop,,,0,-1.0243902,-1.195122,-168.59922
+2026-08-27,EURUSD,long,Asia,501,London,501,506,m1,507,yes,2,21,filled,509,stop,,,0,-1.047619,-1.3809524,-169.98017
+2026-08-27,EURUSD,long,previous_weekday,576,London,576,581,m1,582,no,2,33,filled,602,stop,,,0,-1.030303,-1.2424242,-171.22259
+2026-08-28,GBPUSD,long,Asia,425,London,425,432,m1,433,yes,2,26,filled,436,stop,,,0,-1.0384615,-1.3076923,-172.53029
+2026-08-28,EURUSD,long,morning,839,New York,840,840,m1,841,no,6,151,filled,841,stop,,,0,-1.0066225,-1.0529801,-173.58327
+2026-08-31,EURUSD,long,Asia,415,London,417,418,m1,419,yes,2,47,filled,1200,time,442,477,0,4.393617,4.2446809,-169.33858
+2026-09-02,GBPUSD,long,Asia,417,London,417,421,m1,422,no,3,41,filled,424,stop,,,0,-1.0243902,-1.195122,-170.53371
+2026-09-02,EURUSD,short,morning,741,New York,741,750,m1,751,yes,2,51,filled,767,protected,765,,0,-0.019607843,-0.15686275,-170.69057
+2026-09-03,GBPUSD,short,Asia,413,London,414,418,m1,419,no,3,53,filled,422,stop,,,0,-1.0188679,-1.1509434,-171.84151
+2026-09-03,EURUSD,short,morning,723,New York,723,731,m1,732,yes,2,45,filled,750,stop,,,0,-1.0222222,-1.1777778,-173.01929
+2026-09-03,GBPUSD,short,morning,750,New York,750,755,m1,756,no,6,122,filled,767,stop,,,0,-1.0081967,-1.0655738,-174.08486
+2026-09-04,GBPUSD,short,previous_weekday,453,London,453,454,m1,455,yes,2,34,filled,463,protected,460,,0,-0.029411765,-0.23529412,-174.32016
+2026-09-04,GBPUSD,long,Asia,572,London,575,576,m1,577,no,2,39,filled,598,stop,,,0,-1.025641,-1.2051282,-175.52529
+2026-09-08,EURUSD,long,Asia,395,London,398,400,m1,401,yes,2,38,filled,416,stop,,,0,-1.0263158,-1.2105263,-176.73581
+2026-09-08,GBPUSD,long,Asia,444,London,444,450,m1,451,no,2,43,filled,459,stop,,,0,-1.0232558,-1.1860465,-177.92186
+2026-09-08,EURUSD,long,morning,713,New York,714,715,m1,716,yes,3,44,filled,1200,time,755,801,0,2.7613636,2.6022727,-175.31959
+2026-09-09,GBPUSD,long,Asia,541,London,541,543,m1,544,yes,4,40,filled,587,stop,,,0,-1.025,-1.2,-176.51959
+2026-09-10,EURUSD,short,Asia,452,London,454,457,m1,458,yes,2,25,filled,551,protected,485,,0,-0.04,-0.32,-176.83959
+2026-09-11,EURUSD,long,Asia,535,London,536,540,m1,541,yes,2,32,filled,550,stop,,,0,-1.03125,-1.25,-178.08959
+2026-09-11,GBPUSD,short,morning,782,New York,784,787,m1,788,yes,2,92,filled,838,stop,,,0,-1.0108696,-1.0869565,-179.17654
+2026-09-11,EURUSD,short,morning,840,New York,840,841,m1,842,no,3,69,filled,847,stop,,,0,-1.0144928,-1.115942,-180.29249
+2026-09-14,EURUSD,long,morning,755,New York,755,765,m1,766,yes,3,68,filled,785,stop,,,0,-1.0147059,-1.1176471,-181.41013
+2026-09-14,GBPUSD,long,previous_weekday,784,New York,785,789,m1,790,no,2,40,filled,1008,target,856,855,0,6.5,6.325,-175.08513
+2026-09-15,EURUSD,short,Asia,768,New York,771,772,m1,773,yes,1,31,filled,829,protected,802,,0,-0.032258065,-0.25806452,-175.3432
+2026-09-18,EURUSD,long,previous_weekday,745,New York,746,748,m1,749,no,1,31,filled,1160,target,755,770,0,6.5,6.2741935,-169.069
+2026-09-21,EURUSD,short,Asia,515,London,515,517,m1,518,yes,2,52,filled,703,stop,,,0,-1.0192308,-1.1538462,-170.22285
+2026-09-21,EURUSD,short,previous_weekday,722,New York,727,727,m1,728,no,1,48,filled,1200,time,749,823,0,4.2916667,4.1458333,-166.07702
+2026-09-22,GBPUSD,long,Asia,452,London,455,459,m1,460,no,2,91,filled,479,stop,,,0,-1.010989,-1.0879121,-167.16493
+2026-09-23,EURUSD,long,morning,698,New York,700,706,m1,707,no,1,49,filled,747,stop,,,0,-1.0204082,-1.1632653,-168.32819
+2026-09-24,EURUSD,long,morning,808,New York,810,811,m1,812,yes,3,67,filled,912,protected,838,,0,-0.014925373,-0.11940299,-168.4476
+2026-09-25,EURUSD,short,previous_weekday,617,London,618,619,m5,620,yes,2,37,filled,663,stop,,,0,-1.027027,-1.2162162,-169.66381
+2026-09-28,GBPUSD,short,previous_weekday,469,London,473,473,m1,474,yes,2,50,filled,475,stop,,,0,-1.02,-1.16,-170.82381
+2026-09-28,EURUSD,long,previous_weekday,619,London,621,624,m1,625,yes,2,40,filled,764,protected,692,,0,-0.025,-0.2,-171.02381
+2026-09-28,EURUSD,long,morning,772,New York,773,776,m1,777,yes,2,34,filled,784,stop,,,0,-1.0294118,-1.2352941,-172.25911
+2026-09-28,GBPUSD,short,morning,852,New York,852,857,m1,858,yes,2,88,filled,983,protected,883,895,0,1.4943182,1.4147727,-170.84433
+2026-09-29,GBPUSD,long,Asia,451,London,451,455,m1,456,no,1,64,filled,515,protected,503,,0,-0.015625,-0.125,-170.96933
+2026-09-29,GBPUSD,long,morning,814,New York,816,817,m1,818,yes,2,81,filled,839,protected,834,,0,-0.012345679,-0.098765432,-171.0681
+2026-10-01,GBPUSD,long,previous_weekday,504,London,504,506,m1,507,no,2,75,filled,512,stop,,,0,-1.0133333,-1.1066667,-172.17477
+2026-10-02,EURUSD,long,Asia,621,London,623,625,m1,626,yes,3,85,filled,663,stop,,,0,-1.0117647,-1.0941176,-173.26888
+2026-10-02,GBPUSD,long,morning,731,New York,731,741,m1,742,no,2,71,filled,1200,time,751,750,0,4.556338,4.4577465,-168.81114
+2026-10-06,EURUSD,short,Asia,460,London,460,467,m1,468,no,3,50,filled,470,stop,,,0,-1.02,-1.16,-169.97114
+2026-10-06,GBPUSD,short,previous_weekday,522,London,523,528,m1,529,yes,2,61,filled,540,stop,,,0,-1.0163934,-1.1311475,-171.10229
+2026-10-07,EURUSD,long,morning,700,New York,701,707,m1,708,no,2,58,filled,730,stop,,,0,-1.0172414,-1.137931,-172.24022
+2026-10-07,GBPUSD,long,previous_weekday,735,New York,736,736,m1,737,no,1,37,filled,739,stop,,,0,-1.027027,-1.2162162,-173.45643
+2026-10-08,GBPUSD,short,morning,745,New York,746,750,m1,751,yes,2,72,filled,786,protected,771,,0,-0.013888889,-0.11111111,-173.56754
+2026-10-12,GBPUSD,long,Asia,561,London,561,566,m1,567,no,1,33,filled,570,stop,,,0,-1.030303,-1.2424242,-174.80997
+2026-10-12,EURUSD,long,previous_weekday,569,London,569,573,m1,574,yes,2,34,filled,579,stop,,,0,-1.0294118,-1.2352941,-176.04526
+2026-10-13,EURUSD,short,morning,774,New York,774,780,m1,781,no,1,39,filled,797,protected,786,,0,-0.025641026,-0.20512821,-176.25039
+2026-10-14,EURUSD,short,Asia,403,London,403,406,m1,407,yes,3,20,filled,627,target,421,421,0,6.5,6.15,-170.10039
+2026-10-15,GBPUSD,short,previous_weekday,583,London,583,584,m1,585,no,4,41,filled,754,target,589,600,0,6.5,6.3292683,-163.77112
+2026-10-15,GBPUSD,long,morning,750,New York,750,755,m1,756,no,4,136,filled,767,protected,760,,0,-0.0073529412,-0.058823529,-163.82995
+2026-10-16,GBPUSD,short,morning,822,New York,822,826,m1,827,yes,3,52,filled,830,stop,,,0,-1.0192308,-1.1538462,-164.98379
+2026-10-19,GBPUSD,long,Asia,429,London,429,432,m1,433,no,2,38,filled,440,stop,,,0,-1.0263158,-1.2105263,-166.19432
+2026-10-21,EURUSD,short,morning,703,New York,703,705,m1,706,yes,2,24,filled,721,protected,716,,0,-0.041666667,-0.33333333,-166.52765
+2026-10-21,GBPUSD,short,morning,726,New York,726,731,m1,732,no,3,40,filled,770,protected,749,,0,-0.025,-0.2,-166.72765
+2026-10-22,GBPUSD,short,Asia,428,London,429,433,m1,434,yes,3,56,filled,499,protected,489,,0,-0.017857143,-0.14285714,-166.87051
+2026-10-22,GBPUSD,long,Asia,608,London,609,610,m1,611,no,4,87,filled,657,stop,,,0,-1.0114943,-1.091954,-167.96246
+2026-10-23,EURUSD,long,previous_weekday,514,London,514,520,m1,521,yes,2,73,filled,712,protected,606,,0,-0.01369863,-0.10958904,-168.07205
+2026-10-26,EURUSD,long,previous_weekday,805,New York,808,810,m1,811,no,2,60,filled,816,stop,,,0,-1.0166667,-1.1333333,-169.20538
+2026-10-28,EURUSD,short,morning,704,London,708,708,m1,709,yes,3,31,filled,723,stop,,,0,-1.0322581,-1.2580645,-170.46345
+2026-10-28,GBPUSD,short,morning,813,New York,817,817,m1,818,no,1,45,filled,820,stop,,,0,-1.0222222,-1.1777778,-171.64123
+2026-10-29,EURUSD,short,morning,662,London,662,665,m1,666,yes,1,29,filled,669,stop,,,0,-1.0344828,-1.2758621,-172.91709
+2026-10-29,GBPUSD,short,morning,686,London,688,689,m1,690,no,2,48,filled,707,stop,,,0,-1.0208333,-1.1666667,-174.08376
+2026-10-29,GBPUSD,short,Asia,757,New York,759,765,m1,766,yes,3,73,filled,816,protected,771,797,0,1.4931507,1.3972603,-172.6865
+2026-10-30,GBPUSD,short,morning,670,London,670,680,m1,681,yes,3,66,filled,1200,time,757,763,0,3.8863636,3.780303,-168.90619
+2026-11-03,EURUSD,long,morning,663,London,668,668,m1,669,yes,2,27,filled,674,stop,,,0,-1.037037,-1.2962963,-170.20249
+2026-11-03,GBPUSD,long,morning,687,London,689,692,m1,693,no,1,44,filled,750,protected,718,,0,-0.022727273,-0.18181818,-170.38431
+2026-11-03,GBPUSD,short,morning,809,New York,812,815,m1,816,yes,2,98,filled,891,stop,,,0,-1.0102041,-1.0816327,-171.46594
+2026-11-04,EURUSD,short,Asia,579,London,579,581,m1,582,no,4,70,filled,619,stop,,,0,-1.0142857,-1.1142857,-172.58023
+2026-11-05,GBPUSD,long,morning,670,London,670,676,m1,677,no,1,51,filled,693,stop,,,0,-1.0196078,-1.1568627,-173.73709
+2026-11-06,EURUSD,long,morning,770,New York,770,779,m1,780,yes,1,54,filled,790,stop,,,0,-1.0185185,-1.1481481,-174.88524
+2026-11-06,GBPUSD,long,morning,792,New York,792,793,m1,794,no,2,45,filled,810,protected,798,,0,-0.022222222,-0.17777778,-175.06301
+2026-11-09,EURUSD,short,morning,674,London,674,681,m1,682,no,2,50,filled,780,protected,721,,0,-0.02,-0.16,-175.22301
+2026-11-10,GBPUSD,long,Asia,550,London,553,555,m1,556,yes,2,63,filled,577,stop,,,0,-1.015873,-1.1269841,-176.35
+2026-11-11,EURUSD,long,morning,695,London,695,699,m1,700,no,4,42,filled,752,protected,744,,0,-0.023809524,-0.19047619,-176.54047
+2026-11-12,EURUSD,short,Asia,621,London,621,628,m1,629,yes,2,28,filled,637,stop,,,0,-1.0357143,-1.2857143,-177.82619
+2026-11-12,GBPUSD,long,morning,792,New York,792,797,m1,798,yes,2,74,filled,881,protected,841,,0,-0.013513514,-0.10810811,-177.9343
+2026-11-13,EURUSD,long,Asia,649,London,654,654,m1,655,no,2,27,filled,741,protected,691,,0,-0.037037037,-0.2962963,-178.23059
+2026-11-13,EURUSD,long,morning,767,New York,769,771,m1,772,no,2,47,filled,860,protected,785,810,0,1.4893617,1.3404255,-176.89017
+2026-11-16,GBPUSD,short,Asia,530,London,530,536,m1,537,yes,2,60,filled,541,stop,,,0,-1.0166667,-1.1333333,-178.0235
+2026-11-16,EURUSD,short,Asia,541,London,542,548,m1,549,no,3,58,filled,1200,time,567,576,0,3.4137931,3.2931034,-174.7304
+2026-11-17,GBPUSD,short,Asia,588,London,589,595,m1,596,yes,3,55,filled,862,protected,603,810,0,1.4909091,1.3636364,-173.36676
+2026-11-17,GBPUSD,short,morning,941,New York,941,949,m1,950,yes,2,82,filled,973,stop,,,0,-1.0121951,-1.097561,-174.46432
+2026-11-18,GBPUSD,long,previous_weekday,486,London,486,489,m1,490,yes,2,78,filled,499,stop,,,0,-1.0128205,-1.1025641,-175.56689
+2026-11-19,EURUSD,short,previous_weekday,545,London,546,547,m1,548,yes,2,43,filled,554,stop,,,0,-1.0232558,-1.1860465,-176.75293

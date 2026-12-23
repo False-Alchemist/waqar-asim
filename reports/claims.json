@@ -1,0 +1,11 @@
+{
+  "rows": 105,
+  "gains": 44,
+  "losses": 32,
+  "flat": 29,
+  "net_pp": 103.45,
+  "max_drawdown_pp": 4.5,
+  "covered": 105,
+  "same_day_covered": 41,
+  "within_30m": 3
+}

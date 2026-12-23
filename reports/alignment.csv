@@ -1,0 +1,106 @@
+id,observed_minutes,covered,same_day,matched,delta_minutes,same_direction_sweeps
+1,61,1,0,0,,Asia 12:03 off_hours | morning 12:02 off_hours
+2,61,1,1,0,,Asia 09:00 filled | morning 13:30 no_shift | previous_weekday 15:06 filled
+3,61,1,1,0,,Asia 07:00 off_hours | previous_weekday 07:46 filled
+4,61,1,1,0,,Asia 09:24 no_shift | morning 14:46 filled | previous_weekday 00:00 off_hours
+5,61,1,1,0,,Asia 09:24 no_shift | morning 14:46 filled | previous_weekday 00:00 off_hours
+6,61,1,0,0,,Asia 06:01 off_hours
+7,61,1,0,0,,morning 19:05 off_hours | previous_weekday 00:52 off_hours
+8,61,1,0,0,,morning 19:05 off_hours | previous_weekday 00:52 off_hours
+9,61,1,0,0,,
+10,61,1,0,0,,Asia 06:59 off_hours | morning 12:14 off_hours | previous_weekday 07:03 off_hours
+11,61,1,1,0,,Asia 14:27 filled | morning 14:04 filled
+12,61,1,0,0,,Asia 06:11 off_hours | morning 13:13 no_reclaim | previous_weekday 06:56 off_hours
+13,61,1,0,0,,Asia 07:09 off_hours | morning 13:23 no_shift | previous_weekday 13:28 risk
+14,61,1,0,0,,Asia 06:11 off_hours | morning 13:13 no_reclaim | previous_weekday 06:56 off_hours
+15,61,1,1,0,,Asia 09:09 filled | morning 11:20 no_reclaim | previous_weekday 00:31 off_hours
+16,61,1,1,0,,Asia 09:09 filled | morning 11:20 no_reclaim | previous_weekday 00:31 off_hours
+17,61,1,0,0,,Asia 06:19 off_hours | morning 14:27 occupied
+18,61,1,0,0,,Asia 06:19 off_hours | morning 14:27 occupied
+19,61,1,1,0,,Asia 06:36 off_hours | morning 12:40 filled | previous_weekday 07:13 off_hours
+20,61,1,1,0,,Asia 06:13 off_hours | morning 12:00 off_hours | previous_weekday 07:35 filled
+21,61,1,0,0,,
+22,61,1,0,0,,Asia 10:53 no_shift | morning 11:02 no_reclaim | previous_weekday 11:38 no_reclaim
+23,61,1,0,0,,Asia 10:53 no_shift | morning 11:02 no_reclaim | previous_weekday 11:38 no_reclaim
+24,61,1,0,0,,Asia 06:59 off_hours
+25,61,1,1,0,,Asia 06:19 off_hours | previous_weekday 09:44 filled
+26,61,1,0,0,,Asia 13:31 no_shift | morning 13:31 no_shift
+27,61,1,0,0,,Asia 06:29 off_hours | previous_weekday 06:48 off_hours
+28,61,1,0,0,,Asia 06:24 off_hours | previous_weekday 05:31 off_hours
+29,61,1,0,0,,Asia 06:30 off_hours
+30,61,1,0,0,,Asia 06:30 off_hours
+31,61,1,1,0,,Asia 06:04 off_hours | morning 13:21 filled | previous_weekday 14:14 no_reclaim
+32,61,1,0,0,,Asia 13:16 no_shift | morning 11:50 no_reclaim | previous_weekday 14:47 no_reclaim
+33,61,1,0,0,,Asia 11:24 no_reclaim | morning 11:23 no_reclaim | previous_weekday 14:29 no_reclaim
+34,61,1,1,1,12,Asia 13:15 no_shift | morning 13:15 no_shift | previous_weekday 14:14 filled
+35,61,1,1,0,,Asia 06:00 off_hours | morning 11:00 filled | previous_weekday 06:01 off_hours
+36,61,1,1,0,,Asia 07:21 off_hours | previous_weekday 07:46 filled
+37,61,1,1,1,-4,Asia 08:13 no_shift | morning 11:46 no_reclaim | previous_weekday 13:50 filled
+38,61,1,1,0,,Asia 17:06 off_hours | morning 13:50 filled
+39,61,1,0,0,,Asia 06:21 off_hours | morning 15:51 no_reclaim | previous_weekday 15:51 window_ended
+40,61,1,0,0,,Asia 14:58 window_ended | morning 11:25 off_hours | previous_weekday 04:33 off_hours
+41,61,1,0,0,,Asia 14:58 window_ended | morning 11:25 off_hours | previous_weekday 04:33 off_hours
+42,61,1,0,0,,Asia 08:31 no_reclaim | morning 14:00 risk
+43,61,1,0,0,,Asia 08:22 no_shift | morning 11:22 off_hours
+44,61,1,0,0,,Asia 08:22 no_shift | morning 11:22 off_hours
+45,61,1,1,0,,Asia 08:08 filled | morning 12:30 no_reclaim | previous_weekday 00:56 off_hours
+46,61,1,0,0,,Asia 08:04 no_shift | morning 11:08 off_hours | previous_weekday 00:44 off_hours
+47,61,1,1,0,,Asia 06:38 filled | morning 12:25 no_reclaim
+48,61,1,0,0,,Asia 12:39 no_reclaim | morning 11:00 off_hours
+49,61,1,1,0,,morning 11:37 filled
+50,61,1,0,0,,Asia 12:33 no_shift | morning 12:31 no_reclaim | previous_weekday 12:41 no_shift
+51,61,1,0,0,,Asia 06:00 off_hours | morning 11:09 off_hours | previous_weekday 11:16 off_hours
+52,61,1,1,0,,Asia 14:32 filled | morning 14:13 filled | previous_weekday 14:32 occupied
+53,61,1,0,0,,Asia 06:03 off_hours | previous_weekday 03:51 off_hours
+54,61,1,0,0,,Asia 06:18 off_hours
+55,61,1,0,0,,Asia 06:00 off_hours | previous_weekday 06:00 off_hours
+56,61,1,1,0,,Asia 06:14 off_hours | morning 12:26 filled
+57,61,1,1,0,,Asia 06:14 off_hours | morning 12:26 filled
+58,61,1,0,0,,Asia 06:15 off_hours | morning 13:25 no_reclaim | previous_weekday 15:15 off_hours
+59,61,1,0,0,,Asia 06:00 off_hours | morning 11:02 off_hours | previous_weekday 12:30 no_reclaim
+60,61,1,0,0,,Asia 06:00 off_hours | morning 11:02 off_hours | previous_weekday 12:30 no_reclaim
+61,61,1,0,0,,Asia 06:00 off_hours | previous_weekday 06:00 off_hours
+62,61,1,0,0,,Asia 06:06 off_hours | morning 11:00 off_hours | previous_weekday 08:28 no_reclaim
+63,61,1,0,0,,Asia 06:06 off_hours | morning 11:00 off_hours | previous_weekday 08:28 no_reclaim
+64,61,1,1,0,,Asia 06:45 no_shift | morning 11:50 no_shift | previous_weekday 14:14 filled
+65,61,1,1,0,,Asia 07:30 filled | morning 13:30 daily_cap | previous_weekday 08:52 filled
+66,61,1,1,0,,Asia 07:30 filled | morning 13:30 daily_cap | previous_weekday 08:52 filled
+67,61,1,0,0,,Asia 11:35 no_reclaim | morning 11:01 no_shift | previous_weekday 11:35 no_shift
+68,61,1,0,0,,
+69,61,1,1,0,,Asia 06:07 off_hours | morning 11:04 filled | previous_weekday 16:18 off_hours
+70,61,1,0,0,,Asia 06:33 off_hours | morning 11:25 no_shift | previous_weekday 14:18 no_reclaim
+71,61,1,0,0,,Asia 06:33 off_hours | morning 11:25 no_shift | previous_weekday 14:18 no_reclaim
+72,61,1,0,0,,
+73,61,1,1,0,,Asia 07:13 filled | morning 11:29 off_hours | previous_weekday 19:38 off_hours
+74,61,1,1,0,,Asia 07:00 filled | morning 19:38 off_hours
+75,61,1,0,0,,Asia 06:56 occupied
+76,61,1,1,0,,Asia 07:27 no_shift | morning 14:41 filled | previous_weekday 07:28 no_shift
+77,61,1,0,0,,Asia 12:28 no_shift | morning 12:15 risk | previous_weekday 01:04 off_hours
+78,61,1,0,0,,Asia 06:02 off_hours | previous_weekday 04:07 off_hours
+79,61,1,0,0,,Asia 06:04 off_hours | morning 12:37 occupied | previous_weekday 00:01 off_hours
+80,61,1,0,0,,Asia 06:02 off_hours | morning 12:03 no_shift | previous_weekday 05:27 off_hours
+81,61,1,1,0,,Asia 06:00 off_hours | morning 13:02 filled
+82,61,1,0,0,,morning 11:16 off_hours
+83,61,1,0,0,,Asia 07:30 no_reclaim | previous_weekday 07:30 no_reclaim
+84,61,1,0,0,,Asia 11:10 off_hours | morning 11:08 off_hours | previous_weekday 18:00 off_hours
+85,61,1,0,0,,Asia 11:10 off_hours | morning 11:08 off_hours | previous_weekday 18:00 off_hours
+86,61,1,0,0,,Asia 06:21 off_hours | morning 12:12 no_shift
+87,61,1,0,0,,Asia 06:20 off_hours
+88,61,1,1,0,,Asia 10:41 no_reclaim | morning 11:06 off_hours | previous_weekday 12:25 filled
+89,61,1,0,0,,Asia 11:42 no_reclaim | morning 11:27 off_hours | previous_weekday 12:03 occupied
+90,61,1,0,0,,Asia 10:15 no_shift | morning 14:30 occupied | previous_weekday 00:51 off_hours
+91,61,1,0,0,,Asia 10:15 no_shift | morning 14:30 occupied | previous_weekday 00:51 off_hours
+92,61,1,1,0,,Asia 06:15 off_hours | morning 11:03 off_hours | previous_weekday 10:17 filled
+93,61,1,1,1,15,Asia 07:26 no_reclaim | morning 14:12 filled | previous_weekday 07:49 filled
+94,61,1,1,0,,Asia 07:31 filled | morning 13:34 filled | previous_weekday 07:34 occupied
+95,61,1,0,0,,Asia 06:00 off_hours | morning 12:30 no_reclaim | previous_weekday 06:02 off_hours
+96,61,1,1,0,,Asia 06:01 off_hours | morning 11:35 filled | previous_weekday 08:16 no_shift
+97,61,1,1,0,,Asia 06:01 off_hours | morning 11:35 filled | previous_weekday 08:16 no_shift
+98,61,1,0,0,,
+99,61,1,1,0,,Asia 10:21 filled
+100,61,1,1,0,,Asia 10:49 filled | morning 12:47 filled | previous_weekday 12:47 occupied
+101,61,1,1,0,,Asia 08:50 filled
+102,61,1,0,0,,Asia 13:20 occupied | morning 12:30 occupied | previous_weekday 01:12 off_hours
+103,61,1,1,0,,Asia 09:48 filled | morning 15:41 filled | previous_weekday 17:16 off_hours
+104,61,1,0,0,,Asia 06:28 off_hours | morning 11:56 window_ended | previous_weekday 08:18 no_reclaim
+105,61,1,1,0,,Asia 06:20 off_hours | morning 16:00 off_hours | previous_weekday 08:06 filled

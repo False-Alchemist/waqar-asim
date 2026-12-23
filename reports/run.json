@@ -1,0 +1,80 @@
+{
+  "settings": {
+    "name": "failed_sweep_v1",
+    "from": "2023-11-01",
+    "split": "2025-01-01",
+    "through": "2026-11-19",
+    "sessions": [
+      [
+        "London",
+        "Europe/London",
+        "07:30",
+        "12:00"
+      ],
+      [
+        "New York",
+        "America/New_York",
+        "07:30",
+        "11:00"
+      ]
+    ],
+    "ranges_utc": {
+      "Asia": [
+        0,
+        360
+      ],
+      "morning": [
+        360,
+        660
+      ],
+      "previous_weekday": [
+        0,
+        1200
+      ]
+    },
+    "min_history_fraction": 0.98,
+    "penetration_ticks": 1,
+    "reclaim_minutes": 5,
+    "confirm_minutes": 10,
+    "structure_bars": 3,
+    "pivot_bars": 15,
+    "stop_buffer_ticks": 3,
+    "min_risk_ticks": 20,
+    "max_risk_ticks": 160,
+    "max_spread_ticks": 15,
+    "slippage_ticks": 1,
+    "round_trip_commission_ticks": 7,
+    "partial_r": 3,
+    "final_r": 10,
+    "protect_floor_r": 1,
+    "flat_utc_minute": 1200,
+    "daily_entries_per_pair": 2,
+    "risk_pct": 1,
+    "experiments": {
+      "base": {},
+      "divergence_only": {
+        "require_divergence": true
+      },
+      "reclaim_only": {
+        "skip_confirmation": true
+      },
+      "late_protection": {
+        "protect_floor_r": 3
+      },
+      "higher_cost": {
+        "slippage_ticks": 3,
+        "round_trip_commission_ticks": 10
+      }
+    },
+    "bootstrap_seed": 417,
+    "bootstrap_samples": 5000
+  },
+  "sha256": {
+    "data/claims.csv": "8daa95871524ba5039338e4b3b808170db8e45d71574b876630d5ec35c1deff2",
+    "data/quotes.csv": "0dc4654d9e488a534614d38045afc208bdbe010a990aa6c1499b836501f57a39",
+    "market.py": "fe26242a1de1288c42b0ff7015c808358587e3d41b62619dcea553c556e98c41",
+    "engine.py": "1f3559106cfc517959c541915aef59871edfdf01d74c3150d88981b417a3af05",
+    "run.py": "c1259776e19e11318640ad0bfc3189783be280b86dd4e29964e3f1fcb1b24ca0",
+    "requirements.txt": "09685c3ee546e3848e0a1518869cce8ca98d6f33ec401a8bd22013c81026501a"
+  }
+}

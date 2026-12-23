@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chart study · Waqar Asim</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152843;background:#f3f5f7;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102943;color:white;padding:23px 5% 0}h1{font-size:clamp(22px,3vw,34px);letter-spacing:-1px;margin:4px 0 19px;font-weight:600}
+nav{display:flex;gap:25px;overflow:auto}button,input,select{font:inherit;border-radius:6px;border:1px solid #ced6db;background:white;color:inherit;padding:7px 12px;max-width:100%}
+button{cursor:pointer}button:hover{background:#eaf3f4}nav button,nav button:hover{color:#cdddeb;background:none;white-space:nowrap;border:none;padding:8px 0 14px;border-radius:0}
+nav button.on{color:white;box-shadow:inset 0 -4px #64d7c2}small,.muted{color:#536a7e;font-size:13px}header small{color:#9ae5d8;letter-spacing:2px;font-weight:bold;font-size:11px}
+main{margin:24px auto 60px;width:90%;max-width:1300px}.grid{display:grid;grid-template-columns:255px 1fr;gap:24px}
+.box,article{background:white;border:1px solid #dce3e8;border-radius:10px;padding:20px;margin-bottom:15px;min-width:0}
+aside{min-width:0}#list{max-height:68vh;overflow:auto;margin-top:10px}#list button{display:block;text-align:left;width:100%;font-size:14px;margin:3px 0;padding:9px;border-color:transparent}
+#list button.on{background:#d9efeb;color:#074c47;border-color:#77beae}select,input{width:100%;margin-bottom:6px}
+h2,h3{line-height:1.25;letter-spacing:-.5px;margin:4px 0 12px}h2{font-size:25px}h3{font-size:18px}
+p{margin:8px 0 14px}a{color:#00635f;text-underline-offset:3px}.chart{display:block;width:100%}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.accent{background:#08655f;color:white;border-color:#08655f}.accent:hover{background:#064d48}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:15px}.cols img,article img{display:block;width:100%;cursor:zoom-in;object-fit:contain}
+dialog{border:0;border-radius:10px;max-width:96vw;max-height:94vh;padding:0}dialog img{display:block;max-height:90vh;max-width:92vw}dialog::backdrop{background:#0d2439cc}
+.tag{display:inline-block;padding:3px 9px;background:#e6f0f3;margin:0 4px 5px 0;border-radius:5px;font-size:13px}
+.notice{background:#fff2d6;border-left:4px solid #c78415;padding:12px 16px;margin-bottom:16px}
+.wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{padding:10px 8px;vertical-align:top;border-bottom:1px solid #e2e8ed}
+th{color:#587088;font-size:12px;letter-spacing:.35px}.moment{display:grid;grid-template-columns:125px 1fr;gap:10px;margin:10px 0}.moment strong{color:#14615b}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(234px,1fr));gap:14px}.frames img{width:100%;height:345px;background:#101926}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cards b{display:block;font-size:25px}.cards>div{border-top:3px solid #087a70;padding:9px 0}
+@media(max-width:790px){main{width:94%}.grid{grid-template-columns:1fr;gap:10px}#list{display:flex;max-height:103px;overflow:auto}#list button{min-width:161px}aside select{width:48%}article,.box{padding:13px}.moment{grid-template-columns:106px 1fr}.cards b{font-size:19px}.cols{gap:6px}nav{gap:12px;justify-content:space-between}nav button{font-size:12px}.frames{grid-template-columns:1fr 1fr}.frames img{height:246px}.frames article{padding:8px;font-size:13px}}
+</style>
+<header><small>FX RESEARCH &nbsp; / &nbsp; 01 &nbsp; · &nbsp; LOCAL EDITION</small><h1>Waqar Asim &nbsp; / &nbsp; Trade study</h1>
+<nav id="nav"></nav></header><main id="main"></main><dialog id="zoom" onclick="this.close()"><img alt="Enlarged source" id="big"></dialog>
+<script>
+const D=/*PAYLOAD*/null
+const el=id=>document.getElementById(id),main=el("main"),fmt=n=>n.toFixed(3),clock=n=>String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")
+let current=80,shown=false
+function pic(key,alt){return D.images[key] ? '<img loading="lazy" alt="'+alt+'" src="data:image/jpeg;base64,'+D.images[key]+'" onclick="enlarge(this)">' : '<small>Source media unavailable in this build.</small>'}
+function enlarge(im){el('big').src=im.src;el('zoom').showModal()}
+function link(url,label){return '<a rel="noopener" target="_blank" href="'+url+'">'+label+' ↗</a>'}
+function chart(c,p){
+ let time=c.commentary_utc.split(':').map(Number),m=time[0]*60+time[1],q=D.windows[c.id][p].slice(0,shown?120:90)
+ let vals=q.filter(Boolean).flat(),hi=Math.max(...vals)+3,lo=Math.min(...vals)-3,y=x=>20+120*(hi-x)/(hi-lo)
+ let s='<svg class="chart" viewBox="0 0 780 170" role="img" aria-label="'+p+' minute chart">'
+ for(let i=0;i<4;i++){let price=Math.round(hi-(hi-lo)*i/3),h=y(price);s+='<path d="M6 '+h+' H696" stroke="#e2e9ec"/><text x="705" y="'+(h+4)+'" font-size="13" fill="#536a7e">'+(price/1e5).toFixed(5)+'</text>'}
+ for(let i=0;i<120;i+=30)s+='<text x="'+(7+i*5.7)+'" y="160" font-size="13" fill="#536a7e">'+clock(m+i-90)+'</text>'
+ if(!shown)s+='<rect x="520" y="14" width="172" height="130" fill="#f3f6f9"/><text x="545" y="85" font-size="13" fill="#526478">30 min hidden</text>'
+ q.forEach((b,i)=>{if(!b)return;let x=10+i*5.7,col=b[3]>=b[0]?'#087d70':'#c25145';s+='<path stroke="'+col+'" d="M'+x+' '+y(b[1])+' V'+y(b[2])+'"/><path stroke="'+col+'" stroke-width="4" d="M'+x+' '+y(b[0])+' V'+(y(b[3])+(b[0]==b[3]?1:0))+'"/>'})
+ return '<b>'+p+'</b> <small> · M1 bid</small>'+s+'<path d="M520 8V146" stroke="#395575" stroke-dasharray="4 4"/></svg>'
+}
+function cases(){
+ main.innerHTML='<div class="grid"><aside><input id="search" placeholder="Search number, date or tag" aria-label="Search"><select id="pair"><option value="">Both pairs</option><option>EURUSD</option><option>GBPUSD</option></select> <select id="tag"><option value="">All observations</option>'+[...new Set(D.claims.flatMap(c=>c.evidence_tags.split('|')))].sort().map(t=>'<option>'+t+'</option>').join('')+'</select><div id="list"></div></aside><section style="min-width:0" id="case"></section></div>'
+ for(let k of ['search','pair','tag'])el(k).oninput=listing
+ listing()
+}
+function listing(){
+ let rows=D.claims.filter(c=>(!el('pair').value||el('pair').value==c.pair)&&(!el('tag').value||c.evidence_tags.split('|').includes(el('tag').value))&&[c.id,c.date,c.evidence_tags,c.side,D.ledger[c.id-1].ledger_id].join(' ').toLowerCase().includes(el('search').value.toLowerCase()))
+ if(!rows.some(c=>c.id===current)&&rows.length){current=rows[0].id;shown=false}
+ el("list").innerHTML=rows.map(c=>'<button id="r'+c.id+'" onclick="pick('+c.id+')"><b>#'+c.id+' &nbsp; '+c.pair+'</b><br><small>'+c.date+' · '+c.commentary_utc+'</small></button>').join('')
+ if(rows.length)display();else el('case').innerHTML="No cases match these filters."
+}
+function pick(n){current=n;shown=false;display()}
+function display(){
+ let c=D.claims[current-1],k=c.id
+ document.querySelectorAll('#list button').forEach(b=>b.classList.toggle('on',b.id==='r'+k))
+ let active=el('r'+k)
+ if(active){let list=el('list');if(list.scrollWidth>list.clientWidth)list.scrollLeft=active.offsetLeft-list.offsetLeft-12;else list.scrollTop=active.offsetTop-list.offsetTop-115}
+ let s='<article><div class="row"><h2>#'+k+' &nbsp; '+c.pair+' · '+c.date+'</h2><b>'+c.commentary_utc+' UTC</b></div><p class="muted">Selected commentary time &nbsp; / &nbsp; PDF p. '+c.page+' &nbsp; / &nbsp; '+D.ledger[k-1].ledger_id+'</p>'
+ s+='<p>'+ (shown?'The dashed line marks the commentary minute. Scales adjust as prices are revealed.':'What would you do here? Compare the last reaction on each pair. The dashed line marks the commentary minute. The trader may already have entered.')+'</p>'
+ s+=chart(c,c.pair)+chart(c,c.pair==="EURUSD"?"GBPUSD":"EURUSD")
+ s+='<div class="row"><small>FXCM · UTC · separate price scales · gaps left blank</small><button class="accent" onclick="shown=!shown;display()">'+(shown?'Hide outcome':'Reveal trade and next 30 min')+'</button></div></article>'
+ if(shown){
+ let ev=D.decisions.filter(r=>r.id===k),post=D.posts.find(r=>r.id===k)
+ s+='<article><h2>'+c.side.toUpperCase()+' &nbsp; '+(c.result_pp>0?'+':'')+c.result_pp+' pp reported</h2><p>Initial risk '+c.risk_pct+'% &nbsp; · &nbsp; Selected commentary tags</p>'+c.evidence_tags.split('|').map(t=>'<span class="tag">'+t+'</span>').join('')
+ if(ev.length)s+='<h3 style="margin-top:18px">Reported decisions · UTC</h3>'+ev.map(r=>'<div class="moment"><small>'+r.reported_utc.slice(5,16).replace("T"," ")+'<br>p. '+r.page+'</small><div><strong>'+r.stage+'</strong> &nbsp; '+r.observation+'</div></div>').join('')
+ s+='<h3 style="margin-top:22px">Mechanical comparison</h3>'
+ for(let [a,b] of [['Base','alignment'],['Second run','alignment_second_run'],['Held pair','alignment_held_pair']]){
+ let r=D[b][k-1];s+='<p><b>'+a+'</b> &nbsp; '+(r.matched?'Matched, entry offset '+r.delta_minutes+' min':'No match within ±30 min')+'<br><small>'+(r.same_direction_sweeps||'No corresponding candidate')+'</small></p>'}
+ if(post)s+='<p>'+link(post.url,"Possible X result")+' &nbsp; '+post.assessment+'</p>'
+ s+='</article><article><h3>Original evidence · p. '+c.page+'</h3><p class="muted">Retrospective images may reveal later prices. Click to enlarge. Phone and broker clocks may differ.</p><div class="cols"><div>'+pic('chart-'+k,'Chart panel')+'</div><div>'+pic('panel-'+k,'Record panel')+'</div></div>'+pic('notes-'+k,'Printed commentary')+'</article>'
+ }
+ el('case').innerHTML=s
+}
+function lessons(){main.innerHTML='<p class="notice">Six caption reviews, including two with visual analysis from vidIQ. Times refer to the video. Cover images identify each lesson. Click a time to open the original footage.</p>'+D.youtube.map(v=>'<article><div class="row"><div style="width:150px">'+(D.images["cover-"+v.video_id]?pic("cover-"+v.video_id,"YouTube cover"):"")+'</div><div style="flex:1;min-width:180px"><h3>'+link(v.url,v.title)+'</h3><small>'+v.published_utc.slice(0,10)+' · '+v.evidence.replace("_"," ")+'</small></div></div>'+D.lessons.filter(l=>l.video_id===v.video_id).map(l=>'<div class="moment"><div>'+link(v.url+'&t='+l.second+'s',clock(l.second))+'<br><small>'+l.source+'</small></div><div><b>'+l.concept+'</b> &nbsp; '+l.observation+'<br><small>'+l.implementation+'</small>'+(D.images['yt-'+v.video_id+'-'+l.second]?pic('yt-'+v.video_id+'-'+l.second,'Local sample'):'')+'</div></div>').join('')+'</article>').join('')}
+function footage(){main.innerHTML='<p class="notice">Five clips across three X posts on 22 December 2026. Treat as one episode. The times below are offsets in each clip. These views show open trades or retrospective commentary.</p><div class="frames">'+D.frames.map(f=>'<article>'+pic(f.asset+'-'+f.ms,'Clip frame')+'<p><b>'+link(f.url,'Post '+f.post_utc_inferred.slice(11,16)+' UTC')+'</b><br>Clip '+(f.asset.endsWith('b')?'B':'A')+' · '+f.ms/1000+' s</p>'+f.observation+'</article>').join('')+'</div><article><h3>Additional posts</h3>'+D.posts.map(r=>'<p>'+link(r.url,r.reported_utc.slice(0,10))+' &nbsp; '+r.assessment+'</p>').join('')+'</article>'}
+function results(){
+ let r=[...D.summary,...D.followup].filter(x=>x.period==='all'),a=D.trades.map(x=>x.cumulative_r),lo=Math.min(...a),hi=Math.max(...a)
+ main.innerHTML='<article><h2>The rules did not replicate the record</h2><p>November 2023 – November 2026 · FXCM minute quotes · 114 weekdays without session data</p><div class="cards"><div><small>Base trades</small><b>'+a.length+'</b></div><div><small>Net R / trade</small><b>'+fmt(r[0].mean_r)+'</b></div><div><small>Matches</small><b>3 / 105</b></div></div><h3>Cumulative net R · base model</h3><svg viewBox="0 0 960 207"><polyline stroke="#bb5043" stroke-width="2" fill="none" points="'+a.map((y,i)=>(6+i*940/a.length)+','+(10+(hi-y)*180/(hi-lo))).join(' ')+'"/></svg><div class="row"><small>Trade 1</small><small>Trade '+a.length+' · '+a.at(-1).toFixed(2)+'R</small></div><p>R is the planned price risk before charges. This adds trade outcomes using constant risk units. It does not model account survival.</p></article><article><h3>All experiments</h3><div class="wrap"><table><tr><th>Rules</th><th>Trades</th><th>Mean R</th><th>95% interval</th><th>Profit factor</th><th>Drawdown R</th></tr>'+r.map(x=>'<tr><td>'+x.model.replaceAll('_',' ')+'</td><td>'+x.trades+'</td><td>'+fmt(x.mean_r)+'</td><td>'+fmt(x.ci_low)+' to '+fmt(x.ci_high)+'</td><td>'+x.profit_factor.toFixed(2)+'</td><td>'+x.drawdown_r.toFixed(1)+'</td></tr>').join('')+'</table></div><p class="muted">5,000 resamples of active weeks. The last four experiments were designed after the first run.</p></article><article><h3>Could the timing match by chance?</h3><p>Same pair and direction within 30 minutes. Compare with 5,000 trials moving each day’s commentary to other covered dates in its month.</p>'+D.control.map(c=>'<p><b>'+c.model.replaceAll('_',' ')+'</b> · '+c.actual+' matches · middle 95% on other days '+c.p025+'–'+c.p975+'</p>').join('')+'<p>All four counts lie within the comparison ranges. The PDF reports +103.45 percentage points across selected calls. The simulations use all qualifying entries and make independent execution assumptions.</p></article>'
+}
+const tabs=[['105 cases',cases],['YouTube lessons',lessons],['X footage',footage],['Backtests',results]]
+function go(n){el('nav').innerHTML=tabs.map(([t],i)=>'<button class="'+(i===n?'on':'')+'" onclick="go('+i+')">'+t+'</button>').join('');tabs[n][1]()}
+if(D)go(0);else main.textContent="Build this template with evidence.py to load the local research data."
+</script></html>

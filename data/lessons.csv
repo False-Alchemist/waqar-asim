@@ -1,0 +1,34 @@
+video_id,second,source,concept,observation,implementation
+47r8zX2Tk2I,138,scene+captions,liquidity,Repeated highs attract stops. A penetration and a bearish break can look like a conventional sell.,The first reaction is only a candidate in v2.
+47r8zX2Tk2I,250,scene+captions,false reaction,The apparently convincing reaction can fail as price runs stops again.,Wait for another run beyond the first extreme.
+47r8zX2Tk2I,331,captions,direction,A timed low and internal break can support buying toward the Asian high.,Trading into the high is a different hypothesis from fading its sweep.
+47r8zX2Tk2I,380,captions,session,The London long and New York short can belong to one narrative.,Allow later entries once flat. No enforced reversal.
+47r8zX2Tk2I,438,scene+captions,supply,GBPUSD illustrates a return to supply after a lower low followed by a trap.,Supply selection remains discretionary.
+47r8zX2Tk2I,472,captions,targets,Half off at 3R and balance at 10R in the standard case.,Both models use this split.
+47r8zX2Tk2I,489,captions,runner,Trend trades can retain one tenth past 10R.,Excluded from fixed target policy.
+47r8zX2Tk2I,521,scene+captions,Frankfurt,EURUSD shows successive Frankfurt and London inducements and a buy toward overhead liquidity.,The local swing model tests repeated extremes.
+47r8zX2Tk2I,795,captions,reversal,After stops clear above a high he looks for supply plus confirmation during the window.,Neither sweep alone nor reaching the target implies reversal.
+47r8zX2Tk2I,985,scene+captions,second sweep,Another apparent break is followed by a sweep of those traders.,Require a second run after a completed M1 reaction.
+47r8zX2Tk2I,1000,captions,execution,Two legs and imbalance with stop near the high and protection at a subsequent low.,Market after shift replaces imbalance entry. Pivot is an approximation.
+KFkkhR97paM,81,scene+captions,trend,Lower highs and lower lows frame the bearish example.,Context only.
+KFkkhR97paM,126,scene+captions,pullback,A complex pullback can contain an opposing internal trend.,A three-bar shift alone cannot resolve the main trend.
+KFkkhR97paM,141,scene+captions,supply,Internal buying may continue toward supply within the pullback.,No automated higher timeframe ranking.
+KFkkhR97paM,430,scene+captions,accumulation,A local bullish break can draw buyers into a sideways range.,Test the failure of a reaction.
+KFkkhR97paM,462,captions,spring,A spring can precede the start of a broader pullback.,No automatic Wyckoff phase classifier.
+KFkkhR97paM,792,scene,invalid break,A bearish break inside accumulation may be misleading.,Do not label an isolated break as a confirmed trend.
+yQvXwQfYZho,369,captions,session,Frankfurt opens near the Asian low with equal lows and demand in view.,Use the Asian range as one v1 reference.
+yQvXwQfYZho,528,captions,skip,The first reaction lacks follow-through and is insufficient for a buy.,Require more evidence than a wick.
+yQvXwQfYZho,545,captions,comparison,EURUSD and GBPUSD initially move together at the open.,Both pairs must have an initial reaction in held_pair.
+yQvXwQfYZho,609,captions,divergence,EURUSD holds its pivot while GBPUSD undercuts its counterpart.,Trade the holding instrument.
+yQvXwQfYZho,625,captions,wait,He waits another candle to see whether divergence persists.,Wait through a second bar.
+yQvXwQfYZho,642,captions,alternative,Pair divergence can authorize entry without another structure break.,Separate held_pair model.
+yQvXwQfYZho,674,captions,execution,Describes a 07:19 fill and stop at the low using a chart four hours ahead.,Use clock offsets carefully. No assumed PDF match.
+yQvXwQfYZho,818,captions,delay,Describes posting after handling his own trades.,Never use post time as an executable fill.
+vZ7gGHwBfB4,0,captions,trend,The example starts with a downtrend and Asian consolidation near supply.,Context remains a missing filter.
+vZ7gGHwBfB4,19,captions,London,Frankfurt collects liquidity then London takes out the false reaction. Internal M1 break and 3 to 5 pip risk.,london_3_5 tests the stop range on local second runs.
+vZ7gGHwBfB4,36,captions,time exit,He prefers the London push over a multi-day hold in this example.,Use London noon as an assumed exit.
+M0HNQdwZa9s,0,captions,timing,The first move at a session open can be the trap.,Windows use local clocks.
+M0HNQdwZa9s,16,captions,Frankfurt,A Frankfurt sweep can set up the later move.,No probability assigned to the verbal frequency claim.
+M0HNQdwZa9s,31,captions,London,Later movement at London gives the first sweep meaning.,Chronology matters. No future label is used to enter.
+L63cdJiBRoI,0,captions,process,He describes a large archive of chart screenshots and backtests.,Process context only. No access to that private archive.
+L63cdJiBRoI,32,captions,selection,Low barriers and high upside can encourage unrealistic expectations.,Keep published performance separate from simulations.

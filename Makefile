@@ -25,3 +25,12 @@ phase3:
 	$(PYTHON) -m phase3.cap
 	$(PYTHON) -m phase3.export
 	$(PYTHON) -m unittest discover -s tests
+
+.PHONY: alex alex-local
+alex:
+	$(PYTHON) -m alex.data --download
+	$(MAKE) alex-local
+alex-local:
+	$(PYTHON) -m alex.generate
+	$(PYTHON) -m alex.run
+	$(PYTHON) -m unittest discover -s tests -p "test_alex*.py"

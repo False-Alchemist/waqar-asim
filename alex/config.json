@@ -1,0 +1,8 @@
+{
+  "minutes":15, "pivot":2, "higher_pivot":1,
+  "zone_width_pips":30, "zone_bars":90, "touch_hours":8, "wait_hours":6,
+  "buffer_pips":2, "min_pips":10, "max_pips":150, "reward":2, "days":10,
+  "max_spread_r":0.1, "max_spread_pips":4, "commission_pips":0.7,
+  "slip_pips":0.2, "carry_pips":0.5,
+  "primary":"M15", "comparisons":["M30","unanimous","EMA50","daily_target","no_zone"]
+}

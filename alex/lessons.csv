@@ -1,0 +1,25 @@
+source_id,second,observation,implementation
+urX1iWvHc5g,78,At least two timeframes need to agree.,Majority of W D H4
+urX1iWvHc5g,156,Weekly and H4 point down while daily points up.,Nonadjacent agreement allowed
+urX1iWvHc5g,257,Search inside the current high and low.,Center inside active leg
+urX1iWvHc5g,303,A historically respected level beyond the invalidation point can be unusable.,Update the protective pivot on confirmed turns
+urX1iWvHc5g,427,Buy a potential higher low or sell a potential lower high.,Pullback must preserve the pre-break extreme
+HYCdwPCLc8U,469,Body close changes the H4 structure call.,Closing-price break
+HYCdwPCLc8U,522,Use daily or weekly areas with three touches.,Three prior confirmed closing turns
+HYCdwPCLc8U,549,Trade from above support or below resistance.,Approach from the correct side
+HYCdwPCLc8U,585,Each aligned timeframe contributes to a grade.,Agreement count recorded rather than a probability
+HYCdwPCLc8U,740,Wait for London or New York.,Eight to seventeen in either local clock
+HYCdwPCLc8U,756,USDCHF example uses a bearish 30-minute engulfing candle.,M30 comparison
+HYCdwPCLc8U,794,This stop is unusually tight above the right shoulder.,Fixed buffer beyond the pullback replaces judgment
+HYCdwPCLc8U,850,Chart lists EMA and H4 reactions plus a head and shoulders pattern.,H4 EMA direction comparison only. Pattern not encoded.
+HYCdwPCLc8U,861,He looks to the next daily structure for a target.,Daily pivot exit comparison
+HYCdwPCLc8U,904,He wants at least twice the initial risk in potential reward.,2R primary
+X0Ua4XeA2Xo,1023,On EURAUD M15 a close above the lower high changes direction.,Confirmed turn break
+X0Ua4XeA2Xo,1036,After a shift he waits for a higher low and bullish engulfing.,Post-break engulfing sequence
+X0Ua4XeA2Xo,1049,Stop goes below the last higher low with breathing room.,Two-pip buffer proxy
+X0Ua4XeA2Xo,1100,Example describes two units of reward near resistance.,Fixed target proxy
+pD1vAUMbSjw,1655,GBPUSD support outside the current structure can invalidate the intended trade.,Active leg constraint
+pD1vAUMbSjw,1720,Weekly and daily retracement zones can overlap.,Prefer daily when both qualify
+pD1vAUMbSjw,1790,H4 can turn bearish as price retraces into a higher-timeframe buy zone.,Allow two of three
+pD1vAUMbSjw,1822,Waiting for H4 agreement is presented as a choice.,Test unanimous agreement
+P4pHJaDGkHU,,The public description presents the 50 EMA on GBPJPY as additional confidence.,Metadata only. H4 side is a proxy.

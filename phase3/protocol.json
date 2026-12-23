@@ -1,0 +1,21 @@
+{
+  "as_of_utc": "2026-12-23T10:04:00Z",
+  "source_sha256": "8daa95871524ba5039338e4b3b808170db8e45d71574b876630d5ec35c1deff2",
+  "design_ids": [
+    1,
+    53
+  ],
+  "evaluation_ids": [
+    54,
+    105
+  ],
+  "split_date": "2024-05-21",
+  "last_post": "2026-11-18T14:40:00Z",
+  "forward_first_eligible_minute": "2026-11-18T14:41:00Z",
+  "primary": "One unique model fill on the same date, pair and side, -30 through +5 minutes from the selected commentary. Maximize count then minimize total absolute timing error. No reuse.",
+  "secondary": "Also score \u00b15 and \u00b130. Count all other fills on those dates. Compare to a same-month covered weekday shuffle with 5000 draws using seed 812.",
+  "disclosure": "All 105 previously reviewed in v1.1. Retrospective chronological holdout for this rule build only. Split after 53 keeps May 20 intact. No fitting after scores.",
+  "forward": "No carry-in. Only new setups after cutoff. Report coverage, costs, trade list, net R, hit rate, profit factor and drawdown through latest available data up to as_of_utc. No performance-based selection.",
+  "design_sha256": "644dc7dddeffbc30e2100bf90f114e71c444099e0598555e55e6c713e15a11d8",
+  "evaluation_sha256": "e0cd00ea440ebfc6d3bd43e11f6f784823b0cc05d5610c0315bbc4beb6adbd83"
+}

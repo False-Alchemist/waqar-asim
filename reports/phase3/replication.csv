@@ -1,0 +1,106 @@
+id,group,date,pair,side,post_utc,matched,fill_id,entry_utc,delta,tight,wide,same_day_nearest,diagnosis,example_sweep,route,style,pool,destination,divergence
+1,design,2023-11-13,EURUSD,long,16:45,0,,,,0,0,12:32,outside model hours,,,,,,
+2,design,2023-11-16,EURUSD,short,12:39,0,,,,0,0,,wrong half of H1 range,12:37,,,peer,,held
+3,design,2023-11-17,GBPUSD,long,11:24,0,,,,0,0,08:00,outside model hours,,,,,,
+4,design,2023-11-20,EURUSD,short,10:44,0,,,,0,0,08:12,outside model hours,,,,,,
+5,design,2023-11-20,EURUSD,short,13:53,0,,,,0,0,08:12,position cap,13:49,M1_break,market,local,H1,none
+6,design,2023-11-28,EURUSD,long,12:19,0,,,,0,0,08:01,outside model hours,,,,,,
+7,design,2023-11-29,GBPUSD,short,15:11,0,,,,0,0,,position cap,14:42,relative,market,local,H1,ran
+8,design,2023-11-29,GBPUSD,short,15:17,0,,,,0,0,,position cap,14:42,relative,market,local,H1,ran
+9,design,2023-12-05,EURUSD,short,14:14,0,,,,0,0,,position cap,14:04,relative,market,peer,H1,held
+10,design,2023-12-06,EURUSD,long,08:51,1,72,08:22,-29,0,1,08:22,matched,08:20,relative,market,local,Asia,ran
+11,design,2023-12-06,EURUSD,short,10:35,0,,,,0,0,,outside model hours,,,,,,
+12,design,2023-12-12,EURUSD,short,07:59,0,,,,0,1,08:27,risk occupied,07:57,relative,market,local,Asia,ran
+13,design,2023-12-12,GBPUSD,short,11:32,0,,,,0,0,,outside model hours,,,,,,
+14,design,2023-12-12,EURUSD,short,12:45,1,88,12:43,-2,1,1,12:43,matched,12:41,relative,market,local,H1,ran
+15,design,2023-12-14,GBPUSD,short,14:16,0,,,,0,0,,position cap,14:12,two_leg,stop,local,H1,none
+16,design,2023-12-14,GBPUSD,short,15:29,0,,,,0,0,,position cap,14:57,relative,market,peer,H1,held
+17,design,2023-12-18,EURUSD,short,09:39,0,,,,0,0,,outside model hours,,,,,,
+18,design,2023-12-18,EURUSD,short,13:51,0,,,,0,0,,position cap,13:49,M1_break,market,peer,H1,held
+19,design,2023-12-19,EURUSD,short,07:39,0,,,,0,1,08:08,no nearby qualifying sweep,,,,,,
+20,design,2023-12-20,GBPUSD,long,11:29,0,,,,0,0,08:59,outside model hours,,,,,,
+21,design,2023-12-20,GBPUSD,short,13:51,0,,,,0,0,,position cap,13:48,M1_break,market,peer,H1,held
+22,design,2023-12-21,EURUSD,short,15:03,0,,,,0,0,12:38,position cap,14:35,M1_break,market,local,H1,none
+23,design,2023-12-21,EURUSD,short,15:03,0,,,,0,0,12:38,position cap,14:35,M1_break,market,local,H1,none
+24,design,2023-12-22,EURUSD,long,08:08,0,,,,0,0,,less than 3R room,07:42,two_leg,stop,local,Asia,none
+25,design,2024-01-04,EURUSD,short,14:38,0,,,,0,0,08:04,wrong half of H1 range,14:42,,,local,,none
+26,design,2024-01-08,EURUSD,short,14:52,0,,,,0,0,,position cap,14:35,M1_break,market,local,H1,none
+27,design,2024-01-23,EURUSD,short,07:40,1,197,07:45,5,1,1,07:45,matched,07:43,relative,market,peer,H1,held
+28,design,2024-01-23,GBPUSD,short,08:37,0,,,,0,0,,position cap,08:35,M1_break,market,local,H1,ran
+29,design,2024-01-25,GBPUSD,short,09:00,0,,,,0,0,08:03,position cap,08:55,relative,market,peer,H1,held
+30,design,2024-01-25,GBPUSD,short,09:44,0,,,,0,0,08:03,outside model hours,,,,,,
+31,design,2024-01-29,EURUSD,long,08:47,1,214,08:25,-22,0,1,08:25,matched,08:17,two_leg,stop,local,H1,none
+32,design,2024-01-29,GBPUSD,long,09:46,0,,,,0,0,08:59,outside model hours,,,,,,
+33,design,2024-01-30,EURUSD,short,14:09,0,,,,0,0,07:59,position cap,14:05,relative,market,peer,H1,held
+34,design,2024-01-31,GBPUSD,short,14:05,0,,,,0,0,08:52,position cap,13:56,M1_break,market,local,H1,ran
+35,design,2024-02-01,GBPUSD,long,09:13,0,,,,0,0,08:08,position cap,08:57,M1_break,market,local,H1,ran
+36,design,2024-02-02,GBPUSD,short,08:34,1,230,08:18,-16,0,1,08:18,matched,08:14,M3,stop,local,H1,none
+37,design,2024-02-12,EURUSD,long,14:02,0,,,,0,0,08:45,position cap,13:55,relative,market,peer,H1,held
+38,design,2024-02-28,EURUSD,short,14:34,0,,,,0,0,,position cap,14:28,M1_break,market,local,H1,none
+39,design,2024-03-06,GBPUSD,short,14:28,0,,,,0,0,08:45,position cap,14:25,M3,stop,local,H1,ran
+40,design,2024-04-29,GBPUSD,short,10:09,0,,,,0,0,,outside model hours,,,,,,
+41,design,2024-04-29,GBPUSD,short,12:34,0,,,,0,0,,position cap,12:31,relative,market,local,H1,ran
+42,design,2024-05-01,GBPUSD,short,13:16,0,,,,0,0,,position cap,13:10,relative,market,local,H1,ran
+43,design,2024-05-02,EURUSD,long,13:22,0,,,,0,0,06:48,position cap,13:12,M3,stop,local,H1,none
+44,design,2024-05-02,EURUSD,long,13:30,0,,,,0,0,06:48,position cap,13:29,M1_break,market,local,H1,none
+45,design,2024-05-03,GBPUSD,short,11:13,0,,,,0,0,07:39,outside model hours,,,,,,
+46,design,2024-05-03,EURUSD,short,12:18,0,,,,0,0,07:57,position cap,12:16,relative,market,local,H1,ran
+47,design,2024-05-06,GBPUSD,short,13:02,0,,,,0,0,07:41,position cap,12:51,M3,stop,local,H1,none
+48,design,2024-05-07,EURUSD,short,13:58,0,,,,0,0,07:06,anchor failed or missing,13:43,,,peer,,held
+49,design,2024-05-07,GBPUSD,short,14:08,0,,,,0,0,,position cap,13:44,M3,stop,local,H1,none
+50,design,2024-05-09,EURUSD,short,13:11,0,,,,0,0,,no closed-bar trigger,12:44,,,local,,none
+51,design,2024-05-13,GBPUSD,short,12:10,0,,,,0,0,06:55,position cap,12:07,M1_break,market,local,H1,none
+52,design,2024-05-20,GBPUSD,short,10:09,0,,,,0,0,11:44,outside model hours,,,,,,
+53,design,2024-05-20,EURUSD,short,10:41,0,,,,0,0,06:44,outside model hours,,,,,,
+54,evaluation,2024-05-21,EURUSD,short,07:33,1,539,07:22,-11,0,1,07:22,matched,07:18,M1_break,market,local,H1,none
+55,evaluation,2024-05-22,GBPUSD,short,13:54,0,,,,0,0,06:37,position cap,13:42,M3,stop,local,H1,none
+56,evaluation,2024-05-24,EURUSD,short,06:55,1,549,06:46,-9,0,1,06:46,matched,06:44,relative,market,local,Asia,ran
+57,evaluation,2024-05-24,EURUSD,short,08:27,0,,,,0,0,07:21,position cap,07:57,relative,market,local,Asia,ran
+58,evaluation,2024-05-24,GBPUSD,short,11:55,0,,,,0,0,07:06,position cap,11:54,relative,market,peer,H1,held
+59,evaluation,2024-06-12,EURUSD,short,07:34,0,,,,0,0,06:35,position cap,07:30,relative,market,local,Asia,ran
+60,evaluation,2024-06-12,EURUSD,short,08:00,0,,,,0,0,06:35,position cap,07:46,relative,market,local,Asia,ran
+61,evaluation,2024-06-19,GBPUSD,short,07:59,1,624,07:42,-17,0,1,07:42,matched,07:35,M1_break,market,local,Asia,none
+62,evaluation,2024-06-20,GBPUSD,long,06:55,0,,,,0,0,11:41,risk occupied,06:47,M1_break,market,peer,H1,held
+63,evaluation,2024-06-20,GBPUSD,long,13:29,0,,,,0,0,11:50,position cap,13:24,two_leg,stop,local,H1,none
+64,evaluation,2024-10-23,GBPUSD,long,08:22,0,,,,0,0,06:47,no closed-bar trigger,07:58,,,local,,none
+65,evaluation,2024-10-24,EURUSD,short,10:28,0,,,,0,0,,outside model hours,,,,,,
+66,evaluation,2024-10-24,EURUSD,short,10:58,0,,,,0,0,,outside model hours,,,,,,
+67,evaluation,2024-11-04,EURUSD,short,14:20,0,,,,0,0,,position cap,14:13,M5,stop,peer,H1,held
+68,evaluation,2024-11-05,EURUSD,long,14:11,0,,,,0,0,,position cap,14:06,relative,market,peer,H1,held
+69,evaluation,2024-11-05,EURUSD,short,16:06,0,,,,0,0,08:02,outside model hours,,,,,,
+70,evaluation,2024-11-05,GBPUSD,short,16:23,0,,,,0,0,08:44,outside model hours,,,,,,
+71,evaluation,2024-11-05,GBPUSD,short,16:33,0,,,,0,0,08:44,outside model hours,,,,,,
+72,evaluation,2025-04-03,EURUSD,long,14:20,0,,,,0,0,,wrong half of H1 range,13:59,,,local,,none
+73,evaluation,2025-04-24,GBPUSD,short,14:17,0,,,,0,0,07:38,position cap,13:45,relative,market,local,H1,ran
+74,evaluation,2025-04-24,EURUSD,short,14:29,0,,,,0,0,07:04,no reclaim,13:59,,,local,,none
+75,evaluation,2025-05-22,GBPUSD,long,14:03,0,,,,0,0,,position cap,13:45,M1_break,market,local,morning,none
+76,evaluation,2025-05-27,GBPUSD,long,07:10,1,1496,06:59,-11,0,1,06:59,matched,06:57,relative,market,peer,H1,held
+77,evaluation,2025-06-05,EURUSD,short,12:39,0,,,,0,0,,position cap,12:18,relative,market,peer,H1,held
+78,evaluation,2026-08-17,EURUSD,short,14:26,0,,,,0,0,07:46,position cap,13:55,relative,market,local,H1,ran
+79,evaluation,2026-09-08,GBPUSD,short,14:11,0,,,,0,0,,position cap,13:54,M3,stop,peer,H1,held
+80,evaluation,2026-09-09,EURUSD,short,14:21,0,,,,0,0,07:09,anchor failed or missing,13:47,,,peer,,held
+81,evaluation,2026-09-11,GBPUSD,short,14:19,0,,,,0,0,,no reclaim,13:59,,,local,,none
+82,evaluation,2026-09-15,GBPUSD,short,13:14,0,,,,0,0,,position cap,12:49,M1_break,market,local,H1,none
+83,evaluation,2026-09-16,EURUSD,short,07:49,1,2510,07:38,-11,0,1,07:38,matched,07:36,relative,market,local,H1,ran
+84,evaluation,2026-09-16,EURUSD,long,12:42,0,,,,0,0,11:44,position cap,12:30,M1_break,market,local,H1,none
+85,evaluation,2026-09-16,EURUSD,long,13:14,0,,,,0,0,11:44,position cap,13:09,relative,market,local,H1,ran
+86,evaluation,2026-09-17,EURUSD,short,13:45,0,,,,0,0,07:19,position cap,13:47,relative,market,local,H1,ran
+87,evaluation,2026-09-17,GBPUSD,short,13:54,0,,,,0,0,,position cap,13:39,relative,market,local,H1,ran
+88,evaluation,2026-09-18,EURUSD,long,14:10,0,,,,0,0,07:17,anchor failed or missing,13:55,,,peer,,held
+89,evaluation,2026-09-21,GBPUSD,short,13:37,0,,,,0,0,07:35,position cap,13:19,relative,market,local,H1,ran
+90,evaluation,2026-09-24,GBPUSD,long,13:46,0,,,,0,0,,position cap,13:30,M1_break,market,local,H1,none
+91,evaluation,2026-09-24,GBPUSD,long,14:12,0,,,,0,0,,position cap,13:53,M1_break,market,local,H1,ran
+92,evaluation,2026-09-25,EURUSD,short,13:15,0,,,,0,0,07:00,position cap,13:10,relative,market,local,H1,ran
+93,evaluation,2026-09-28,GBPUSD,short,14:03,0,,,,0,0,07:43,position cap,13:49,M1_break,market,local,morning,none
+94,evaluation,2026-09-29,GBPUSD,long,14:22,0,,,,0,0,06:53,no reclaim,13:59,,,local,,none
+95,evaluation,2026-09-30,GBPUSD,short,08:08,0,,,,0,0,07:26,no nearby qualifying sweep,,,,,,
+96,evaluation,2026-11-11,EURUSD,long,08:40,1,2670,08:31,-9,0,1,08:31,matched,08:23,two_leg,stop,local,H1,none
+97,evaluation,2026-11-11,EURUSD,long,10:14,0,,,,0,0,08:31,outside model hours,,,,,,
+98,evaluation,2026-11-12,GBPUSD,short,08:11,1,2672,07:54,-17,0,1,07:54,matched,07:51,M1_break,market,local,Asia,none
+99,evaluation,2026-11-12,EURUSD,short,14:35,0,,,,0,0,08:39,position cap,14:21,M1_break,market,local,H1,none
+100,evaluation,2026-11-13,EURUSD,long,14:45,0,,,,0,0,07:40,position cap,14:22,M1_break,market,local,H1,none
+101,evaluation,2026-11-16,GBPUSD,short,14:21,0,,,,0,0,08:39,position cap,14:11,M1_break,market,local,H1,none
+102,evaluation,2026-11-17,EURUSD,long,08:13,1,2687,08:07,-6,0,1,08:07,matched,08:05,relative,market,peer,Asia,held
+103,evaluation,2026-11-17,GBPUSD,short,14:37,0,,,,0,0,,position cap,14:30,two_leg,stop,local,H1,none
+104,evaluation,2026-11-18,EURUSD,long,08:11,1,2689,07:56,-15,0,1,07:56,matched,07:52,M1_break,market,local,H1,none
+105,evaluation,2026-11-18,GBPUSD,long,14:40,0,,,,0,0,08:09,position cap,14:31,relative,market,local,H1,ran

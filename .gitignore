@@ -9,3 +9,6 @@ private/
 __pycache__/
 .venv/
 .env*
+
+# Large deterministic decision traces, regenerated locally
+reports/phase3/*_events.csv

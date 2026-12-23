@@ -1,0 +1,85 @@
+id,group,pair,side,date,cutoff,model_fill_near,model_reason,human_choice
+2,design,EURUSD,short,2023-11-16,12:01,0,outside model hours,unknown
+3,design,GBPUSD,long,2023-11-17,10:51,0,outside model hours,unknown
+5,design,EURUSD,short,2023-11-20,13:03,0,position cap,unknown
+6,design,EURUSD,long,2023-11-28,11:41,0,outside model hours,unknown
+7,design,GBPUSD,short,2023-11-29,14:35,0,position cap,unknown
+8,design,GBPUSD,short,2023-11-29,14:43,0,position cap,unknown
+9,design,EURUSD,short,2023-12-05,13:34,0,position cap,unknown
+10,design,EURUSD,long,2023-12-06,08:20,1,matched,unknown
+12,design,EURUSD,short,2023-12-12,07:11,0,outside model hours,unknown
+13,design,GBPUSD,short,2023-12-12,10:37,0,outside model hours,unknown
+14,design,EURUSD,short,2023-12-12,12:06,0,outside model hours,unknown
+16,design,GBPUSD,short,2023-12-14,14:54,0,position cap,unknown
+18,design,EURUSD,short,2023-12-18,13:06,0,position cap,unknown
+20,design,GBPUSD,long,2023-12-20,10:43,0,outside model hours,unknown
+21,design,GBPUSD,short,2023-12-20,13:09,0,wrong half of H1 range,unknown
+22,design,EURUSD,short,2023-12-21,14:24,0,position cap,unknown
+25,design,EURUSD,short,2024-01-04,14:03,0,wrong half of H1 range,unknown
+26,design,EURUSD,short,2024-01-08,14:15,0,position cap,unknown
+27,design,EURUSD,short,2024-01-23,06:52,0,outside model hours,unknown
+28,design,GBPUSD,short,2024-01-23,07:54,0,order pending,unknown
+29,design,GBPUSD,short,2024-01-25,08:18,0,stop too wide,unknown
+30,design,GBPUSD,short,2024-01-25,08:44,0,position cap,unknown
+31,design,EURUSD,long,2024-01-29,07:59,1,matched,unknown
+32,design,GBPUSD,long,2024-01-29,09:03,1,matched,unknown
+33,design,EURUSD,short,2024-01-30,13:32,0,position cap,unknown
+34,design,GBPUSD,short,2024-01-31,13:31,0,position cap,unknown
+35,design,GBPUSD,long,2024-02-01,08:25,0,position cap,unknown
+36,design,GBPUSD,short,2024-02-02,07:48,0,risk occupied,unknown
+37,design,EURUSD,long,2024-02-12,13:31,0,position cap,unknown
+38,design,EURUSD,short,2024-02-28,13:59,0,position cap,unknown
+39,design,GBPUSD,short,2024-03-06,13:31,0,position cap,unknown
+40,design,GBPUSD,short,2024-04-29,09:38,0,outside model hours,unknown
+41,design,GBPUSD,short,2024-04-29,11:49,0,position cap,unknown
+42,design,GBPUSD,short,2024-05-01,12:32,0,position cap,unknown
+46,design,EURUSD,short,2024-05-03,11:30,0,no nearby qualifying sweep,unknown
+47,design,GBPUSD,short,2024-05-06,12:27,0,position cap,unknown
+48,design,EURUSD,short,2024-05-07,13:10,0,position cap,unknown
+49,design,GBPUSD,short,2024-05-07,13:36,0,anchor failed or missing,unknown
+50,design,EURUSD,short,2024-05-09,12:38,0,position cap,unknown
+51,design,GBPUSD,short,2024-05-13,11:10,0,outside model hours,unknown
+52,design,GBPUSD,short,2024-05-20,09:34,0,outside model hours,unknown
+54,evaluation,EURUSD,short,2024-05-21,06:58,0,less than 3R room,unknown
+55,evaluation,GBPUSD,short,2024-05-22,13:23,0,anchor failed or missing,unknown
+56,evaluation,EURUSD,short,2024-05-24,06:16,0,outside model hours,unknown
+57,evaluation,EURUSD,short,2024-05-24,07:56,0,position cap,unknown
+58,evaluation,GBPUSD,short,2024-05-24,10:58,0,outside model hours,unknown
+59,evaluation,EURUSD,short,2024-06-12,06:42,0,fill outside tolerance,unknown
+60,evaluation,EURUSD,short,2024-06-12,07:12,0,risk occupied,unknown
+61,evaluation,GBPUSD,short,2024-06-19,07:07,0,anchor failed or missing,unknown
+63,evaluation,GBPUSD,long,2024-06-20,12:58,0,position cap,unknown
+64,evaluation,GBPUSD,long,2024-10-23,07:35,0,position cap,unknown
+65,evaluation,EURUSD,short,2024-10-24,09:32,0,outside model hours,unknown
+66,evaluation,EURUSD,short,2024-10-24,10:08,0,outside model hours,unknown
+67,evaluation,EURUSD,short,2024-11-04,13:49,0,anchor failed or missing,unknown
+68,evaluation,EURUSD,long,2024-11-05,13:27,0,position cap,unknown
+70,evaluation,GBPUSD,short,2024-11-05,15:49,0,outside model hours,unknown
+71,evaluation,GBPUSD,short,2024-11-05,15:49,0,outside model hours,unknown
+72,evaluation,EURUSD,long,2025-04-03,13:33,0,position cap,unknown
+73,evaluation,GBPUSD,short,2025-04-24,13:40,0,position cap,unknown
+75,evaluation,GBPUSD,long,2025-05-22,13:31,0,wrong half of H1 range,unknown
+76,evaluation,GBPUSD,long,2025-05-27,06:31,0,wrong half of H1 range,unknown
+77,evaluation,EURUSD,short,2025-06-05,12:03,0,position cap,unknown
+79,evaluation,GBPUSD,short,2026-09-08,13:24,0,position cap,unknown
+80,evaluation,EURUSD,short,2026-09-09,13:36,0,position cap,unknown
+81,evaluation,GBPUSD,short,2026-09-11,13:41,0,position cap,unknown
+82,evaluation,GBPUSD,short,2026-09-15,12:36,0,position cap,unknown
+83,evaluation,EURUSD,short,2026-09-16,07:15,0,less than 3R room,unknown
+84,evaluation,EURUSD,long,2026-09-16,11:57,0,position cap,unknown
+85,evaluation,EURUSD,long,2026-09-16,12:22,0,position cap,unknown
+86,evaluation,EURUSD,short,2026-09-17,13:03,0,position cap,unknown
+87,evaluation,GBPUSD,short,2026-09-17,12:59,0,position cap,unknown
+88,evaluation,EURUSD,long,2026-09-18,13:20,0,position cap,unknown
+89,evaluation,GBPUSD,short,2026-09-21,13:05,0,position cap,unknown
+91,evaluation,GBPUSD,long,2026-09-24,13:27,0,position cap,unknown
+92,evaluation,EURUSD,short,2026-09-25,12:27,0,position cap,unknown
+94,evaluation,GBPUSD,long,2026-09-29,13:36,0,position cap,unknown
+95,evaluation,GBPUSD,short,2026-09-30,07:23,1,matched,unknown
+96,evaluation,EURUSD,long,2026-11-11,07:40,1,matched,unknown
+97,evaluation,EURUSD,long,2026-11-11,09:41,0,outside model hours,unknown
+98,evaluation,GBPUSD,short,2026-11-12,07:36,0,anchor failed or missing,unknown
+100,evaluation,EURUSD,long,2026-11-13,13:59,0,position cap,unknown
+101,evaluation,GBPUSD,short,2026-11-16,13:32,0,position cap,unknown
+102,evaluation,EURUSD,long,2026-11-17,07:19,0,outside model hours,unknown
+103,evaluation,GBPUSD,short,2026-11-17,14:05,0,position cap,unknown

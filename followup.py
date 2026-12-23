@@ -42,7 +42,7 @@ def patterns(q,peer,d,cfg):
             choices=[k for k in range(i-lag,i+lag+1) if k in other]
             if not choices:
                 continue
-            k=min(choices,key=lambda k:(abs(k-i),k))
+            k=min(choices,key=lambda k:(other[k],k))  # first confirmed, never wait for a better fit
             start=max(j,other[k])+1
             for t in range(start,limit):
                 if not lo2[t]<lo2[k]:

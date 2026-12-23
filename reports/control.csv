@@ -1,0 +1,5 @@
+model,actual,other_day_average,p025,p975
+base,3,4.1932,1.0,8.0
+second_run,11,7.7362,3.0,13.0
+held_pair,2,2.9942,0.0,6.0
+london_3_5,2,3.178,0.0,7.0

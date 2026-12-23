@@ -1,0 +1,106 @@
+id,observed_minutes,covered,same_day,matched,delta_minutes,same_direction_sweeps
+1,61,1,1,0,,second_run 08:05 filled | second_run 10:18 risk
+2,61,1,0,0,,second_run 07:51 occupied
+3,61,1,0,0,,
+4,61,1,0,0,,second_run 08:13 risk
+5,61,1,0,0,,second_run 08:13 risk
+6,61,1,1,0,,second_run 07:14 filled | second_run 07:27 occupied | second_run 07:57 risk
+7,61,1,0,0,,
+8,61,1,0,0,,
+9,61,1,0,0,,
+10,61,1,0,0,,
+11,61,1,1,0,,second_run 09:31 filled
+12,61,1,0,0,,second_run 08:34 occupied
+13,61,1,1,0,,second_run 07:09 filled
+14,61,1,0,0,,second_run 08:34 occupied
+15,61,1,0,0,,second_run 07:00 risk
+16,61,1,0,0,,second_run 07:00 risk
+17,61,1,0,0,,
+18,61,1,0,0,,
+19,61,1,1,0,,second_run 08:23 filled | second_run 09:16 risk
+20,61,1,1,0,,second_run 09:10 risk | second_run 09:19 filled
+21,61,1,1,0,,second_run 08:10 risk | second_run 09:58 filled
+22,61,1,1,0,,second_run 07:32 risk | second_run 08:30 filled | second_run 09:56 occupied | second_run 10:18 risk
+23,61,1,1,0,,second_run 07:32 risk | second_run 08:30 filled | second_run 09:56 occupied | second_run 10:18 risk
+24,61,1,1,0,,second_run 09:51 filled
+25,61,1,1,0,,second_run 08:09 risk | second_run 09:18 filled | second_run 09:30 filled | second_run 10:01 daily_cap
+26,61,1,0,0,,
+27,61,1,0,0,,
+28,61,1,1,0,,second_run 07:04 filled | second_run 08:08 risk
+29,61,1,0,0,,second_run 09:20 risk
+30,61,1,0,0,,second_run 09:20 risk
+31,61,1,1,0,,second_run 09:16 filled | second_run 09:23 daily_cap | second_run 09:37 risk
+32,61,1,1,0,,second_run 08:16 filled | second_run 08:42 risk | second_run 09:00 daily_cap | second_run 09:17 risk
+33,61,1,0,0,,
+34,61,1,0,0,,second_run 08:01 risk
+35,61,1,0,0,,second_run 07:48 risk | second_run 09:23 risk
+36,61,1,1,0,,second_run 07:46 occupied | second_run 09:44 filled | second_run 10:02 risk
+37,61,1,1,0,,second_run 07:18 risk | second_run 09:00 risk | second_run 09:19 filled
+38,61,1,0,0,,
+39,61,1,0,0,,
+40,61,1,0,0,,second_run 07:37 risk | second_run 08:27 risk
+41,61,1,0,0,,second_run 07:37 risk | second_run 08:27 risk
+42,61,1,1,0,,second_run 08:01 filled | second_run 08:56 filled | second_run 09:05 occupied
+43,61,1,1,0,,second_run 07:14 filled
+44,61,1,1,0,,second_run 07:14 filled
+45,61,1,0,0,,second_run 07:54 daily_cap | second_run 08:23 daily_cap | second_run 08:30 risk | second_run 09:05 risk
+46,61,1,0,0,,second_run 08:23 risk | second_run 09:21 risk
+47,61,1,1,0,,second_run 06:23 filled | second_run 07:32 occupied | second_run 09:17 occupied
+48,61,1,0,0,,
+49,61,1,0,0,,
+50,61,1,0,0,,
+51,61,1,1,0,,second_run 06:00 filled | second_run 06:25 filled
+52,61,1,1,0,,second_run 06:00 filled | second_run 08:25 filled | second_run 08:30 daily_cap | second_run 08:47 risk | second_run 08:55 risk
+53,61,1,0,0,,second_run 06:03 risk | second_run 06:06 risk
+54,61,1,0,0,,second_run 07:42 risk
+55,61,1,0,0,,
+56,61,1,0,0,,second_run 06:29 risk | second_run 06:38 risk
+57,61,1,0,0,,second_run 06:29 risk | second_run 06:38 risk
+58,61,1,1,0,,second_run 08:54 filled
+59,61,1,0,0,,second_run 06:13 risk | second_run 06:33 risk | second_run 06:40 risk | second_run 08:29 risk | second_run 08:38 occupied
+60,61,1,0,0,,second_run 06:13 risk | second_run 06:33 risk | second_run 06:40 risk | second_run 08:29 risk | second_run 08:38 occupied
+61,61,1,1,1,20,second_run 08:15 filled | second_run 08:22 filled | second_run 08:27 risk | second_run 08:59 daily_cap
+62,61,1,1,1,-18,second_run 06:06 filled | second_run 06:32 filled | second_run 07:47 occupied | second_run 08:28 daily_cap | second_run 08:58 daily_cap
+63,61,1,1,0,,second_run 06:06 filled | second_run 06:32 filled | second_run 07:47 occupied | second_run 08:28 daily_cap | second_run 08:58 daily_cap
+64,61,1,0,0,,
+65,61,1,0,0,,second_run 07:46 risk | second_run 08:01 risk
+66,61,1,0,0,,second_run 07:46 risk | second_run 08:01 risk
+67,61,1,1,0,,second_run 09:14 filled
+68,61,1,0,0,,second_run 09:55 risk
+69,61,1,0,0,,second_run 07:38 risk | second_run 10:13 occupied
+70,61,1,1,0,,second_run 07:37 filled | second_run 10:06 filled
+71,61,1,1,0,,second_run 07:37 filled | second_run 10:06 filled
+72,61,1,0,0,,
+73,61,1,1,0,,second_run 06:25 occupied | second_run 07:29 filled
+74,61,1,1,0,,second_run 06:25 filled
+75,61,1,0,0,,second_run 06:10 risk | second_run 07:10 risk
+76,61,1,0,0,,
+77,61,1,0,0,,second_run 09:08 risk
+78,61,1,1,0,,second_run 06:02 risk | second_run 06:27 filled
+79,61,1,0,0,,
+80,61,1,0,0,,second_run 06:02 risk | second_run 07:46 risk
+81,61,1,0,0,,
+82,61,1,0,0,,second_run 07:55 risk
+83,61,1,0,0,,
+84,61,1,0,0,,
+85,61,1,0,0,,
+86,61,1,0,0,,
+87,61,1,0,0,,second_run 09:10 occupied
+88,61,1,0,0,,second_run 06:05 occupied
+89,61,1,0,0,,second_run 08:32 occupied | second_run 08:46 risk
+90,61,1,0,0,,second_run 08:53 risk | second_run 09:15 risk
+91,61,1,0,0,,second_run 08:53 risk | second_run 09:15 risk
+92,61,1,1,0,,second_run 06:01 risk | second_run 06:24 filled | second_run 06:55 filled | second_run 08:56 daily_cap | second_run 09:11 risk | second_run 09:18 occupied
+93,61,1,0,0,,second_run 06:57 occupied
+94,61,1,0,0,,
+95,61,1,1,0,,second_run 06:22 risk | second_run 08:56 filled | second_run 09:04 risk
+96,61,1,0,0,,
+97,61,1,0,0,,
+98,61,1,1,0,,second_run 08:04 risk | second_run 08:34 risk | second_run 09:04 filled
+99,61,1,0,0,,second_run 08:34 occupied
+100,61,1,1,0,,second_run 07:56 filled | second_run 09:44 occupied
+101,61,1,1,0,,second_run 07:15 filled | second_run 09:01 risk
+102,61,1,1,0,,second_run 07:00 filled | second_run 07:10 risk | second_run 09:23 risk
+103,61,1,0,0,,second_run 08:45 risk
+104,61,1,1,0,,second_run 07:02 filled | second_run 08:52 filled | second_run 09:16 occupied
+105,61,1,1,0,,second_run 07:45 filled | second_run 07:51 filled | second_run 08:05 risk | second_run 09:00 risk

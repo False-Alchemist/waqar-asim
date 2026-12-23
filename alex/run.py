@@ -14,9 +14,9 @@ def session(times):
     return active
 
 
-def replay(tape, raw, pair, variant):
+def replay(tape, raw, pair, variant, splits=SPLITS):
     records, audits = [], []
-    for split,start,end in SPLITS:
+    for split,start,end in splits:
         start,end = pd.Timestamp(start),pd.Timestamp(end)
         # Attribute a set-up by the shift. Never carry a pending order across a split.
         x = raw[(raw.shift_at>=start)&(raw.shift_at<end)].copy().reset_index(drop=True)

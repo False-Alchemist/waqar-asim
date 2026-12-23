@@ -76,3 +76,27 @@ class Alex(unittest.TestCase):
         f = pd.DataFrame(dict(exited=[1,2],pair=['a','a'],net_r=[-1,-2],outcome=['stop']*2,
                               spread_only_r=[-1,-1],stress_r=[-1,-3],ambiguous=[False,False]))
         self.assertEqual(summary(f)['drawdown_r'],3)
+
+    def test_summer_session_corrected_in_followup(self):
+        from alex.follow import ny_clock, utc
+        ix = pd.to_datetime(['2025-07-06 21:00','2025-07-07 20:59','2025-07-07 21:00'])
+        adjusted = ny_clock(make_q(ix,[110,111,112]))
+        self.assertEqual(candles(adjusted,1440).c.tolist(),[111,112])
+        self.assertEqual(utc(pd.Series(adjusted.index)).tolist(),ix.tolist())
+
+    def test_all_recorded_fills(self):
+        from alex.data import OUT
+        if not (OUT/'follow_fills.csv').exists():
+            self.skipTest("follow-up not yet built")
+        a = pd.concat(pd.read_csv(OUT/f) for f in ['fills.csv','follow_fills.csv'])
+        prior = a.groupby(['variant','pair']).exited.shift()
+        self.assertTrue((prior.isna()|(prior<a.entered)).all())
+        self.assertTrue(((a.entered>a.shift_at)&(a.entered<=a.exited)).all())
+        cost = (1.1+0.5*a.nights)/a.risk_pips
+        np.testing.assert_allclose(a.net_r,a.spread_only_r-cost,atol=1.1e-6)
+        np.testing.assert_allclose(a.stress_r,a.spread_only_r-2*cost,atol=1.1e-6)
+        s = pd.concat([pd.read_csv(OUT/'performance.csv').query("pair=='all'"),pd.read_csv(OUT/'follow.csv')])
+        for r in s.itertuples():
+            f = a[(a.variant==r.variant)&((a.split==r.split)|(r.split=='all'))]
+            self.assertEqual(len(f),r.trades)
+            self.assertAlmostEqual(f.net_r.sum(),r.net_r,delta=.0001)

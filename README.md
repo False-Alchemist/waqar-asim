@@ -1,4 +1,15 @@
-# Waqar Asim trading study
+# Popular FX Traders
+
+Mechanical tests of discretionary forex lessons. Each study separates what the trader showed, the rules used to simulate it, and the results after costs.
+
+| Trader | Study | Latest result |
+|---|---|---|
+| [FXAlexG · Alex Gonzalez](alex/README.md) | [Set and Forget](alex/PROTOCOL.md) across four pairs | 257 final-period trades, −50.17R. All seven comparisons also lost money. |
+| [Waqar Asim](docs/replication.md) | [105 proof calls](reports/phase3/case_audit.csv) and a six-rule intraday model | 9 of 52 later calls inside the timing window, −22.96R after the proof. |
+
+For the Alex research, use `make alex-report` or [test your own minute data](alex/README.md#run-it). Historical simulations are not evidence of any trader’s account results.
+
+## Waqar Asim trading study
 
 **v1.2 · Frozen six-rule model.** [Read the results and exact rules](docs/replication.md). Nine of 52 later calls matched the timing window and zero matched within five minutes. From November 18 through December 23, 2026 the system simulated 101 entries and lost 22.96R after costs including the final mark. The model entered too frequently. The evaluation is retrospective because prior work inspected every row.
 

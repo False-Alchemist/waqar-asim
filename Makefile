@@ -34,3 +34,9 @@ alex-local:
 	$(PYTHON) -m alex.generate
 	$(PYTHON) -m alex.run
 	$(PYTHON) -m unittest discover -s tests -p "test_alex*.py"
+
+.PHONY: alex-report
+alex-report: alex
+	$(PYTHON) -m alex.follow
+	$(PYTHON) -m alex.publish
+	$(PYTHON) -m unittest discover -s tests -p "test_alex*.py"

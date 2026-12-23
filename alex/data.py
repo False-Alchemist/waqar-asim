@@ -47,13 +47,28 @@ def acquire():
 def prepare(pair):
     paths = [verify(k,h) for k,h in files().items() if k.startswith(pair+"/")]
     a = pd.concat([d for p in paths if not (d := pd.read_csv(p)).empty],ignore_index=True)
+    q, n, repeats, invalid = clean(a,pair,START,END)
+    q.to_pickle(ROOT / (pair+".pkl"))
+    breaks = gap_indices(q.index)
+    gaps = [dict(pair=pair,last=q.index[j-1],resumed=q.index[j]) for j in breaks]
+    return dict(pair=pair,files=len(paths),raw=n,duplicates=repeats,invalid=invalid,
+                used=len(q),start=q.index.min(),end=q.index.max(),breaks=len(breaks)), gaps
+
+
+def clean(a,pair,start=None,end=None):
     n = len(a)
     a.drop_duplicates(inplace=True)
     repeats = n - len(a)
     a.index = pd.to_datetime(a.pop("DateTime"), format="%m/%d/%Y %H:%M:%S.%f")
     if not a.index.is_unique or not (a.index == a.index.floor("min")).all():
         raise ValueError("conflicting or unaligned bars")
-    a = a.loc[(a.index >= START)&(a.index < END),COLUMNS].sort_index()
+    if start is not None:
+        a = a.loc[a.index >= start]
+    if end is not None:
+        a = a.loc[a.index < end]
+    a = a[COLUMNS].sort_index()
+    if not len(a):
+        raise ValueError("No data in range")
     t = a.to_numpy() * (1000 if pair.endswith("JPY") else 100000)
     if np.nanmax(abs(t-np.rint(t))) > 1e-5:
         raise ValueError("price precision")
@@ -62,11 +77,9 @@ def prepare(pair):
     for i in (0,4):
         good &= (t[:,i+1]==t[:,i:i+4].max(1)) & (t[:,i+2]==t[:,i:i+4].min(1))
     q = pd.DataFrame(t[good].astype('int32'),index=a.index[good],columns=COLUMNS)
-    q.to_pickle(ROOT / (pair+".pkl"))
-    breaks = gap_indices(q.index)
-    gaps = [dict(pair=pair,last=q.index[j-1],resumed=q.index[j]) for j in breaks]
-    return dict(pair=pair,files=len(paths),raw=n,duplicates=repeats,invalid=int((~good).sum()),
-                used=len(q),start=q.index.min(),end=q.index.max(),breaks=len(breaks)), gaps
+    if q.empty:
+        raise ValueError("No valid quotes")
+    return q,n,repeats,int((~good).sum())
 
 
 def gap_indices(idx):

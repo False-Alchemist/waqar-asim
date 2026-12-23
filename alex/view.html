@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Popular FX Traders | FXAlexG</title>
+<style>
+*{box-sizing:border-box}body{--ink:#172d38;--muted:#52636b;--teal:#05685e;--red:#ad3828;margin:0;background:#f5f4ed;color:var(--ink);font:16px/1.52 system-ui,sans-serif}header{background:var(--ink);color:white;padding:22px max(5%,(100% - 1110px)/2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}main{width:min(1110px,90%);margin:auto;padding:38px 0}h1,h2{font:normal 54px/1.08 Georgia;margin:12px 0 16px;letter-spacing:-.03em}h2{font-size:33px}p{max-width:80ch}small,.sub,figcaption{color:var(--muted);font-size:14px}.k,header{font-size:12px;font-weight:720;letter-spacing:.15em;text-transform:uppercase}.k,a{color:var(--teal)}header a{color:#adede1;text-decoration:none}section{border-top:1px solid #bac7c9;padding:25px 0 32px}.bar,.stats{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.stats{justify-content:space-between;margin:24px 0}.stats div{min-width:132px}.num{font:normal 31px/1.3 Georgia;display:block;font-variant-numeric:lining-nums tabular-nums}select,button{font:inherit;color:var(--ink);background:white;border:1px solid #adbec2;padding:8px 10px;border-radius:5px}button{cursor:pointer}button:disabled{opacity:.4}.down{color:var(--red)}.up{color:var(--teal)}.paper{background:white;border:1px solid #d2dadb;padding:18px;border-radius:8px}.scroll{overflow:auto}table{font-size:14px;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:9px 12px;border-bottom:1px solid #dee4e4;text-align:right}th{font-weight:600;color:var(--muted)}td:first-child,th:first-child{text-align:left}figure{margin:15px 0}img[hidden]{display:none}img{width:100%;display:block;border:1px solid #c8d0ce;margin-bottom:8px}.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:30px;align-items:center}svg{width:100%;display:block}.accent{margin:18px 0 32px;border-left:4px solid var(--red);padding-left:15px}nav{display:flex;gap:20px}select{max-width:100%}li{padding:4px 0}#pic{max-height:580px;object-fit:contain;background:white}#plot{min-width:550px}summary{font-weight:600;cursor:pointer}@media(max-width:800px){.grid{display:block}h1{font-size:41px}.stats{justify-content:start;gap:18px}.stats div{min-width:42%}main{width:92%}.paper{padding:10px}}
+</style>
+<header>Popular FX Traders &nbsp; / &nbsp; 02<nav><a href="#result">Results</a><a href="#example">Film room</a><a href="#ledger">Trades</a></nav></header>
+<main>
+<div class="k">FXAlexG &nbsp;·&nbsp; Forex &nbsp;·&nbsp; Research v1</div>
+<h1>Testing Set and Forget</h1>
+<p>Alex Gonzalez looks for a retracement into a well-tested zone, then waits for a change in direction. We encoded that sequence and replayed it on four currency pairs using one-minute bid and ask prices.</p>
+<div class="accent"><b>The primary system failed its test.</b> It lost 50.17R on 257 trades in 2025–26. It was already down 30.60R before commissions, extra slippage and financing. Every comparison also lost money in this period.</div>
+<section id="result"><div class="k">01 &nbsp; / &nbsp; Simulated results</div>
+<h2>Where the risk went</h2>
+<div class="bar"><select aria-label="Strategy" id="variant"></select><select aria-label="Period" id="period"><option value="test">Test · 2025–Dec 18, 2026</option><option value="validation">Validation · 2024</option><option value="development">Development · 2020–23</option><option value="all">Full sample · 2020–26</option></select></div>
+<div class="stats" id="metrics"></div>
+<div class="paper"><b>Cumulative net R</b><div class="scroll"><svg id="plot" viewBox="0 0 930 240" role="img" aria-label="Cumulative return in risk units, ordered by exit"></svg></div><div class="sub" id="range"></div></div>
+<p class="sub">One R is initial entry-to-stop risk before costs. Risk units add across positions. Up to four trades can overlap. The chart shows closed results and boundary marks, with no compounding.</p>
+<div class="scroll"><table><thead><tr><th>System</th><th>Trades</th><th>Win rate</th><th>Net R</th><th>R / trade</th><th>Profit factor</th><th>Stress R</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p class="sub">The final two rows are exploratory. The test period was already visible when they were designed. Stress doubles non-spread costs. The 2026 sample has a long gap from May 1 to August 9. The cutoff is December 18.</p>
+<details><summary>Read the trading rules and limitations</summary><ol>
+<li>Agree on direction on at least two of weekly, daily and H4 using confirmed close breaks.</li>
+<li>Mark daily or weekly areas with three prior closing turns within 30 pips in the last 90 bars. Require the center inside the active leg and a visit from the correct side.</li>
+<li>Within eight hours, require a 15-minute close through an opposing swing. Wait up to six more hours for a pullback and engulfing candle preserving the prior extreme.</li>
+<li>Use the next executable open in London or New York. Allow one position per pair. Put the stop two pips past the pullback and seek twice that risk. Mark after ten days, at a data break or at a split boundary.</li>
+<li>Use bid and ask plus 0.7 pip commission per round trip, 0.2 pip slippage per side and 0.5 pip per UTC midnight. Apply adverse gaps and stop-first ambiguous fills.</li></ol>
+<p>The parameters approximate judgment. This study has no verified trader ledger, personal skip history or forward track record. The 2026 lesson and previously observed quote history make every slice retrospective. The GitHub protocol specifies the full rules.</p></details>
+</section>
+<section id="example"><div class="k">02 &nbsp; / &nbsp; Source comparison</div><h2>One short the model recognized</h2>
+<div class="grid"><figure><img id="case" alt="Alex’s USDCHF 30-minute chart"><figcaption><a href="https://youtu.be/HYCdwPCLc8U?t=792">USDCHF · June 15, 2023 · 13m 12s</a> · Chart markers in a retrospective lesson</figcaption></figure>
+<div><p>Alex marked a short at <b>0.90111</b> with a stop at <b>0.90352</b>. The 30-minute model entered at <b>0.90065</b> at 11:00 UTC. Its stop was <b>0.90343</b>. The modeled target paid <b>+1.96R</b> net.</p>
+<p class="sub">The side and date agree. Entry differs by 4.6 pips and stop by 0.9 pip. Alex called all three trends bearish. The model called weekly bullish. The feeds, target and entry clock differ or remain unverified. This example was selected for illustration.</p></div></div>
+<h2>Watch the setup develop</h2>
+<div class="bar"><select id="scene" aria-label="Video frame"></select><button id="back" aria-label="Previous frame">←</button><button id="next" aria-label="Next frame">→</button></div>
+<figure><img id="pic" alt="Selected chart lesson"><figcaption><a id="watch" target="_blank" rel="noopener"></a></figcaption></figure></section>
+<section id="ledger"><div class="k">03 &nbsp; / &nbsp; Trade explorer</div><h2>Inspect each fill</h2>
+<div class="bar"><select id="pair" aria-label="Pair"><option value="">All four pairs</option><option>GBPJPY</option><option>GBPUSD</option><option>EURUSD</option><option>USDCHF</option></select><span class="sub" id="scope"></span><a href="#result">Change system or dates ↑</a></div>
+<div class="scroll"><table><thead><tr><th>Entry UTC</th><th>Pair</th><th>Side</th><th>Entry</th><th>Stop</th><th>Target</th><th>Exit UTC</th><th>Reason</th><th>Net R</th></tr></thead><tbody id="fills"></tbody></table></div>
+<div class="bar" style="margin-top:14px"><button id="prev">Previous</button><span id="page"></span><button id="more">Next</button></div></section>
+<p class="sub">Personal research copy · FXCM quote inputs · Source videos by fxalexg · Simulations are estimates. Keep this edition private.</p>
+</main>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id),names={M15:'M15 · primary',M30:'M30 · slower entry',unanimous:'All three agree',EMA50:'H4 EMA filter',daily_target:'Daily structure exit',no_zone:'Without zone filter',NY_M15:'NY close · exploratory',H4_rejection:'H4 rejection · exploratory'};
+let chosen=[],page=0;
+const fmt=(n,d=2)=>n==null?'—':n.toFixed(d),tone=n=>n<0?'down':'up',price=(x,n)=>fmt(n,x.pair.endsWith('JPY')?3:5);
+function ledger(){
+ const rows=chosen.filter(x=>!el('pair').value||x.pair===el('pair').value).reverse(),pages=Math.max(1,Math.ceil(rows.length/15));
+ el('scope').textContent=names[el('variant').value]+' · '+el('period').selectedOptions[0].text+' · '+rows.length+' trades';
+ el('fills').innerHTML=rows.slice(page*15,page*15+15).map(x=>'<tr>'+[x.entered.slice(0,16),x.pair,x.direction==1?'Long':'Short',price(x,x.entry),price(x,x.stop),price(x,x.target),x.exited.slice(0,16),x.outcome].map(s=>'<td>'+s+'</td>').join('')+'<td class="'+tone(x.net_r)+'">'+fmt(x.net_r)+'</td></tr>').join('');
+ el('page').textContent=(page+1)+' / '+pages;el('prev').disabled=page===0;el('more').disabled=page+1>=pages;
+}
+function draw(){
+ const v=el('variant').value,p=el('period').value,table=data.stats.filter(x=>x.split===p),s=table.find(x=>x.variant===v);
+ chosen=data.trades.filter(x=>x.variant===v&&(p==='all'||x.split===p));page=0;ledger();
+ el('metrics').innerHTML=[['Fills',s.trades],['Win rate',fmt(s.win_pct,1)+'%'],['Net R',fmt(s.net_r)],['R per trade',fmt(s.mean_r,3)],['Max drawdown',fmt(s.drawdown_r)+'R']].map(([k,n])=>'<div><small>'+k+'</small><b class="num">'+n+'</b></div>').join('');
+ let a=[0];for(const x of chosen)a.push(a[a.length-1]+x.net_r);
+ let hi=Math.ceil(Math.max(...a))+1,lo=Math.floor(Math.min(...a))-1,y=n=>16+184*(hi-n)/(hi-lo),pos=i=>55+858*i/(a.length-1);
+ let svg='';for(let j=0;j<=4;j++){const n=lo+(hi-lo)*j/4;svg+='<path d="M55 '+y(n)+' H913" stroke="#e5ebec"/><text x="48" y="'+(y(n)+4)+'" text-anchor="end">'+fmt(n,1)+'</text>'}
+ svg+='<path d="M55 '+y(0)+' H913" stroke="#73878d" stroke-dasharray="4 3"/><polyline fill="none" stroke="'+(s.net_r<0?'#ad3828':'#05685e')+'" stroke-width="2" points="'+a.map((n,i)=>pos(i)+','+y(n)).join(' ')+'"/>';
+ for(let i=0;i<=4;i++){let j=Math.round(chosen.length*i/4);svg+='<text x="'+pos(j)+'" y="225" text-anchor="middle">'+j+'</text>'}
+ el('plot').innerHTML='<g font-size="12" fill="#52636b">'+svg+'</g>';
+ el('range').textContent='Trade number in exit order · Mean R per trade, 95% month bootstrap interval ['+fmt(s.low,3)+', '+fmt(s.high,3)+'] · '+s.marked+' gap or boundary marks';
+ el('compare').innerHTML=table.map(t=>'<tr style="'+(t.variant===v?'background:#e1ebe5;font-weight:bold':'')+'"><td>'+names[t.variant]+'</td><td>'+t.trades+'</td><td>'+fmt(t.win_pct,1)+'%</td><td class="'+tone(t.net_r)+'">'+fmt(t.net_r)+'</td><td>'+fmt(t.mean_r,3)+'</td><td>'+fmt(t.pf)+'</td><td>'+fmt(t.stress_r)+'</td></tr>').join('');
+}
+const time=f=>Math.floor(f.second/60)+'m '+String(f.second%60).padStart(2,'0')+'s';
+function show(i){const f=data.frames[i];el('scene').selectedIndex=i;el('pic').hidden=!f.image;el('pic').src=f.image?'data:image/jpeg;base64,'+f.image:'';el('watch').href=f.url;el('watch').textContent='Open video at '+time(f)+' · '+f.label;el('back').disabled=i===0;el('next').disabled=i+1===data.frames.length}
+for(const k in names)el('variant').add(new Option(names[k],k));
+for(const f of data.frames)el('scene').add(new Option(time(f)+' · '+f.label));
+el('variant').onchange=el('period').onchange=draw;el('pair').onchange=()=>{page=0;ledger()};
+el('prev').onclick=()=>{page--;ledger()};el('more').onclick=()=>{page++;ledger()};
+el('scene').onchange=()=>show(el('scene').selectedIndex);el('back').onclick=()=>show(el('scene').selectedIndex-1);el('next').onclick=()=>show(el('scene').selectedIndex+1);
+const shot=data.frames.find(x=>x.second==='792');el('case').hidden=!shot.image;if(shot.image)el('case').src='data:image/jpeg;base64,'+shot.image;
+draw();show(8);
+</script></html>

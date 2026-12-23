@@ -20,7 +20,13 @@ Page 8 allows publication up to 30 minutes after entry and early exceptions. Som
 
 ## YouTube
 
-[Video metadata](../data/youtube.csv) and [time-coded observations](../data/lessons.csv) come from vidIQ captions for six videos. Two also have vidIQ scene descriptions. Timestamps are approximate clip offsets. A visual review here means a tool-assisted scene description. The tool returned written analysis and separately supplied covers. It did not return the underlying YouTube frames. Each scene links back to the original video at the relevant offset in the local viewer.
+[Video metadata](../data/youtube.csv) and [time-coded observations](../data/lessons.csv) come from vidIQ captions for six videos. Two also have vidIQ scene descriptions. The original caption and scene notes remain separate from the [47 actual frames](../data/observations.csv) examined in the selection review. The local viewer links each image directly to its YouTube second.
+
+The public web player was unavailable in this environment. Using the included vidIQ media editor, I extracted ten bounded video excerpts, totaling 862 seconds across five videos, plus a direct frame at 16:41 of the trap lesson. I sampled the footage using contact sheets, inspected selected frames against the commentary and compared two dated episodes with the original record. This was a targeted review. No claim of viewing every minute is intended. The sixth video remains caption-only.
+
+The [excerpt inventory](../data/excerpts.csv) records source ID, start inclusive, end exclusive, SHA-256 of each local excerpt and seconds sampled from the original video. The direct frame is separately labelled. The times are requested offsets, subject to encoding and frame rounding. The clips were used for inspection. They are excluded from the published repository and the study bundle. The JPEG hashes identify the reviewed files. A later re-encode or revised upload can differ.
+
+To repeat this method where the feature is available, use the YouTube watch URL with vidIQ's trim_media operation at the listed boundaries, or extract_thumbnail at the single requested second. Check the credit quote first. Availability and quotas depend on the account. Local FFmpeg extraction from authorized files requires no vidIQ credits. No purchase was needed for these samples.
 
 | Lesson | Most useful moments |
 |---|---|
@@ -50,4 +56,6 @@ python frames.py /path/to/clips
 make study PDF="/path/to/waqar asim proof.pdf"
 ```
 
-For locally available YouTube files put `VIDEO_ID.mp4` in `private/youtube/`. The study build samples every annotated second. Source filenames must identify the same edit. Confirm visual alignment before using those samples. Optional cover JPEGs go in `private/covers/VIDEO_ID.jpg`. Crops and frame images are cached locally. Source bytes, covers, commentary screenshots and the original PDF are excluded from Git.
+For the exact excerpt files, place each as `private/screens/sourceN.mp4`, where N is the clip number. Run `python screens.py`. It checks the clip hashes before extracting frames. Alternatively place authorized full movies at `private/youtube/VIDEO_ID.mp4` and run `python screens.py --full`. The separately captured frame can be supplied as `private/screens/47r8zX2Tk2I_1001.jpg`. The full-file option also samples that time automatically when the JPEG is absent. Place optional covers in `private/covers/VIDEO_ID.jpg`.
+
+Then run `make study` with the prepared chart windows and quote archive. Use the PDF option above to include all 315 document crops. The build can use the stills without the movies. It warns on any difference from the reviewed image hashes. Inspect any replacement visually. Local full movies also enable additional samples for the earlier caption notes. Source material stays outside Git.

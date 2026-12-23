@@ -1,5 +1,25 @@
 # Waqar Asim trading study
 
+**Current work · explaining selection before another backtest.** [Read the decision study](docs/selection.md). The private edition now includes 47 timestamped YouTube screenshots from ten excerpts across five videos. The [frame index](data/observations.csv) and [all 105 case notes](data/rationales.csv) separate what is visible, what the trader explains and what remains unknown. Two video episodes link to rows 22–24. These examples show why the first order, an add and the public post need separate clocks.
+
+[33 alternative decisions and constraints](data/alternatives.csv) include a documented wait, a rejected order type and a withheld signal. The [84 earlier examples](reports/earlier.csv) without a nearby ledger entry have unknown decisions. They are prompts for blind chart review. The study has no reliable population of personal skips.
+
+### Build the selection study without running a backtest
+
+Use Python 3.12 with the dependencies in `requirements.txt`. On a fresh checkout, prepare the pinned personal-use quotes and chart windows first. A local copy of the original document and media is optional.
+
+```bash
+python -m pip install -r requirements.txt
+python fetch.py
+python windows.py
+make study
+make test
+```
+
+For a local archive with the existing windows and quotes, begin with `make study`. See [media import](docs/sources.md) for the private PDF and YouTube screenshots. Open `private/study.html` in a browser. The built copy supports frame zoom, chart review, note export and offline reading.
+
+### Prior performance research · unchanged in this release
+
 **Research result · reject the current mechanical models for live use.** All nine experiments lost money after modeled costs. None of the four timing comparisons separated the simulated entries from a simple date randomization. That finding applies to the rules here. The trader’s discretionary performance remains unverified.
 
 The study asks two separate questions. Can a mechanical rule select the same situations? Would taking **all** such entries have earned a positive return?
@@ -17,7 +37,7 @@ R is initial price risk. A stopped trade can lose more than 1R after costs and g
 
 On 9 September 2026 the PDF describes watching EURUSD at 13:42 UTC, entering short at 14:21, protecting at 15:05 and taking half at 15:10. It reports the second target the next day. The second-sweep rule identified a setup at 14:04, entered at 14:11 and stopped at 14:14 for −1.26R net. It therefore **counts as a timing match despite being out before the reported entry**. A subsequent candidate was blocked by the daily cap. Compare [row 80](data/claims.csv), [the decision timeline](data/decisions.csv), [the event comparison](reports/alignment_second_run.csv) and [the fills](reports/trades_second_run.csv).
 
-## Reproduce
+## Reproduce the earlier backtests
 
 Use Python 3.12 on Linux with system time zone data. Run in this directory.
 
@@ -30,7 +50,7 @@ make reproduce
 make study
 ```
 
-The tests use committed research outputs and synthetic examples. Reproduction downloads 280 pinned weekly files from FXCM for personal research, verifies every SHA-256, replays both pairs, runs timing controls and tests, and saves local chart windows. The full run can take several minutes. Changed or missing files stop the run. To compare outputs use `git diff -- reports`. Keep a separate branch for a new data inventory or rule change.
+The tests use committed research outputs and synthetic examples. Two additional checks run when local research files exist. Reproduction downloads 280 pinned weekly files from FXCM for personal research, verifies every SHA-256, replays both pairs, runs timing controls and tests, and saves local chart windows. The full run can take several minutes. Changed or missing files stop the run. To compare outputs use `git diff -- reports`. Keep a separate branch for a new data inventory or rule change.
 
 `make study` builds `private/study.html` and `private/study.sqlite`. To include the edition used here, run `make study PDF="/path/to/waqar asim proof.pdf"`. Local media is optional. [Source inventory and image instructions](docs/sources.md) explain the coverage and missing links. The HTML template in this repository needs the build step.
 

@@ -23,16 +23,19 @@ th{color:#587088;font-size:12px;letter-spacing:.35px}.moment{display:grid;grid-t
 .frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(234px,1fr));gap:14px}.frames img{width:100%;height:345px;background:#101926}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cards b{display:block;font-size:25px}.cards>div{border-top:3px solid #087a70;padding:9px 0}
 @media(max-width:790px){main{width:94%}.grid{grid-template-columns:1fr;gap:10px}#list{display:flex;max-height:103px;overflow:auto}#list button{min-width:161px}aside select{width:48%}article,.box{padding:13px}.moment{grid-template-columns:106px 1fr}.cards b{font-size:19px}.cols{gap:6px}nav{gap:12px;justify-content:space-between}nav button{font-size:12px}.frames{grid-template-columns:1fr 1fr}.frames img{height:246px}.frames article{padding:8px;font-size:13px}}
+.switch{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.lead{margin-top:18px;font-size:17px}.reading{padding:11px 14px;background:#e9f5f2;border-left:3px solid #188570}.stills,.duel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.stills img{max-height:385px;aspect-ratio:16 / 9;margin:12px 0;background:#f6f8fa}.stills .row b{text-transform:capitalize}
+details{padding:13px 0}summary{cursor:pointer;font-weight:650;color:#08655f}details[open]>summary{margin-bottom:12px}
+@media(max-width:790px){.stills{grid-template-columns:1fr}.duel{gap:6px}.duel article{padding:8px;font-size:13px}.duel small{display:block}.duel h3{font-size:15px}.cards>div{padding:7px 0}.cards{gap:4px}.cards b{font-size:17px}nav{flex-wrap:wrap;justify-content:flex-start;gap:1px 15px}nav button{padding:7px 0 9px}}
 </style>
-<header><small>FX RESEARCH &nbsp; / &nbsp; 01 &nbsp; · &nbsp; LOCAL EDITION</small><h1>Waqar Asim &nbsp; / &nbsp; Trade study</h1>
+<header><small>FX RESEARCH &nbsp; / &nbsp; 02 &nbsp; · &nbsp; LOCAL EDITION</small><h1>Waqar Asim &nbsp; / &nbsp; Trade study</h1>
 <nav id="nav"></nav></header><main id="main"></main><dialog id="zoom" onclick="this.close()"><img alt="Enlarged source" id="big"></dialog>
 <script>
 const D=/*PAYLOAD*/null
 const el=id=>document.getElementById(id),main=el("main"),fmt=n=>n.toFixed(3),clock=n=>String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")
-let current=80,shown=false
-function pic(key,alt){return D.images[key] ? '<img loading="lazy" alt="'+alt+'" src="data:image/jpeg;base64,'+D.images[key]+'" onclick="enlarge(this)">' : '<small>Source media unavailable in this build.</small>'}
+let current=24,shown=false
+function pic(key,alt){return D.images[key] ? '<img loading="eager" alt="'+alt+'" src="data:image/jpeg;base64,'+D.images[key]+'" onclick="enlarge(this)">' : '<small>Source media unavailable in this build.</small>'}
 function enlarge(im){el('big').src=im.src;el('zoom').showModal()}
-function link(url,label){return '<a rel="noopener" target="_blank" href="'+url+'">'+label+' ↗</a>'}
+function link(url,label){return '<a rel="noopener" target="_blank" href="'+url+'">'+label+'</a>'}
 function chart(c,p){
  let time=c.commentary_utc.split(':').map(Number),m=time[0]*60+time[1],q=D.windows[c.id][p].slice(0,shown?120:90)
  let vals=q.filter(Boolean).flat(),hi=Math.max(...vals)+3,lo=Math.min(...vals)-3,y=x=>20+120*(hi-x)/(hi-lo)
@@ -44,12 +47,12 @@ function chart(c,p){
  return '<b>'+p+'</b> <small> · M1 bid</small>'+s+'<path d="M520 8V146" stroke="#395575" stroke-dasharray="4 4"/></svg>'
 }
 function cases(){
- main.innerHTML='<div class="grid"><aside><input id="search" placeholder="Search number, date or tag" aria-label="Search"><select id="pair"><option value="">Both pairs</option><option>EURUSD</option><option>GBPUSD</option></select> <select id="tag"><option value="">All observations</option>'+[...new Set(D.claims.flatMap(c=>c.evidence_tags.split('|')))].sort().map(t=>'<option>'+t+'</option>').join('')+'</select><div id="list"></div></aside><section style="min-width:0" id="case"></section></div>'
- for(let k of ['search','pair','tag'])el(k).oninput=listing
+ main.innerHTML='<div class="grid"><aside><input id="search" placeholder="Search number, date or reason" aria-label="Search"><select id="pair"><option value="">Both pairs</option><option>EURUSD</option><option>GBPUSD</option></select> <select id="tag"><option value="">All observations</option>'+[...new Set(D.claims.flatMap(c=>c.evidence_tags.split('|')))].sort().map(t=>'<option>'+t+'</option>').join('')+'</select><select id="support" aria-label="Evidence support"><option value="">All evidence</option><option>direct</option><option>partial</option><option>missing</option></select><div id="list"></div></aside><section style="min-width:0" id="case"></section></div>'
+ for(let k of ['search','pair','tag','support'])el(k).oninput=listing
  listing()
 }
 function listing(){
- let rows=D.claims.filter(c=>(!el('pair').value||el('pair').value==c.pair)&&(!el('tag').value||c.evidence_tags.split('|').includes(el('tag').value))&&[c.id,c.date,c.evidence_tags,c.side,D.ledger[c.id-1].ledger_id].join(' ').toLowerCase().includes(el('search').value.toLowerCase()))
+ let rows=D.claims.filter(c=>(!el('support').value||D.rationales[c.id-1].support===el('support').value)&&(!el('pair').value||el('pair').value==c.pair)&&(!el('tag').value||c.evidence_tags.split('|').includes(el('tag').value))&&[c.id,c.date,c.evidence_tags,c.side,...Object.values(D.rationales[c.id-1]),D.ledger[c.id-1].ledger_id].join(' ').toLowerCase().includes(el('search').value.toLowerCase()))
  if(!rows.some(c=>c.id===current)&&rows.length){current=rows[0].id;shown=false}
  el("list").innerHTML=rows.map(c=>'<button id="r'+c.id+'" onclick="pick('+c.id+')"><b>#'+c.id+' &nbsp; '+c.pair+'</b><br><small>'+c.date+' · '+c.commentary_utc+'</small></button>').join('')
  if(rows.length)display();else el('case').innerHTML="No cases match these filters."
@@ -64,11 +67,12 @@ function display(){
  s+='<p>'+ (shown?'The dashed line marks the commentary minute. Scales adjust as prices are revealed.':'What would you do here? Compare the last reaction on each pair. The dashed line marks the commentary minute. The trader may already have entered.')+'</p>'
  s+=chart(c,c.pair)+chart(c,c.pair==="EURUSD"?"GBPUSD":"EURUSD")
  s+='<div class="row"><small>FXCM · UTC · separate price scales · gaps left blank</small><button class="accent" onclick="shown=!shown;display()">'+(shown?'Hide outcome':'Reveal trade and next 30 min')+'</button></div></article>'
+ s+='<article><details id="why" '+(shown?'open':'')+'><summary>Study the decision without showing returns</summary>'+reason(k)+'</details></article>'
  if(shown){
  let ev=D.decisions.filter(r=>r.id===k),post=D.posts.find(r=>r.id===k)
  s+='<article><h2>'+c.side.toUpperCase()+' &nbsp; '+(c.result_pp>0?'+':'')+c.result_pp+' pp reported</h2><p>Initial risk '+c.risk_pct+'% &nbsp; · &nbsp; Selected commentary tags</p>'+c.evidence_tags.split('|').map(t=>'<span class="tag">'+t+'</span>').join('')
  if(ev.length)s+='<h3 style="margin-top:18px">Reported decisions · UTC</h3>'+ev.map(r=>'<div class="moment"><small>'+r.reported_utc.slice(5,16).replace("T"," ")+'<br>p. '+r.page+'</small><div><strong>'+r.stage+'</strong> &nbsp; '+r.observation+'</div></div>').join('')
- s+='<h3 style="margin-top:22px">Mechanical comparison</h3>'
+ s+='<h3 style="margin-top:22px">Earlier backtests · comparison</h3>'
  for(let [a,b] of [['Base','alignment'],['Second run','alignment_second_run'],['Held pair','alignment_held_pair']]){
  let r=D[b][k-1];s+='<p><b>'+a+'</b> &nbsp; '+(r.matched?'Matched, entry offset '+r.delta_minutes+' min':'No match within ±30 min')+'<br><small>'+(r.same_direction_sweeps||'No corresponding candidate')+'</small></p>'}
  if(post)s+='<p>'+link(post.url,"Possible X result")+' &nbsp; '+post.assessment+'</p>'
@@ -76,13 +80,76 @@ function display(){
  }
  el('case').innerHTML=s
 }
-function lessons(){main.innerHTML='<p class="notice">Six caption reviews, including two with visual analysis from vidIQ. Times refer to the video. Cover images identify each lesson. Click a time to open the original footage.</p>'+D.youtube.map(v=>'<article><div class="row"><div style="width:150px">'+(D.images["cover-"+v.video_id]?pic("cover-"+v.video_id,"YouTube cover"):"")+'</div><div style="flex:1;min-width:180px"><h3>'+link(v.url,v.title)+'</h3><small>'+v.published_utc.slice(0,10)+' · '+v.evidence.replace("_"," ")+'</small></div></div>'+D.lessons.filter(l=>l.video_id===v.video_id).map(l=>'<div class="moment"><div>'+link(v.url+'&t='+l.second+'s',clock(l.second))+'<br><small>'+l.source+'</small></div><div><b>'+l.concept+'</b> &nbsp; '+l.observation+'<br><small>'+l.implementation+'</small>'+(D.images['yt-'+v.video_id+'-'+l.second]?pic('yt-'+v.video_id+'-'+l.second,'Local sample'):'')+'</div></div>').join('')+'</article>').join('')}
+function lessons(){el("allLessons").innerHTML='<p class="notice">Six caption reviews. Selected video frames appear above. Times refer to the video. Cover images identify each lesson. Click a time to open the original footage.</p>'+D.youtube.map(v=>'<article><div class="row"><div style="width:150px">'+(D.images["cover-"+v.video_id]?pic("cover-"+v.video_id,"YouTube cover"):"")+'</div><div style="flex:1;min-width:180px"><h3>'+link(v.url,v.title)+'</h3><small>'+v.published_utc.slice(0,10)+' · '+v.evidence.replace("_"," ")+'</small></div></div>'+D.lessons.filter(l=>l.video_id===v.video_id).map(l=>'<div class="moment"><div>'+link(v.url+'&t='+l.second+'s',clock(l.second))+'<br><small>'+l.source+'</small></div><div><b>'+l.concept+'</b> &nbsp; '+l.observation+'<br><small>'+l.implementation+'</small>'+(D.images['yt-'+v.video_id+'-'+l.second]?pic('yt-'+v.video_id+'-'+l.second,'Local sample'):'')+'</div></div>').join('')+'</article>').join('')}
 function footage(){main.innerHTML='<p class="notice">Five clips across three X posts on 22 December 2026. Treat as one episode. The times below are offsets in each clip. These views show open trades or retrospective commentary.</p><div class="frames">'+D.frames.map(f=>'<article>'+pic(f.asset+'-'+f.ms,'Clip frame')+'<p><b>'+link(f.url,'Post '+f.post_utc_inferred.slice(11,16)+' UTC')+'</b><br>Clip '+(f.asset.endsWith('b')?'B':'A')+' · '+f.ms/1000+' s</p>'+f.observation+'</article>').join('')+'</div><article><h3>Additional posts</h3>'+D.posts.map(r=>'<p>'+link(r.url,r.reported_utc.slice(0,10))+' &nbsp; '+r.assessment+'</p>').join('')+'</article>'}
 function results(){
  let r=[...D.summary,...D.followup].filter(x=>x.period==='all'),a=D.trades.map(x=>x.cumulative_r),lo=Math.min(...a),hi=Math.max(...a)
  main.innerHTML='<article><h2>The rules did not replicate the record</h2><p>November 2023 – November 2026 · FXCM minute quotes · 114 weekdays without session data</p><div class="cards"><div><small>Base trades</small><b>'+a.length+'</b></div><div><small>Net R / trade</small><b>'+fmt(r[0].mean_r)+'</b></div><div><small>Matches</small><b>3 / 105</b></div></div><h3>Cumulative net R · base model</h3><svg viewBox="0 0 960 207"><polyline stroke="#bb5043" stroke-width="2" fill="none" points="'+a.map((y,i)=>(6+i*940/a.length)+','+(10+(hi-y)*180/(hi-lo))).join(' ')+'"/></svg><div class="row"><small>Trade 1</small><small>Trade '+a.length+' · '+a.at(-1).toFixed(2)+'R</small></div><p>R is the planned price risk before charges. This adds trade outcomes using constant risk units. It does not model account survival.</p></article><article><h3>All experiments</h3><div class="wrap"><table><tr><th>Rules</th><th>Trades</th><th>Mean R</th><th>95% interval</th><th>Profit factor</th><th>Drawdown R</th></tr>'+r.map(x=>'<tr><td>'+x.model.replaceAll('_',' ')+'</td><td>'+x.trades+'</td><td>'+fmt(x.mean_r)+'</td><td>'+fmt(x.ci_low)+' to '+fmt(x.ci_high)+'</td><td>'+x.profit_factor.toFixed(2)+'</td><td>'+x.drawdown_r.toFixed(1)+'</td></tr>').join('')+'</table></div><p class="muted">5,000 resamples of active weeks. The last four experiments were designed after the first run.</p></article><article><h3>Could the timing match by chance?</h3><p>Same pair and direction within 30 minutes. Compare with 5,000 trials moving each day’s commentary to other covered dates in its month.</p>'+D.control.map(c=>'<p><b>'+c.model.replaceAll('_',' ')+'</b> · '+c.actual+' matches · middle 95% on other days '+c.p025+'–'+c.p975+'</p>').join('')+'<p>All four counts lie within the comparison ranges. The PDF reports +103.45 percentage points across selected calls. The simulations use all qualifying entries and make independent execution assumptions.</p></article>'
 }
-const tabs=[['105 cases',cases],['YouTube lessons',lessons],['X footage',footage],['Backtests',results]]
+const episodeNames={dec22:"22 Dec 2023 · First buy, add and post",dec21:"21 Dec 2023 · Protected re-entry",other:"Other examples · No ledger link",diagram:"Teaching diagrams"}
+const sourceLink=s=>{
+ const [v,t]=s.split("@")
+ return t?link("https://www.youtube.com/watch?v="+v+"&t="+t+"s","Video "+clock(+t)):s
+}
+function reason(k){
+ let r=D.rationales[k-1], e=D.episodes.find(x=>x.id===k), a=D.alternatives.filter(x=>x.id===k)
+ let text='<p><span class="tag">'+r.family+'</span><span class="tag">'+r.support+' evidence</span></p><b>Reported reasoning</b><p>'+r.reported_logic+'</p><b>What the chart shows</b><p>'+r.visible_chart+'</p><b>What remains open</b><p>'+r.unresolved+'</p>'
+ if(e)text+='<p>'+e.reason+'</p><button onclick="showReel(\''+e.episode+'\')">Open linked video frames →</button>'
+ if(a.length)text+='<h3 style="margin-top:18px">Other choices and constraints</h3>'+a.map(x=>'<div class="moment"><small>'+(x.utc||'Time unclear')+'<br>'+sourceLink(x.source)+'</small><div><strong>'+x.kind+'</strong> · '+x.choice+'<br><small>'+x.limit+'</small></div></div>').join('')
+ let i=D.compare.findIndex(c=>c.id===k)
+ if(i>=0)text+='<p><button onclick="compareAt('+i+')">Compare two chart windows →</button></p>'
+ return text
+}
+function openCase(k){
+ current=k;shown=false;go(0);el('why').open=true;el('why').scrollIntoView({block:'start'})
+}
+function library(){
+ main.innerHTML='<article><h2>What kept him out?</h2><p>Read each choice in context. A trader can wait, reject an order type, buy privately, or withhold a public call. Those are different labels.</p><div class="cards"><div><small>Specific reasons</small><b>53</b></div><div><small>Partial reasons</small><b>38</b></div><div><small>Unexplained</small><b>14</b></div></div><p>These counts describe the 105 printed rows. Two share one chart. The only clear later signal withheld for timing is #79. The account of #81 describes an exception.</p><button class="accent" onclick="openCase(79)">Study #79</button> <button onclick="openCase(81)">See the exception</button> <button onclick="showReel(\'dec22\')">Private vs public</button></article><select id="type" aria-label="Decision type"><option value="">All '+D.alternatives.length+' observations</option>'+[...new Set(D.alternatives.map(x=>x.kind))].sort().map(x=>'<option>'+x+'</option>').join('')+'</select><div id="choices"></div>'
+ const list=()=>el("choices").innerHTML=D.alternatives.filter(x=>!el('type').value||el('type').value===x.kind).map(x=>'<article><div class="row"><h3>#'+x.id+' · '+x.kind+'</h3><small>'+D.claims[x.id-1].date+' · '+(x.utc?x.utc+' UTC':'Clock unknown')+' · '+sourceLink(x.source)+'</small></div><p>'+x.choice+'</p><p class="muted">'+x.limit+'</p><button onclick="openCase('+x.id+')">Open case</button></article>').join('')
+ el('type').onchange=list;list()
+}
+let episode='dec22'
+function showReel(e){episode=e;go(2);window.scrollTo(0,0)}
+function reel(){
+ let frames=D.observations.filter(o=>o.episode===episode)
+ let s='<article><h2>Inside the chart review</h2><p>47 stills across five YouTube videos · 14m 22s of selected footage. Click a time to open YouTube, or an image to enlarge. Replays can contain future prices.</p><div class="switch">'+Object.entries(episodeNames).map(([code,label])=>'<button class="'+(code===episode?'accent':'')+'" onclick="showReel(\''+code+'\')">'+label+'</button>').join('')+'</div>'
+ if(episode==='dec22'){
+ s+='<p class="lead">#24 · He waits at supply, buys privately on a divergence, then adds after a break. The selected public post comes later.</p><div class="cards"><div><small>Private · UTC</small><b>07:19:22</b></div><div><small>Add · UTC</small><b>07:41:54</b></div><div><small>Post · UTC</small><b>08:08</b></div></div><button onclick="compareAt(2)">Compare both entry minutes</button> <button onclick="el(\'s857\').scrollIntoView()">See journal frame</button><details><summary>Does the price feed show the divergence?</summary><p>FXCM bid lows vs selected earlier lows in pips. Positive means higher. End times are excluded. The second split depends on the pivot. Rows after the fill are for auditing only.</p><div class="wrap"><table><tr><th>Check</th><th>Prior</th><th>Test</th><th>EURUSD</th><th>GBPUSD</th></tr>'+D.clock_check.map(x=>'<tr><td>'+x.check+'</td><td>'+x.anchor_start+'–'+x.anchor_end_exclusive+'</td><td>'+x.test_start+'–'+x.cutoff_exclusive+'</td><td>'+x.eur_low_delta_pips+'</td><td>'+x.gbp_low_delta_pips+'</td></tr>').join('')+'</table></div></details>'
+ }else if(episode==='dec21')s+='<p class="lead">#22 and #23 · The same chart appears twice. At 13:50 the update says the first order was protected before the add.</p><button onclick="openCase(22)">See the PDF record</button>'
+ s+='</article><div class="stills">'+frames.map(r=>'<article id="s'+r.second+'"><div class="row"><b>'+r.stage+'</b>'+sourceLink(r.video_id+'@'+r.second)+'</div>'+pic('still-'+r.video_id+'-'+r.second,'Video at '+clock(r.second))+'<small>'+D.youtube.find(y=>y.video_id===r.video_id).title+'</small><p>'+r.visible+'</p><div class="reading">'+r.interpretation+'</div></article>').join('')+'</div>'
+ main.innerHTML=s+'<details><summary>All six lesson indexes and caption notes</summary><div id="allLessons"></div></details>';lessons()
+}
+let ix=0,swapped=false,revealed=false,choices={}
+function compareAt(i){ix=i;go(1);window.scrollTo(0,0)}
+function compare(){swapped=Math.random()>.5;revealed=false;drawPair()}
+function mini(data,p){
+ let q=data[p],lo=Math.min(...q.flat())-2,hi=Math.max(...q.flat())+2,y=z=>10+(hi-z)*145/(hi-lo)
+ let s='<svg class="chart" viewBox="0 0 400 180" role="img" aria-label="'+p+' thirty closed minutes">'
+ for(let i=0;i<=3;i++)s+='<path d="M4 '+(10+i*48)+' h390" stroke="#e2e9ec"/>'
+ q.forEach(([o,h,l,c],i)=>{let x=i*13+10,col=c>=o?'#087d70':'#c25145'
+ s+='<path stroke="'+col+'" d="M'+x+' '+y(h)+' V'+y(l)+'"/><path stroke="'+col+'" stroke-width="7" d="M'+x+' '+y(o)+' V'+(y(c)+(o===c?1:0))+'"/>'})
+ return '<b>'+p+'</b> · <small>'+((hi-lo-4)/10).toFixed(1)+' pip range</small>'+s+'<text x="4" y="175" fill="#536a7e" font-size="11">−30 min</text><text x="370" y="175" fill="#536a7e" font-size="11">−1</text></svg>'
+}
+function vote(v){
+ choices[ix]={comparison:ix+1,id:D.compare[ix].id,A:swapped?'later':'earlier',choice:v,note:el('note').value}
+ revealed=true;drawPair()
+}
+function downloadVotes(){
+ const link=document.createElement("a");link.href=URL.createObjectURL(new Blob([JSON.stringify(Object.values(choices),null,2)],{type:'application/json'}))
+ link.download='chart-review.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+}
+function drawPair(){
+ let x=D.compare[ix],c=D.claims[x.id-1],n=D.compare.length, panes=swapped?['right','left']:['left','right']
+ let s='<article><div class="row"><h2>Which would you take?</h2><button onclick="downloadVotes()">Save reviews ('+Object.keys(choices).length+')</button></div><p>7 documented comparisons and 84 earlier setups with unknown decisions. Each panel shows 30 closed minutes of M1 bid data up to its cutoff. Order is randomized and scales are independent. No outcomes are used.</p><div class="row"><button onclick="compareAt((ix+'+(n-1)+')%'+n+')">← Prev</button><select id="jump" style="flex:1;width:auto;margin:0" aria-label="Choose comparison" onchange="compareAt(+this.value)">'+D.compare.map((z,i)=>'<option value="'+i+'" '+(ix===i?'selected':'')+'>Comparison '+(i+1)+' · '+(i<7?'Documented':'Unlabelled')+'</option>').join('')+'</select><button onclick="compareAt((ix+1)%'+n+')">Next →</button></div></article>'
+ s+='<div class="duel">'+panes.map((p,i)=>'<article><h3>'+('AB'[i])+(revealed?' · '+(p==='left'?x.a:x.b)+' UTC':'')+'</h3>'+mini(x[p],'EURUSD')+mini(x[p],'GBPUSD')+'</article>').join('')+'</div>'
+ if(!revealed){
+ s+='<article><input id="note" placeholder="Optional · Which level or filter makes the difference?" aria-label="Observation"><div class="switch">'+['A','B','Both','Neither','Unsure'].map(v=>'<button class="accent" onclick="vote(\''+v+'\')">'+v+'</button>').join('')+'<button onclick="revealed=true;drawPair()">Reveal only</button></div><small>Save reviews before closing this page. Your notes remain in this session until exported.</small></article>'
+ }else{
+ s+='<article><h3>#'+x.id+' · '+x.kind+'</h3><p>'+c.date+' · '+c.pair+' · '+c.side+' · '+(swapped?'B then A':'A then B')+'</p><p>'+x.explanation+'</p><div class="reading">'+D.rationales[x.id-1].reported_logic+'</div><p><button onclick="openCase('+x.id+')">Read evidence</button> <button class="accent" onclick="compareAt((ix+1)%'+n+')">Next comparison →</button></p></article>'
+ }
+ main.innerHTML=s
+}
+const tabs=[['105 cases',cases],['Compare',compare],['YouTube frames',reel],['Wait or pass',library],['X footage',footage],['Prior tests',results]]
 function go(n){el('nav').innerHTML=tabs.map(([t],i)=>'<button class="'+(i===n?'on':'')+'" onclick="go('+i+')">'+t+'</button>').join('');tabs[n][1]()}
-if(D)go(0);else main.textContent="Build this template with evidence.py to load the local research data."
+if(D)go(2);else main.textContent="Build this template with evidence.py to load the local research data."
 </script></html>

@@ -1,0 +1,106 @@
+id,status,eligible,offset_min,earlier_utc,post_utc
+1,no eligible comparison,0,,,16:45
+2,unlabelled,1,-38,12:01,12:39
+3,unlabelled,2,-33,10:51,11:24
+4,no eligible comparison,0,,,10:44
+5,unlabelled,1,-50,13:03,13:53
+6,unlabelled,1,-38,11:41,12:19
+7,unlabelled,2,-36,14:35,15:11
+8,unlabelled,3,-34,14:43,15:17
+9,unlabelled,5,-40,13:34,14:14
+10,unlabelled,5,-31,08:20,08:51
+11,no eligible comparison,0,,,10:35
+12,unlabelled,3,-48,07:11,07:59
+13,unlabelled,2,-55,10:37,11:32
+14,unlabelled,2,-39,12:06,12:45
+15,no eligible comparison,0,,,14:16
+16,unlabelled,5,-35,14:54,15:29
+17,no eligible comparison,0,,,09:39
+18,unlabelled,2,-45,13:06,13:51
+19,no eligible comparison,0,,,07:39
+20,unlabelled,2,-46,10:43,11:29
+21,unlabelled,2,-42,13:09,13:51
+22,unlabelled,3,-39,14:24,15:03
+23,shared chart,0,,,15:03
+24,no eligible comparison,0,,,08:08
+25,unlabelled,4,-35,14:03,14:38
+26,unlabelled,2,-37,14:15,14:52
+27,unlabelled,1,-48,06:52,07:40
+28,unlabelled,2,-43,07:54,08:37
+29,unlabelled,1,-42,08:18,09:00
+30,unlabelled,1,-60,08:44,09:44
+31,unlabelled,4,-48,07:59,08:47
+32,unlabelled,3,-43,09:03,09:46
+33,unlabelled,1,-37,13:32,14:09
+34,unlabelled,2,-34,13:31,14:05
+35,unlabelled,2,-48,08:25,09:13
+36,unlabelled,2,-46,07:48,08:34
+37,unlabelled,2,-31,13:31,14:02
+38,unlabelled,5,-35,13:59,14:34
+39,unlabelled,1,-57,13:31,14:28
+40,unlabelled,3,-31,09:38,10:09
+41,unlabelled,1,-45,11:49,12:34
+42,unlabelled,2,-44,12:32,13:16
+43,no eligible comparison,0,,,13:22
+44,no eligible comparison,0,,,13:30
+45,no eligible comparison,0,,,11:13
+46,unlabelled,2,-48,11:30,12:18
+47,unlabelled,6,-35,12:27,13:02
+48,unlabelled,2,-48,13:10,13:58
+49,unlabelled,3,-32,13:36,14:08
+50,unlabelled,4,-33,12:38,13:11
+51,unlabelled,1,-60,11:10,12:10
+52,unlabelled,1,-35,09:34,10:09
+53,no eligible comparison,0,,,10:41
+54,unlabelled,2,-35,06:58,07:33
+55,unlabelled,3,-31,13:23,13:54
+56,unlabelled,4,-39,06:16,06:55
+57,unlabelled,5,-31,07:56,08:27
+58,unlabelled,1,-57,10:58,11:55
+59,unlabelled,2,-52,06:42,07:34
+60,unlabelled,1,-48,07:12,08:00
+61,unlabelled,2,-52,07:07,07:59
+62,no eligible comparison,0,,,06:55
+63,unlabelled,5,-31,12:58,13:29
+64,unlabelled,1,-47,07:35,08:22
+65,unlabelled,1,-56,09:32,10:28
+66,unlabelled,2,-50,10:08,10:58
+67,unlabelled,1,-31,13:49,14:20
+68,unlabelled,2,-44,13:27,14:11
+69,no eligible comparison,0,,,16:06
+70,unlabelled,1,-34,15:49,16:23
+71,unlabelled,1,-44,15:49,16:33
+72,unlabelled,2,-47,13:33,14:20
+73,unlabelled,3,-37,13:40,14:17
+74,no eligible comparison,0,,,14:29
+75,unlabelled,4,-32,13:31,14:03
+76,unlabelled,1,-39,06:31,07:10
+77,unlabelled,4,-36,12:03,12:39
+78,no eligible comparison,0,,,14:26
+79,unlabelled,2,-47,13:24,14:11
+80,unlabelled,2,-45,13:36,14:21
+81,unlabelled,3,-38,13:41,14:19
+82,unlabelled,3,-38,12:36,13:14
+83,unlabelled,5,-34,07:15,07:49
+84,unlabelled,2,-45,11:57,12:42
+85,unlabelled,1,-52,12:22,13:14
+86,unlabelled,3,-42,13:03,13:45
+87,unlabelled,2,-55,12:59,13:54
+88,unlabelled,1,-50,13:20,14:10
+89,unlabelled,1,-32,13:05,13:37
+90,no eligible comparison,0,,,13:46
+91,unlabelled,2,-45,13:27,14:12
+92,unlabelled,2,-48,12:27,13:15
+93,no eligible comparison,0,,,14:03
+94,unlabelled,1,-46,13:36,14:22
+95,unlabelled,4,-45,07:23,08:08
+96,unlabelled,1,-60,07:40,08:40
+97,unlabelled,5,-33,09:41,10:14
+98,unlabelled,1,-35,07:36,08:11
+99,pair correction,0,,,14:35
+100,unlabelled,3,-46,13:59,14:45
+101,unlabelled,2,-49,13:32,14:21
+102,unlabelled,1,-54,07:19,08:13
+103,unlabelled,4,-32,14:05,14:37
+104,no eligible comparison,0,,,08:11
+105,no eligible comparison,0,,,14:40

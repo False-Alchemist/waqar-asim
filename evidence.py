@@ -11,6 +11,7 @@ import fitz
 import pandas as pd
 
 from frames import capture
+from screens import digest
 
 LOCAL=Path("private")
 PDF_SHA="d38150a87f50c7804541d8e91e03ee0bbfd3adb59b68b9eedd8b3f65a4920310"
@@ -21,9 +22,11 @@ def images(pdf):
     document=fitz.open(pdf)
     for i in range(1,106):
         page=document[35+i]
-        for label,rect in [("chart",(65,137,297,573)),("panel",(316,137,548,573)),("notes",(64,578,550,705))]:
+        # These pages insert a reconciliation note above the images.
+        top={48:233,94:248,98:233,99:233,100:233,101:219,102:248}.get(i,137)
+        for label,rect in [("chart",(65,top,297,573)),("panel",(316,top,548,573)),("notes",(64,578,550,705))]:
             name=f"{label}-{i}"
-            path=LOCAL/"crops"/(name+".jpg")
+            path=LOCAL/"crops"/(name+("-v2" if top!=137 else "")+".jpg")
             if not path.exists():
                 pix=page.get_pixmap(matrix=fitz.Matrix(3,3),clip=rect)
                 path.write_bytes(pix.tobytes("jpg",jpg_quality=89))
@@ -52,12 +55,12 @@ def build(pdf):
     (LOCAL/"crops").mkdir(exist_ok=True,parents=True)
     db=sqlite3.connect(LOCAL/"study.sqlite")
     data={}
-    for folder,names in [("data","claims decisions frames ledger lessons youtube posts"),
-                         ("reports","alignment alignment_second_run alignment_held_pair alignment_london_3_5 summary followup control trades coverage quality breakdown rejections trades_held_pair trades_london_3_5 trades_second_run trades_second_run_cost")]:
+    for folder,names in [("data","claims decisions frames ledger lessons youtube posts alternatives rationales observations episodes excerpts"),
+                         ("reports","pivot_audit earlier clock_check alignment alignment_second_run alignment_held_pair alignment_london_3_5 summary followup control trades coverage quality breakdown rejections trades_held_pair trades_london_3_5 trades_second_run trades_second_run_cost")]:
         for name in names.split():
             table=pd.read_csv(f"{folder}/{name}.csv",dtype={"asset":str})
             table.to_sql(name,db,index=False,if_exists="replace")
-            if name in "claims decisions frames ledger lessons youtube posts alignment alignment_second_run alignment_held_pair summary followup control trades".split():
+            if name in "claims decisions frames ledger lessons youtube posts alternatives rationales observations episodes earlier clock_check alignment alignment_second_run alignment_held_pair summary followup control trades".split():
                 data[name]=json.loads(table.to_json(orient="records"))
     for model in ["base","divergence_only","reclaim_only","higher_cost","late_protection","second_run","held_pair","london_3_5","second_run_cost"]:
         for category in ["events","trades"]:
@@ -82,6 +85,28 @@ def build(pdf):
         for pair,bars in series.items():
             db.executemany("INSERT INTO replay VALUES(?,?,?,?,?,?,?)",
                 [(int(key),pair,n-90,*(bar or [None]*4)) for n,bar in enumerate(bars)])
+    data["compare"]=json.loads((LOCAL/"compare.json").read_text())
+    db.executescript("""
+    DROP TABLE IF EXISTS comparisons;
+    CREATE TABLE comparisons(idx INTEGER PRIMARY KEY, id INTEGER, kind TEXT, a TEXT, b TEXT, explanation TEXT);
+    DROP TABLE IF EXISTS snapshots;
+    CREATE TABLE snapshots(idx INTEGER, pane TEXT, pair TEXT, relative_minute INTEGER,
+        bid_open INTEGER, bid_high INTEGER, bid_low INTEGER, bid_close INTEGER,
+        PRIMARY KEY(idx,pane,pair,relative_minute));
+    CREATE UNIQUE INDEX IF NOT EXISTS rationale_id ON rationales(id);
+    CREATE UNIQUE INDEX IF NOT EXISTS observation_time ON observations(video_id, second);
+    DROP VIEW IF EXISTS evidence_map;
+    CREATE VIEW evidence_map AS SELECT c.id,c.page,c.date,c.pair,c.side,c.commentary_utc,
+        r.family,r.support,r.reported_logic,r.visible_chart,r.unresolved,e.episode,e.role
+        FROM claims c JOIN rationales r USING(id) LEFT JOIN episodes e USING(id);
+    """)
+    for n, comparison in enumerate(data["compare"],start=1):
+        db.execute("INSERT INTO comparisons VALUES(?,?,?,?,?,?)",
+            (n,*(comparison[k] for k in ["id","kind","a","b","explanation"])))
+        for pane in ("left","right"):
+            for pair,bars in comparison[pane].items():
+                db.executemany("INSERT INTO snapshots VALUES(?,?,?,?,?,?,?,?)",
+                    [(n,pane,pair,j-30,*bar) for j,bar in enumerate(bars)])
     data["images"]={}
     def store(name,kind,key,ms,path):
         raw=path.read_bytes()
@@ -97,6 +122,13 @@ def build(pdf):
             store(key,"x",r["asset"],r["ms"],path)
     for record in video_images(pd.DataFrame(data["youtube"]),pd.DataFrame(data["lessons"])):
         store(*record)
+    for r in data["observations"]:
+        vid,t=r["video_id"],r["second"]
+        path=LOCAL/"screens"/f"{vid}_{t}.jpg"
+        if path.exists():
+            if digest(path)!=r["frame_sha256"]:
+                print("Review re-encoded image before relying on it",path)
+            store(f"still-{vid}-{t}","youtube",vid,t*1000,path)
     db.commit()
     print(db.execute("SELECT kind, count(*) FROM images GROUP BY kind").fetchall())
     print(db.execute("PRAGMA integrity_check").fetchall())

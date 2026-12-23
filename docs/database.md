@@ -1,10 +1,28 @@
 # Local study database
 
-Open `private/study.html` in a browser. For each case, the initial view ends one minute before the selected commentary. Reveal adds 30 bars starting with that minute, the PDF chart and record panels, the selected text crop, and documented decision events where available. Time is UTC. Original images can already show subsequent prices. The viewer is an exercise in chart interpretation. The list has been selected because a call was reported.
+Open `private/study.html` in a browser. The first tab shown is the December 22 chart review. Select **105 cases** for the ledger, **Compare** for randomized pairs, or **Wait or pass** for decisions grouped by their meaning. See [the selection guide](selection.md) for the sampling method. The prior results are isolated under **Prior tests**.
+
+For each case, the initial view ends one minute before the selected commentary. Reveal adds 30 bars starting with that minute, the PDF chart and record panels, the selected text crop, and documented decision events where available. Time is UTC. Original images can already show subsequent prices. The viewer is an exercise in chart interpretation. The list has been selected because a call was reported.
 
 Open `private/study.sqlite` in a SQLite client. Queries below work without additional extensions.
 
 ```sql
+SELECT id, support, reported_logic, unresolved
+FROM evidence_map WHERE id IN (22,23,24,79,80,81) ORDER BY id;
+
+SELECT e.id, o.video_id, o.second, o.stage, o.visible, o.interpretation,
+       i.name, i.sha256 = o.frame_sha256 AS reviewed_bytes
+FROM episodes e JOIN observations o USING(episode)
+LEFT JOIN images i ON i.name='still-' || o.video_id || '-' || o.second
+WHERE e.id=24 ORDER BY o.second;
+
+SELECT id, utc, kind, source, choice, "limit" FROM alternatives
+WHERE kind IN ('wait','signal withheld','order rejected','private only');
+
+SELECT idx, id, kind, a, b FROM comparisons WHERE idx <= 7;
+SELECT pane, pair, relative_minute, bid_close/100000.0 AS price
+FROM snapshots WHERE idx=3 ORDER BY pane,pair,relative_minute;
+
 SELECT id, ledger_id, date, commentary_utc, pair, side, result_pp,
        base_match, second_match, held_match
 FROM cases WHERE evidence_tags LIKE '%divergence%' ORDER BY id;
@@ -25,6 +43,12 @@ FROM trades_second_run WHERE date = '2026-09-09' ORDER BY entry;
 
 | Table | Key and meaning |
 |---|---|
+| rationales, evidence_map | Row-level reasons, descriptive family, support, chart observation and remaining ambiguity. The view adds source and episode keys |
+| alternatives | A documented choice, reservation or constraint. UTC refers to the statement unless the source specifies a fill |
+| observations, excerpts, episodes | Frame notes and hashes, original cut boundaries, and links to ledger rows. Join on episode. Multiple rows can share frames |
+| clock_check, pivot_audit | December 22 pivot sensitivity and fixed 45-minute descriptive comparison |
+| earlier | One decision about eligibility per printed row, with counts and selected cutoffs |
+| comparisons, snapshots | Stable comparison index and paired chart data. Left is earlier in storage. The viewer randomizes A and B. Each side ends at −1 relative to its own cutoff |
 | cases | One row per printed trade, with original ledger ID and three match flags |
 | claims | Source page, commentary UTC, side, nominal risk percent, reported contribution in percentage points, printed labels and interpreted pipe-separated tags |
 | decisions | Four detailed cases with page references and reported UTC times |

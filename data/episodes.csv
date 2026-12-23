@@ -1,0 +1,4 @@
+id,episode,role,confidence,reason
+22,dec21,initial,high,December 21 EURUSD short with repeated break and protection chart and two reported partials
+23,dec21,add,high,Same chart and time as row 22 with an explicit statement of re-entry once protected. Role assignment inferred
+24,dec22,public idea,high,Date pair side chart and specific post text match page 60. Journal shows two orders before publication

@@ -1,0 +1,101 @@
+id,explicit_divergence,earlier_45,at_post
+1,0,both held,both held
+2,0,both held,both broke
+3,0,both broke,both broke
+4,0,both broke,both held
+5,0,both held,both broke
+6,0,both held,both held
+7,0,both broke,both held
+8,0,both broke,both held
+9,0,both broke,both held
+10,0,both broke,both broke
+11,0,selected held,both held
+12,0,both broke,peer held
+13,0,both held,selected held
+14,0,selected held,both broke
+15,0,peer held,both broke
+16,0,both broke,peer held
+17,0,selected held,peer held
+18,0,peer held,selected held
+19,0,both held,both held
+20,0,peer held,selected held
+21,0,both broke,selected held
+22,0,both broke,both held
+24,1,selected held,selected held
+25,0,both broke,both held
+26,0,both held,tie
+27,0,peer held,both held
+28,0,both held,both broke
+29,1,both held,tie
+31,0,both broke,both broke
+32,0,both broke,tie
+33,0,both held,both broke
+34,0,both held,both held
+35,0,both broke,peer held
+36,0,peer held,both held
+37,1,selected held,both held
+38,0,both broke,both held
+39,0,selected held,peer held
+40,0,peer held,both broke
+41,0,peer held,peer held
+42,0,peer held,both held
+43,0,both held,both held
+44,0,both held,both broke
+45,0,both held,both broke
+46,0,peer held,peer held
+47,0,both broke,both held
+48,0,tie,both held
+49,0,both held,peer held
+50,0,peer held,both held
+51,1,selected held,both broke
+52,0,peer held,selected held
+53,0,both held,tie
+54,0,both held,both held
+55,0,selected held,both held
+56,0,both broke,both held
+57,0,selected held,both held
+58,0,both held,selected held
+59,0,both held,peer held
+60,1,both broke,both broke
+61,0,both held,both broke
+62,0,both broke,both held
+63,0,both broke,both held
+64,1,both broke,selected held
+65,0,both held,selected held
+67,0,both held,both held
+68,1,peer held,both held
+69,0,peer held,both held
+70,1,both broke,selected held
+71,1,tie,both held
+72,0,both broke,both broke
+73,0,peer held,both held
+74,1,both held,both broke
+75,1,both broke,selected held
+76,1,both held,both held
+77,0,peer held,both held
+78,1,both held,both held
+79,1,both broke,tie
+80,0,both broke,both held
+81,1,both held,both held
+82,1,selected held,both held
+83,1,both broke,both held
+84,0,both broke,both held
+86,0,both broke,both held
+87,1,both held,both held
+88,0,tie,both held
+89,0,both held,both held
+90,1,both held,both held
+91,1,both broke,both held
+92,1,both broke,both held
+93,0,peer held,both held
+94,1,both broke,selected held
+95,1,both broke,selected held
+96,1,both held,both held
+97,0,tie,both broke
+98,0,tie,both held
+100,1,tie,both held
+101,0,both held,both held
+102,0,both held,both held
+103,1,peer held,both held
+104,0,both held,both broke
+105,1,selected held,both held

@@ -1,0 +1,24 @@
+{
+  "name": "failed_sweep_v1",
+  "from": "2023-11-01", "split": "2025-01-01", "through": "2026-11-19",
+  "sessions": [
+    ["London", "Europe/London", "07:30", "12:00"],
+    ["New York", "America/New_York", "07:30", "11:00"]
+  ],
+  "ranges_utc": {"Asia": [0,360], "morning": [360,660], "previous_weekday": [0,1200]},
+  "min_history_fraction": 0.98, "penetration_ticks": 1,
+  "reclaim_minutes": 5, "confirm_minutes": 10, "structure_bars": 3,
+  "pivot_bars": 15, "stop_buffer_ticks": 3,
+  "min_risk_ticks": 20, "max_risk_ticks": 160, "max_spread_ticks": 15,
+  "slippage_ticks": 1, "round_trip_commission_ticks": 7,
+  "partial_r": 3, "final_r": 10, "protect_floor_r": 1, "flat_utc_minute": 1200,
+  "daily_entries_per_pair": 2, "risk_pct": 1,
+  "experiments": {
+    "base": {},
+    "divergence_only": {"require_divergence": true},
+    "reclaim_only": {"skip_confirmation": true},
+    "late_protection": {"protect_floor_r": 3},
+    "higher_cost": {"slippage_ticks": 3, "round_trip_commission_ticks": 10}
+  },
+  "bootstrap_seed": 417, "bootstrap_samples": 5000
+}

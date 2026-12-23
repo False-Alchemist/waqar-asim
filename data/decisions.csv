@@ -1,0 +1,20 @@
+id,page,reported_utc,stage,observation
+65,27,2024-10-24T10:28Z,entry,Asian high run and lower timeframe rejection lead to short
+65,28,2024-10-24T10:30Z,reservation,Apparent downside structure break may be inducement for buyers
+65,27,2024-10-24T10:35Z,exit,Stopped for a full loss
+78,25,2026-08-17T14:26Z,order,Sell stop after higher timeframe supply and medium inducement with five minute and one minute evidence
+78,26,2026-08-17T14:29Z,protect,Other pair divergence supports moving to entry
+78,25,2026-08-17T15:07Z,partial,Half at three times risk
+78,26,2026-08-20T16:15Z,review,Reported peak near eight times risk and second half scratched
+79,23,2026-09-08T14:11Z,order,Sell stop instead of direct entry
+79,24,2026-09-08T14:14Z,context,Inducement in supply and Frankfurt trap with divergence in New York
+79,24,2026-09-08T14:18Z,protect,No imbalance for second leg so chooses entry stop over smaller risk
+79,23,2026-09-08T14:27Z,exit,Scratched
+79,24,2026-09-08T15:54Z,skip,Later inducement outside the trading window
+80,21,2026-09-09T13:42Z,watch,Looking for an entry but waiting for confirmation
+80,22,2026-09-09T14:21Z,entry,Five minute engulf and one minute confirmation in higher timeframe supply
+80,22,2026-09-09T14:26Z,hold,Market entry complicates stop adjustment
+80,22,2026-09-09T15:05Z,protect,One minute trap cleared so stop moved to entry
+80,22,2026-09-09T15:06Z,review,Earlier protection could have closed the trade on the retracement
+80,21,2026-09-09T15:10Z,partial,Half at three times risk
+80,21,2026-09-10T12:39Z,exit,Second target reported the next day

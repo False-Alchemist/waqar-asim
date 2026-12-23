@@ -1,0 +1,11 @@
+private/
+*.pdf
+*.mp4
+*.sqlite*
+*.db
+*.jpg
+*.png
+*.csv.gz
+__pycache__/
+.venv/
+.env*

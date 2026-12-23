@@ -1,6 +1,10 @@
 # Waqar Asim trading study
 
-**Current work · explaining selection before another backtest.** [Read the decision study](docs/selection.md). The private edition now includes 47 timestamped YouTube screenshots from ten excerpts across five videos. The [frame index](data/observations.csv) and [all 105 case notes](data/rationales.csv) separate what is visible, what the trader explains and what remains unknown. Two video episodes link to rows 22–24. These examples show why the first order, an add and the public post need separate clocks.
+**v1.2 · Frozen six-rule model.** [Read the results and exact rules](docs/replication.md). Nine of 52 later calls matched the timing window and zero matched within five minutes. From November 18 through December 23, 2026 the system simulated 101 entries and lost 22.96R after costs including the final mark. The model entered too frequently. The evaluation is retrospective because prior work inspected every row.
+
+[105 comparisons](reports/phase3/case_audit.csv) · [Five more videos](phase3/video_notes.csv) · [Post-proof fills](reports/phase3/curve.csv) · [Code](phase3/model.py). Run `make phase3` with the pinned dependencies to reproduce this study.
+
+**v1.1 · Evidence and selection.** [Read the decision study](docs/selection.md). The private edition now includes 47 timestamped YouTube screenshots from ten excerpts across five videos. The [frame index](data/observations.csv) and [all 105 case notes](data/rationales.csv) separate what is visible, what the trader explains and what remains unknown. Two video episodes link to rows 22–24. These examples show why the first order, an add and the public post need separate clocks.
 
 [33 alternative decisions and constraints](data/alternatives.csv) include a documented wait, a rejected order type and a withheld signal. The [84 earlier examples](reports/earlier.csv) without a nearby ledger entry have unknown decisions. They are prompts for blind chart review. The study has no reliable population of personal skips.
 

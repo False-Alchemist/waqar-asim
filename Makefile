@@ -10,3 +10,18 @@ selection:
 	$(PYTHON) selection.py
 study: selection
 	$(PYTHON) evidence.py $(if $(PDF),--pdf "$(PDF)")
+
+.PHONY: phase3
+phase3:
+	$(PYTHON) fetch.py
+	$(PYTHON) -m phase3.download
+	$(PYTHON) -m phase3.prices
+	$(PYTHON) -m phase3.prices --forward
+	$(PYTHON) -m phase3.replay
+	$(PYTHON) -m phase3.score
+	$(PYTHON) -m phase3.audit
+	$(PYTHON) -m phase3.replay --forward
+	$(PYTHON) -m phase3.results
+	$(PYTHON) -m phase3.cap
+	$(PYTHON) -m phase3.export
+	$(PYTHON) -m unittest discover -s tests

@@ -1,0 +1,56 @@
+id,group,isolated_possible,individual_minutes
+5,design,1,13:48
+7,design,1,14:44
+8,design,0,
+9,design,1,14:06
+15,design,0,
+16,design,1,14:59
+18,design,1,13:25 13:32 13:38 13:51
+21,design,1,13:36 13:48 13:49 13:51 13:55
+22,design,1,14:37
+23,design,1,14:37
+26,design,1,14:25 14:28 14:37
+28,design,1,08:37
+29,design,1,08:47 08:57
+33,design,1,13:47 14:00 14:07
+34,design,1,13:58
+35,design,1,08:59
+37,design,1,13:32 13:39 13:47 13:52 13:53 13:57
+38,design,1,14:07 14:32
+39,design,1,14:08 14:27
+41,design,1,12:15 12:19 12:25 12:27 12:33
+42,design,1,12:58 13:00
+43,design,1,13:15
+44,design,1,13:15
+46,design,1,11:51 12:05 12:18
+47,design,1,12:49 12:54
+49,design,1,13:48
+51,design,1,11:54 12:10
+55,evaluation,1,13:37 13:45
+57,evaluation,1,07:57 07:59
+58,evaluation,1,11:46 11:47 11:52 11:56
+59,evaluation,0,
+60,evaluation,0,
+63,evaluation,1,13:01 13:28
+67,evaluation,1,14:10 14:11
+68,evaluation,0,
+73,evaluation,0,
+75,evaluation,0,
+77,evaluation,0,
+78,evaluation,0,
+79,evaluation,1,13:59
+82,evaluation,0,
+84,evaluation,1,12:12 12:25
+85,evaluation,1,13:07 13:11
+86,evaluation,1,13:27 13:41 13:49
+87,evaluation,1,13:27 13:41
+89,evaluation,1,13:11 13:21
+90,evaluation,1,13:23
+91,evaluation,1,13:56
+92,evaluation,1,12:49 12:55 13:02 13:12
+93,evaluation,1,13:52
+99,evaluation,1,14:25
+100,evaluation,1,14:16 14:20 14:25
+101,evaluation,1,14:09 14:15
+103,evaluation,1,14:14 14:25 14:37
+105,evaluation,1,14:17 14:33

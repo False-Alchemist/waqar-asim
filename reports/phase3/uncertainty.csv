@@ -1,0 +1,2 @@
+method,dates,n,low,high
+resample UTC dates,26,10000,-0.5424854216050257,0.13650754628742737

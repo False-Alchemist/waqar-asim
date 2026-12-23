@@ -1,0 +1,102 @@
+date,pair,side,session,sweep,stage,status,pool,divergence,signal,route,style,destination,entry,risk_ticks,add,exit,why,protected,partial,pre_commission_r,net_r,entry_utc,exit_utc,risk_pips,cumulative_r,drawdown_r,source
+2026-11-18,GBPUSD,short,New York,889,filled,filled,peer,held,889,M1_break,market,H1,890,43,False,895,protected,894,,-0.023255813953488372,-0.18604651162790697,14:50,14:55,4.3,-0.18605,0.18605,FXCM
+2026-11-19,EURUSD,short,London,452,filled,filled,local,none,455,M3,stop,Asia,456,30,False,474,protected,462,,-0.03333333333333333,-0.26666666666666666,07:36,07:54,3.0,-0.45271,0.45271,FXCM
+2026-11-19,EURUSD,short,London,477,filled,filled,peer,held,478,relative,market,Asia,479,33,False,492,stop,,,-1.0303030303030303,-1.2424242424242424,07:59,08:12,3.3,-1.69514,1.69514,FXCM
+2026-11-19,GBPUSD,short,London,492,filled,filled,peer,held,493,relative,market,H1,494,30,False,542,stop,,,-1.0333333333333334,-1.2666666666666668,08:14,09:02,3.0,-2.9618,2.9618,FXCM
+2026-11-19,GBPUSD,long,New York,751,filled,filled,peer,held,751,M1_break,market,H1,752,31,False,757,stop,,,-1.032258064516129,-1.2580645161290323,12:32,12:37,3.1,-4.21987,4.21987,FXCM
+2026-11-20,EURUSD,long,London,504,filled,filled,peer,held,505,M1_break,market,H1,506,30,True,511,protected,508,,-0.03333333333333333,-0.26666666666666666,08:26,08:31,3.0,-4.48654,4.48654,FXCM
+2026-11-20,GBPUSD,long,London,518,filled,filled,peer,held,519,relative,market,H1,520,30,True,521,stop,,,-1.0333333333333334,-1.2666666666666668,08:40,08:41,3.0,-5.7532,5.7532,FXCM
+2026-11-20,GBPUSD,long,London,533,filled,filled,local,ran,537,relative,market,H1,538,30,True,566,protected,562,,-0.03333333333333333,-0.26666666666666666,08:58,09:26,3.0,-6.01987,6.01987,FXCM
+2026-11-20,EURUSD,short,London,457,filled,filled,local,ran,458,relative,market,H1,459,30,False,628,target,478,483,6.5,6.266666666666667,07:39,10:28,3.0,0.2468,0.0,FXCM
+2026-11-23,EURUSD,long,London,486,filled,filled,local,ran,488,M1_break,market,H1,489,36,True,495,stop,,,-1.0277777777777777,-1.222222222222222,08:09,08:15,3.6,-0.97542,1.22222,FXCM
+2026-11-23,EURUSD,short,London,471,filled,filled,local,none,474,M1_break,market,H1,475,30,False,611,target,476,483,6.5,6.266666666666667,07:55,10:11,3.0,5.29124,0.0,FXCM
+2026-11-23,GBPUSD,short,London,522,filled,filled,local,ran,524,M3,stop,H1,525,53,True,765,target,534,570,6.5,6.367924528301887,08:45,12:45,5.3,11.65917,0.0,FXCM
+2026-11-23,GBPUSD,long,New York,793,filled,filled,local,none,799,M5,stop,H1,800,58,False,826,stop,,,-1.0172413793103448,-1.1379310344827585,13:20,13:46,5.8,10.52124,1.13793,FXCM
+2026-11-24,GBPUSD,short,London,463,filled,filled,local,none,470,M3,stop,previous,474,44,False,483,stop,,,-1.0227272727272727,-1.1818181818181819,07:54,08:03,4.4,9.33942,2.31975,FXCM
+2026-11-24,EURUSD,short,London,489,filled,filled,peer,held,490,relative,market,H1,491,30,False,501,protected,500,,-0.03333333333333333,-0.26666666666666666,08:11,08:21,3.0,9.07275,2.58642,FXCM
+2026-11-24,GBPUSD,short,London,506,filled,filled,peer,held,506,M1_break,market,H1,507,35,False,510,protected,510,,-0.02857142857142857,-0.2285714285714286,08:27,08:30,3.5,8.84418,2.81499,FXCM
+2026-11-24,EURUSD,short,London,516,filled,filled,local,none,516,M1_break,market,H1,517,40,False,535,protected,522,,-0.025,-0.19999999999999998,08:37,08:55,4.0,8.64418,3.01499,FXCM
+2026-11-25,GBPUSD,long,London,496,filled,filled,peer,held,498,relative,market,H1,499,34,True,503,protected,501,,-0.029411764705882353,-0.23529411764705882,08:19,08:23,3.4,8.40889,3.25028,FXCM
+2026-11-25,EURUSD,short,London,522,filled,filled,local,none,526,M1_break,market,H1,527,30,True,530,stop,,,-1.0333333333333334,-1.2666666666666668,08:47,08:50,3.0,7.14222,4.51695,FXCM
+2026-11-25,GBPUSD,short,London,534,filled,filled,local,ran,536,M3,stop,H1,537,35,True,544,protected,543,,-0.02857142857142857,-0.2285714285714286,08:57,09:04,3.5,6.91365,4.74552,FXCM
+2026-11-25,EURUSD,long,London,496,filled,filled,local,ran,497,relative,market,H1,498,38,False,569,protected,499,,-0.02631578947368421,-0.21052631578947367,08:18,09:29,3.8,6.70312,4.95605,FXCM
+2026-11-26,EURUSD,short,London,451,filled,filled,peer,held,452,relative,market,Asia,453,30,False,464,stop,,,-1.0333333333333334,-1.2666666666666668,07:33,07:44,3.0,5.43645,6.22271,FXCM
+2026-11-26,EURUSD,short,London,465,filled,filled,local,ran,466,relative,market,Asia,467,30,True,481,protected,468,,-0.03333333333333333,-0.26666666666666666,07:47,08:01,3.0,5.16979,6.48938,FXCM
+2026-11-26,GBPUSD,short,London,465,filled,filled,peer,held,465,M1_break,market,Asia,466,30,False,527,protected,467,468,1.4833333333333334,1.25,07:46,08:47,3.0,6.41979,5.23938,FXCM
+2026-11-26,GBPUSD,short,London,527,filled,filled,local,ran,528,relative,market,H1,529,30,False,533,stop,,,-1.0333333333333334,-1.2666666666666668,08:49,08:53,3.0,5.15312,6.50605,FXCM
+2026-11-27,EURUSD,long,London,484,filled,filled,local,ran,486,relative,market,Asia,487,30,True,490,stop,,,-1.0333333333333334,-1.2666666666666668,08:07,08:10,3.0,3.88645,7.77271,FXCM
+2026-11-27,GBPUSD,long,London,502,filled,filled,peer,held,503,relative,market,Asia,504,30,True,519,stop,,,-1.0333333333333334,-1.2666666666666668,08:24,08:39,3.0,2.61979,9.03938,FXCM
+2026-11-27,GBPUSD,long,London,533,filled,filled,peer,held,535,relative,market,Asia,536,30,True,560,protected,539,,-0.03333333333333333,-0.26666666666666666,08:56,09:20,3.0,2.35312,9.30605,FXCM
+2026-11-27,EURUSD,short,London,472,filled,filled,local,ran,473,relative,market,Asia,474,30,False,800,target,484,492,6.5,6.266666666666667,07:54,13:20,3.0,8.61979,3.03938,FXCM
+2026-11-30,GBPUSD,long,London,453,filled,filled,local,ran,454,relative,market,H1,455,30,False,456,stop,,,-1.0333333333333334,-1.2666666666666668,07:35,07:36,3.0,7.35312,4.30605,FXCM
+2026-11-30,EURUSD,long,London,458,filled,filled,peer,held,459,relative,market,H1,460,30,False,474,protected,467,,-0.03333333333333333,-0.26666666666666666,07:40,07:54,3.0,7.08645,4.57271,FXCM
+2026-11-30,GBPUSD,long,London,473,filled,filled,local,ran,474,relative,market,H1,475,30,False,475,stop,,,-1.0333333333333334,-1.2666666666666668,07:55,07:55,3.0,5.81979,5.83938,FXCM
+2026-11-30,EURUSD,short,London,495,filled,filled,local,ran,496,relative,market,Asia,497,30,False,497,stop,,,-1.0333333333333334,-1.2666666666666668,08:17,08:17,3.0,4.55312,7.10605,FXCM
+2026-12-01,EURUSD,short,London,468,filled,filled,peer,held,469,relative,market,H1,470,30,False,475,stop,,,-1.0333333333333334,-1.2666666666666668,07:50,07:55,3.0,3.28645,8.37271,FXCM
+2026-12-01,EURUSD,short,London,482,filled,filled,peer,held,483,relative,market,H1,484,30,False,508,stop,,,-1.0333333333333334,-1.2666666666666668,08:04,08:28,3.0,2.01979,9.63938,FXCM
+2026-12-01,GBPUSD,short,London,509,filled,filled,peer,held,510,relative,market,H1,511,30,False,524,stop,,,-1.0333333333333334,-1.2666666666666668,08:31,08:44,3.0,0.75312,10.90605,FXCM
+2026-12-01,GBPUSD,short,London,526,filled,filled,local,ran,527,relative,market,H1,528,30,False,533,stop,,,-1.0333333333333334,-1.2666666666666668,08:48,08:53,3.0,-0.51355,12.17271,FXCM
+2026-12-02,EURUSD,short,London,518,filled,filled,local,ran,519,relative,market,Asia,520,30,True,557,protected,532,,-0.03333333333333333,-0.26666666666666666,08:40,09:17,3.0,-0.78021,12.43938,FXCM
+2026-12-02,EURUSD,long,London,492,filled,filled,local,none,496,two_leg,stop,H1,497,38,False,652,protected,507,589,1.486842105263158,1.3026315789473686,08:17,10:52,3.8,0.52242,11.13675,FXCM
+2026-12-02,GBPUSD,long,New York,753,filled,filled,local,ran,754,relative,market,H1,755,30,False,768,stop,,,-1.0333333333333334,-1.2666666666666668,12:35,12:48,3.0,-0.74425,12.40341,FXCM
+2026-12-02,GBPUSD,long,New York,768,filled,filled,local,ran,769,relative,market,H1,770,30,False,781,stop,,,-1.0333333333333334,-1.2666666666666668,12:50,13:01,3.0,-2.01091,13.67008,FXCM
+2026-12-03,EURUSD,long,London,485,filled,filled,local,ran,486,relative,market,H1,487,30,False,504,stop,,,-1.0333333333333334,-1.2666666666666668,08:07,08:24,3.0,-3.27758,14.93675,FXCM
+2026-12-03,GBPUSD,short,London,517,filled,filled,peer,held,517,M1_break,market,Asia,518,30,False,521,stop,,,-1.0333333333333334,-1.2666666666666668,08:38,08:41,3.0,-4.54425,16.20341,FXCM
+2026-12-03,GBPUSD,long,London,526,filled,filled,local,ran,527,relative,market,H1,528,35,False,531,stop,,,-1.0285714285714285,-1.2285714285714284,08:48,08:51,3.5,-5.77282,17.43199,FXCM
+2026-12-03,EURUSD,short,New York,752,filled,filled,peer,held,752,M3,stop,H1,753,33,False,756,protected,756,,-0.030303030303030304,-0.24242424242424243,12:33,12:36,3.3,-6.01524,17.67441,FXCM
+2026-12-04,EURUSD,long,London,476,filled,filled,local,ran,476,M3,stop,H1,477,36,True,478,protected,478,,-0.027777777777777776,-0.2222222222222222,07:57,07:58,3.6,-6.23747,17.89663,FXCM
+2026-12-04,GBPUSD,long,London,475,filled,filled,peer,held,475,M1_break,market,H1,476,30,False,479,protected,477,,-0.03333333333333333,-0.26666666666666666,07:56,07:59,3.0,-6.50413,18.1633,FXCM
+2026-12-04,EURUSD,long,London,484,filled,filled,local,ran,486,relative,market,H1,487,30,False,537,protected,491,500,1.4833333333333334,1.25,08:07,08:57,3.0,-5.25413,16.9133,FXCM
+2026-12-04,GBPUSD,short,New York,755,filled,filled,peer,held,756,relative,market,H1,757,30,False,759,stop,,,-1.0333333333333334,-1.2666666666666668,12:37,12:39,3.0,-6.5208,18.17997,FXCM
+2026-12-07,EURUSD,short,London,460,filled,filled,peer,held,460,M1_break,market,Asia,461,30,False,465,protected,465,,-0.03333333333333333,-0.26666666666666666,07:41,07:45,3.0,-6.78747,18.44663,FXCM
+2026-12-07,EURUSD,short,London,475,filled,filled,local,ran,476,relative,market,Asia,477,30,False,482,stop,,,-1.0333333333333334,-1.2666666666666668,07:57,08:02,3.0,-8.05413,19.7133,FXCM
+2026-12-07,GBPUSD,short,London,511,filled,filled,peer,held,511,M1_break,market,H1,512,39,False,514,protected,514,,-0.02564102564102564,-0.20512820512820512,08:32,08:34,3.9,-8.25926,19.91843,FXCM
+2026-12-07,GBPUSD,short,London,524,filled,filled,local,none,526,M1_break,market,H1,527,49,False,542,protected,537,,-0.02040816326530612,-0.16326530612244897,08:47,09:02,4.9,-8.42253,20.08169,FXCM
+2026-12-08,EURUSD,long,London,469,filled,filled,local,ran,470,M1_break,market,previous,471,35,False,475,stop,,,-1.0285714285714285,-1.2285714285714284,07:51,07:55,3.5,-9.6511,21.31026,FXCM
+2026-12-08,GBPUSD,short,London,474,filled,filled,local,ran,475,relative,market,Asia,476,42,False,481,stop,,,-1.0238095238095237,-1.1904761904761905,07:56,08:01,4.2,-10.84157,22.50074,FXCM
+2026-12-08,GBPUSD,short,London,481,filled,filled,local,ran,482,relative,market,Asia,483,30,False,490,protected,486,,-0.03333333333333333,-0.26666666666666666,08:03,08:10,3.0,-11.10824,22.76741,FXCM
+2026-12-08,EURUSD,long,London,486,filled,filled,local,ran,487,relative,market,H1,488,30,True,518,protected,495,,-0.03333333333333333,-0.26666666666666666,08:08,08:38,3.0,-11.37491,23.03407,FXCM
+2026-12-09,EURUSD,short,London,470,filled,filled,local,ran,471,M1_break,market,H1,472,31,True,475,stop,,,-1.032258064516129,-1.2580645161290323,07:52,07:55,3.1,-12.63297,24.29214,FXCM
+2026-12-09,EURUSD,short,London,502,filled,filled,local,ran,503,relative,market,H1,504,30,True,517,stop,,,-1.0333333333333334,-1.2666666666666668,08:24,08:37,3.0,-13.89964,25.5588,FXCM
+2026-12-09,GBPUSD,short,London,517,filled,filled,local,none,517,M1_break,market,H1,518,47,True,532,protected,530,,-0.02127659574468085,-0.1702127659574468,08:38,08:52,4.7,-14.06985,25.72902,FXCM
+2026-12-09,GBPUSD,long,London,455,filled,filled,peer,held,456,relative,market,Asia,457,31,False,762,target,462,466,6.5,6.274193548387097,07:37,12:42,3.1,-7.79566,19.45482,FXCM
+2026-12-10,EURUSD,long,London,480,filled,filled,peer,held,480,M1_break,market,H1,481,38,False,481,stop,,,-1.0263157894736843,-1.2105263157894737,08:01,08:01,3.8,-9.00618,20.66535,FXCM
+2026-12-10,EURUSD,long,London,500,filled,filled,local,ran,501,relative,market,H1,502,40,False,513,stop,,,-1.025,-1.2,08:22,08:33,4.0,-10.20618,21.86535,FXCM
+2026-12-10,GBPUSD,long,London,513,filled,filled,peer,held,514,relative,market,H1,515,55,False,722,protected,527,558,1.490909090909091,1.3636363636363638,08:35,12:02,5.5,-8.84255,20.50171,FXCM
+2026-12-10,GBPUSD,long,New York,772,filled,filled,peer,held,773,M1_break,market,H1,774,30,False,774,stop,,,-1.0333333333333334,-1.2666666666666668,12:54,12:54,3.0,-10.10921,21.76838,FXCM
+2026-12-11,EURUSD,short,London,471,filled,filled,local,ran,472,M1_break,market,H1,473,56,False,474,protected,474,,-0.017857142857142856,-0.14285714285714285,07:53,07:54,5.6,-10.25207,21.91124,FXCM
+2026-12-11,EURUSD,short,London,495,filled,filled,local,ran,495,M1_break,market,H1,496,58,False,496,stop,,,-1.0172413793103448,-1.1379310344827585,08:16,08:16,5.8,-11.39,23.04917,FXCM
+2026-12-11,GBPUSD,short,London,496,filled,filled,peer,held,497,relative,market,Asia,498,30,False,500,stop,,,-1.0333333333333334,-1.2666666666666668,08:18,08:20,3.0,-12.65667,24.31584,FXCM
+2026-12-11,GBPUSD,short,London,517,filled,filled,local,ran,518,relative,market,Asia,519,32,False,527,protected,526,,-0.03125,-0.25,08:39,08:47,3.2,-12.90667,24.56584,FXCM
+2026-12-14,GBPUSD,long,London,454,filled,filled,local,none,456,M1_break,market,Asia,457,42,False,467,stop,,,-1.0238095238095237,-1.1904761904761905,07:37,07:47,4.2,-14.09714,25.75631,FXCM
+2026-12-14,EURUSD,long,London,473,filled,filled,local,none,475,M1_break,market,Asia,476,35,False,478,stop,,,-1.0285714285714285,-1.2285714285714284,07:56,07:58,3.5,-15.32572,26.98488,FXCM
+2026-12-14,GBPUSD,long,London,479,filled,filled,local,none,482,two_leg,stop,Asia,483,67,False,487,protected,484,,-0.014925373134328358,-0.11940298507462686,08:03,08:07,6.7,-15.44512,27.10429,FXCM
+2026-12-14,EURUSD,long,London,502,filled,filled,peer,held,503,M3,stop,Asia,504,41,False,518,protected,511,,-0.024390243902439025,-0.1951219512195122,08:24,08:38,4.1,-15.64024,27.29941,FXCM
+2026-12-15,EURUSD,short,London,451,filled,filled,peer,held,452,relative,market,H1,453,30,False,466,stop,,,-1.0333333333333334,-1.2666666666666668,07:33,07:46,3.0,-16.90691,28.56607,FXCM
+2026-12-15,EURUSD,short,London,486,filled,filled,local,ran,487,relative,market,H1,488,30,False,504,stop,,,-1.0333333333333334,-1.2666666666666668,08:08,08:24,3.0,-18.17357,29.83274,FXCM
+2026-12-15,GBPUSD,short,London,506,filled,filled,local,ran,507,relative,market,H1,508,32,False,725,target,532,538,6.5,6.28125,08:28,12:05,3.2,-11.89232,23.55149,FXCM
+2026-12-15,GBPUSD,long,New York,780,filled,filled,local,none,783,M1_break,market,H1,784,37,False,796,stop,,,-1.027027027027027,-1.2162162162162162,13:04,13:16,3.7,-13.10854,24.76771,FXCM
+2026-12-16,GBPUSD,long,London,453,filled,filled,local,ran,454,relative,market,H1,455,54,False,469,stop,,,-1.0185185185185186,-1.1481481481481481,07:35,07:49,5.4,-14.25669,25.91586,FXCM
+2026-12-16,EURUSD,long,London,470,filled,filled,local,none,474,two_leg,stop,Asia,475,41,False,477,stop,,,-1.024390243902439,-1.1951219512195121,07:55,07:57,4.1,-15.45181,27.11098,FXCM
+2026-12-16,GBPUSD,long,London,478,filled,filled,local,none,479,M3,stop,H1,480,62,False,481,protected,481,,-0.016129032258064516,-0.12903225806451613,08:00,08:01,6.2,-15.58084,27.24001,FXCM
+2026-12-16,EURUSD,long,London,478,filled,filled,local,none,480,M1_break,market,Asia,481,67,True,487,stop,,,-1.0149253731343284,-1.119402985074627,08:01,08:07,6.7,-16.70025,28.35941,FXCM
+2026-12-17,GBPUSD,short,London,462,filled,filled,peer,held,463,relative,market,Asia,464,30,False,475,protected,475,,-0.03333333333333333,-0.26666666666666666,07:44,07:55,3.0,-16.96691,28.62608,FXCM
+2026-12-17,GBPUSD,long,London,474,filled,filled,local,ran,475,relative,market,previous,476,30,False,476,stop,,,-1.0333333333333334,-1.2666666666666668,07:56,07:56,3.0,-18.23358,29.89275,FXCM
+2026-12-17,EURUSD,short,London,518,filled,filled,local,none,520,M1_break,market,H1,521,49,False,560,stop,,,-1.0204081632653061,-1.163265306122449,08:41,09:20,4.9,-19.39684,31.05601,FXCM
+2026-12-17,EURUSD,short,New York,757,filled,filled,peer,held,758,relative,market,H1,759,30,False,761,stop,,,-1.0333333333333334,-1.2666666666666668,12:39,12:41,3.0,-20.66351,32.32268,FXCM
+2026-12-18,EURUSD,long,London,468,filled,filled,local,ran,469,relative,market,H1,470,31,False,483,protected,475,,-0.03225806451612903,-0.25806451612903225,07:50,08:03,3.1,-20.92158,32.58074,FXCM
+2026-12-18,EURUSD,long,London,484,filled,filled,peer,held,485,relative,market,H1,486,31,False,491,stop,,,-1.032258064516129,-1.2580645161290323,08:06,08:11,3.1,-22.17964,33.83881,FXCM
+2026-12-18,GBPUSD,long,London,491,filled,filled,peer,held,496,relative,market,H1,497,34,False,501,stop,,,-1.0294117647058822,-1.2352941176470587,08:17,08:21,3.4,-23.41493,35.0741,FXCM
+2026-12-18,GBPUSD,long,London,501,filled,filled,local,none,504,M1_break,market,H1,505,58,False,514,protected,508,,-0.017241379310344827,-0.13793103448275862,08:25,08:34,5.8,-23.55287,35.21203,FXCM
+2026-12-21,GBPUSD,long,London,479,filled,filled,peer,held,480,relative,market,H1,481,37,False,484,stop,,,-1.027027027027027,-1.2162162162162162,08:01,08:04,3.7,-24.76908,36.42825,GMO
+2026-12-21,EURUSD,long,London,488,filled,filled,previous,ran,489,relative,market,H1,490,33,False,640,target,504,532,6.5,6.287878787878788,08:10,10:40,3.3,-18.4812,30.14037,GMO
+2026-12-21,GBPUSD,short,New York,755,filled,filled,peer,held,755,M1_break,market,H1,756,34,False,779,protected,759,,-0.029411764705882353,-0.23529411764705882,12:36,12:59,3.4,-18.7165,30.37566,GMO
+2026-12-21,EURUSD,short,New York,776,filled,filled,peer,held,778,relative,market,H1,779,30,True,780,stop,,,-1.0333333333333334,-1.2666666666666668,12:59,13:00,3.0,-19.98316,31.64233,GMO
+2026-12-22,GBPUSD,long,London,450,filled,filled,peer,held,451,M1_break,market,H1,452,34,False,456,protected,456,,-0.08823529411764706,-0.29411764705882354,07:32,07:36,3.4,-20.27728,31.93645,GMO
+2026-12-22,EURUSD,long,London,458,filled,filled,local,ran,459,relative,market,Asia,460,30,False,462,stop,,,-1.0333333333333334,-1.2666666666666668,07:40,07:42,3.0,-21.54395,33.20311,GMO
+2026-12-22,GBPUSD,long,London,468,filled,filled,local,none,469,M1_break,market,H1,470,47,False,472,protected,472,,-0.02127659574468085,-0.1702127659574468,07:50,07:52,4.7,-21.71416,33.37333,GMO
+2026-12-22,EURUSD,long,London,468,filled,filled,local,none,471,two_leg,stop,Asia,474,38,True,475,protected,475,,-0.02631578947368421,-0.21052631578947367,07:54,07:55,3.8,-21.92469,33.58385,GMO
+2026-12-23,EURUSD,long,London,460,filled,filled,local,ran,461,relative,market,H1,462,30,False,464,stop,,,-1.0333333333333334,-1.2666666666666668,07:42,07:44,3.0,-23.19135,34.85052,GMO
+2026-12-23,EURUSD,long,London,491,filled,filled,peer,held,492,relative,market,H1,493,30,False,497,stop,,,-1.0333333333333334,-1.2666666666666668,08:13,08:17,3.0,-24.45802,36.11719,GMO
+2026-12-23,GBPUSD,short,London,517,filled,filled,local,none,520,M1_break,market,previous,521,58,True,523,stop,,,-1.0172413793103448,-1.1379310344827585,08:41,08:43,5.8,-25.59595,37.25512,GMO
+2026-12-23,GBPUSD,long,London,499,filled,filled,peer,held,500,M1_break,market,H1,501,38,False,603,mark,512,524,2.8157894736842106,2.6315789473684212,08:21,10:03,3.8,-22.96437,34.62354,GMO
